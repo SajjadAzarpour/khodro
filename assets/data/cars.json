@@ -1,0 +1,4545 @@
+[
+  {
+    "id": "BAC_X3_Pro",
+    "name": "BAC X3 Pro",
+    "brand": "BAC",
+    "brandRaw": "BAC؛ عرضه توسط خودروسازان بم در ایران",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور شهری کوچک",
+    "market": "domestic",
+    "statusRaw": "عرضه داخلی",
+    "fuel": "petrol",
+    "description": "BAC X3 Pro کراس‌اووری جمع‌وجور برای استفاده شهری و خانواده‌های کوچک است. ابعاد مناسب پارک، ارتفاع بیشتر از سدان و تجهیزات رفاهی شهری، کاربرد اصلی آن را شکل می‌دهد.",
+    "note": "مشخصات موتور، گیربکس و تجهیزات ممکن است بین نسخه‌های عرضه‌شده متفاوت باشد.",
+    "sources": [
+      "https://hoseinikhodro.com/cars/",
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/BAC_X3_Pro.jpg"
+  },
+  {
+    "id": "GAC_Emkoo",
+    "name": "GAC Emkoo",
+    "brand": "GAC",
+    "brandRaw": "GAC موتورز",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت/متوسط",
+    "market": "imported",
+    "statusRaw": "در فهرست مدل‌های وارداتی بازار ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "Emkoo یک کراس‌اوور مدرن با طراحی متفاوت، کابین دیجیتال و تمرکز بر استفاده خانوادگی و شهری است.",
+    "note": "نسخه بنزینی یا هیبریدی و سطح تجهیزات باید از کاتالوگ واردکننده مشخص شود.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/GAC_Emkoo.jpg"
+  },
+  {
+    "id": "GAC_Empow",
+    "name": "GAC Empow",
+    "brand": "GAC",
+    "brandRaw": "GAC موتورز",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت اسپرت",
+    "market": "imported",
+    "statusRaw": "در فهرست خودروهای بازار/وارداتی ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "Empow یک سدان اسپرت با طراحی تهاجمی، کابین جوان‌پسند و تمرکز بیشتر بر هندلینگ و ظاهر پویاست.",
+    "note": "قوای محرکه، امکانات و نوع گیربکس بر اساس تیپ و بازار مقصد تغییر می‌کند.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/GAC_Empow.jpg"
+  },
+  {
+    "id": "GAC_Empow_Hybrid",
+    "name": "GAC Empow Hybrid",
+    "brand": "GAC",
+    "brandRaw": "GAC موتورز",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت هیبریدی",
+    "market": "imported",
+    "statusRaw": "در فهرست مدل‌های وارداتی/قابل عرضه بازار ایران قرار گرفته است.",
+    "fuel": "hybrid",
+    "description": "نسخه هیبریدی Empow همان فرم سدان اسپرت را با سامانه بنزینی-برقی و تمرکز بر مصرف کمتر ارائه می‌کند.",
+    "note": "مشخصات باتری، موتور و امکانات به نسخه وارداتی و سال مدل وابسته است.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/GAC_Empow_Hybrid.jpg"
+  },
+  {
+    "id": "GAC_GS3",
+    "name": "GAC GS3",
+    "brand": "GAC",
+    "brandRaw": "GAC موتورز",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور شهری کوچک تا کامپکت",
+    "market": "other",
+    "statusRaw": "نام آن در فهرست خودروهای قابل عرضه در بازار ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "GS3 برای استفاده شهری و خانوادگی طراحی شده و در مقایسه با شاسی‌بلندهای بزرگ، ابعاد جمع‌وجورتری دارد.",
+    "note": "موتور، گیربکس، امکانات ایمنی و قیمت با تیپ عرضه تغییر می‌کند.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/GAC_GS3.jpg"
+  },
+  {
+    "id": "KMC_T6",
+    "name": "KMC T6",
+    "brand": "KMC",
+    "brandRaw": "کرمان موتور/JAC",
+    "body": "pickup",
+    "bodyRaw": "پیکاپ دوکابین",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "T6 برای کاربری باربری، سفر و مسیرهای خارج‌جاده‌ای طراحی شده است.",
+    "note": "نوع موتور، انتقال نیرو و تجهیزات با تیپ عرضه‌شده تفاوت دارد.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/KMC_T6.jpg"
+  },
+  {
+    "id": "SWM_G01",
+    "name": "SWM G01",
+    "brand": "SWM",
+    "brandRaw": "SWM",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت",
+    "market": "other",
+    "statusRaw": "در فهرست خودروهای بازار ایران قرار دارد.",
+    "fuel": "petrol",
+    "description": "G01 یک کراس‌اوور خانوادگی شهری با طراحی مدرن، کابین کاربردی و ابعاد متعادل است.",
+    "note": "موتور، گیربکس و امکانات نسخه عرضه‌شده را باید از کاتالوگ رسمی بررسی کرد.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/SWM_G01.jpg"
+  },
+  {
+    "id": "SWM_G05",
+    "name": "SWM G05",
+    "brand": "SWM",
+    "brandRaw": "SWM",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند/کراس‌اوور متوسط خانوادگی",
+    "market": "other",
+    "statusRaw": "در فهرست مدل‌های بازار ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "G05 یک کراس‌اوور بزرگ‌تر با تمرکز بر فضای کابین، استفاده خانوادگی و امکانات رفاهی است.",
+    "note": "تعداد صندلی و تجهیزات نسخه عرضه‌شده ممکن است متفاوت باشد.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/SWM_G05.jpg"
+  },
+  {
+    "id": "Audi_A3",
+    "name": "آئودی A3",
+    "brand": "Audi",
+    "brandRaw": "Audi",
+    "body": "hatchback",
+    "bodyRaw": "سدان یا هاچ‌بک کامپکت لوکس",
+    "market": "imported",
+    "statusRaw": "از مدل‌های وارداتی قابل مشاهده در بازار ایران است.",
+    "fuel": "petrol",
+    "description": "A3 یک خودروی لوکس جمع‌وجور با تمرکز بر کیفیت کابین، فناوری و تجربه رانندگی شهری است.",
+    "note": "نسل، بدنه، موتور و تجهیزات نمونه وارداتی باید جداگانه بررسی شود.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Audi_A3.jpg"
+  },
+  {
+    "id": "Audi_A4",
+    "name": "آئودی A4",
+    "brand": "Audi",
+    "brandRaw": "Audi",
+    "body": "sedan",
+    "bodyRaw": "سدان لوکس کامپکت/اجرایی",
+    "market": "imported",
+    "statusRaw": "از خودروهای وارداتی شناخته‌شده بازار ایران است.",
+    "fuel": "petrol",
+    "description": "A4 یک سدان لوکس خانوادگی با کابین باکیفیت، سواری متعادل و فناوری‌های مدرن است.",
+    "note": "نسل، موتور، گیربکس و آپشن‌ها در نمونه‌های مختلف وارداتی تفاوت دارد.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Audi_A4.jpg"
+  },
+  {
+    "id": "Audi_Q3",
+    "name": "آئودی Q3",
+    "brand": "Audi",
+    "brandRaw": "Audi",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت لوکس",
+    "market": "imported",
+    "statusRaw": "در فهرست خودروهای وارداتی بازار ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "Q3 یک کراس‌اوور لوکس شهری با ابعاد مناسب، کابین مجهز و سواری مناسب خانواده است.",
+    "note": "نسل و نوع پیشرانه نسخه وارداتی ملاک مشخصات نهایی است.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Audi_Q3.jpg"
+  },
+  {
+    "id": "Audi_Q5",
+    "name": "آئودی Q5",
+    "brand": "Audi",
+    "brandRaw": "Audi",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور متوسط لوکس",
+    "market": "imported",
+    "statusRaw": "از مدل‌های وارداتی شناخته‌شده بازار ایران است.",
+    "fuel": "petrol",
+    "description": "Q5 یک کراس‌اوور لوکس خانوادگی با کیفیت کابین بالا، سواری راحت و فناوری‌های مدرن است.",
+    "note": "موتور، نسل، انتقال نیرو و امکانات نمونه وارداتی متفاوت است.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Audi_Q5.jpg"
+  },
+  {
+    "id": "Audi_Q5_e_tron",
+    "name": "آئودی Q5 e-tron",
+    "brand": "Audi",
+    "brandRaw": "Audi",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور متوسط تمام‌برقی",
+    "market": "imported",
+    "statusRaw": "در فهرست خودروهای وارداتی برقی بازار ایران قرار دارد.",
+    "fuel": "electric",
+    "description": "Q5 e-tron یک کراس‌اوور برقی لوکس با تمرکز بر فضای کابین، کیفیت ساخت و فناوری‌های دیجیتال است.",
+    "note": "تعداد صندلی، باتری، برد و تجهیزات با نسخه وارداتی تغییر می‌کند.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Audi_Q5_e_tron.jpg"
+  },
+  {
+    "id": "Audi_Q7",
+    "name": "آئودی Q7",
+    "brand": "Audi",
+    "brandRaw": "Audi",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند بزرگ لوکس",
+    "market": "imported",
+    "statusRaw": "از مدل‌های وارداتی و شناخته‌شده بازار ایران است.",
+    "fuel": "petrol",
+    "description": "Q7 یک شاسی‌بلند لوکس جادار با تمرکز بر راحتی، فناوری و سفر خانوادگی است و در برخی نسل‌ها سه ردیف صندلی دارد.",
+    "note": "تعداد صندلی، موتور و تجهیزات با نسل و تیپ متفاوت است.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Audi_Q7.jpg"
+  },
+  {
+    "id": "Ares_HM5",
+    "name": "آرس HM5",
+    "brand": "Ares",
+    "brandRaw": "Ares/آرس",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور یا خودروی چندمنظوره جدید؛ نسخه عرضه‌شده ملاک است",
+    "market": "other",
+    "statusRaw": "در فهرست مدل‌های جدید بازار ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "HM5 از مدل‌های جدید حاضر در فهرست بازار است و برای شناخت دقیق قوای محرکه و امکانات باید کاتالوگ واردکننده بررسی شود.",
+    "note": "اطلاعات این مدل به تیپ، سال مدل و مسیر عرضه در ایران وابسته است.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Ares_HM5.jpg"
+  },
+  {
+    "id": "Skoda_Octavia",
+    "name": "اشکودا اکتاویا",
+    "brand": "Skoda",
+    "brandRaw": "Škoda؛ زیرمجموعه گروه فولکس‌واگن",
+    "body": "sedan",
+    "bodyRaw": "سدان/لیفت‌بک کامپکت خانوادگی",
+    "market": "imported",
+    "statusRaw": "در فهرست خودروهای وارداتی ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "Octavia به‌خاطر فضای کابین و صندوق مناسب، سواری متعادل و کاربرد خانوادگی شناخته می‌شود.",
+    "note": "بدنه لیفت‌بک یا واگن، موتور و امکانات با بازار مقصد فرق دارد؛ نسخه وارداتی ملاک است.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Skoda_Octavia.jpg"
+  },
+  {
+    "id": "Skoda_Superb",
+    "name": "اشکودا سوپرب",
+    "brand": "Skoda",
+    "brandRaw": "Škoda؛ گروه فولکس‌واگن",
+    "body": "sedan",
+    "bodyRaw": "سدان/لیفت‌بک بزرگ خانوادگی",
+    "market": "imported",
+    "statusRaw": "در فهرست خودروهای وارداتی ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "Superb به فضای کابین بسیار جادار، صندوق کاربردی و راحتی سفرهای طولانی معروف است.",
+    "note": "موتور و تجهیزات رفاهی با نسل و تیپ وارداتی تفاوت دارد.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Skoda_Superb.jpg"
+  },
+  {
+    "id": "Skoda_Karoq",
+    "name": "اشکودا کاروک",
+    "brand": "Skoda",
+    "brandRaw": "Škoda؛ گروه فولکس‌واگن",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت",
+    "market": "imported",
+    "statusRaw": "در فهرست مدل‌های وارداتی بازار ایران قرار دارد.",
+    "fuel": "petrol",
+    "description": "Karoq یک کراس‌اوور خانوادگی با ابعاد متعادل، فضای کابین کاربردی و سواری مناسب شهر و سفر است.",
+    "note": "موتور، گیربکس و امکانات ایمنی بر اساس تیپ وارداتی تغییر می‌کند.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Skoda_Karoq.jpg"
+  },
+  {
+    "id": "MG_GT",
+    "name": "ام‌جی GT",
+    "brand": "MG",
+    "brandRaw": "MG؛ گروه SAIC",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت اسپرت",
+    "market": "imported",
+    "statusRaw": "در فهرست خودروهای وارداتی/بازار ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "MG GT یک سدان با ظاهر اسپرت و کاربرد خانوادگی است که بر طراحی بیرونی و امکانات شهری تمرکز دارد.",
+    "note": "نام GT در نسل‌های مختلف برای مشخصات متفاوت استفاده شده است؛ نسخه وارداتی ملاک است.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/MG_GT.jpg"
+  },
+  {
+    "id": "MG_ZS",
+    "name": "ام‌جی ZS",
+    "brand": "MG",
+    "brandRaw": "MG؛ گروه SAIC",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور شهری کوچک",
+    "market": "imported",
+    "statusRaw": "از مدل‌های وارداتی بازار ایران است.",
+    "fuel": "petrol",
+    "description": "ZS یک کراس‌اوور جمع‌وجور با طراحی جوان‌پسند، فضای کابین مناسب و نسخه‌های بنزینی یا برقی در نسل‌های مختلف است.",
+    "note": "نوع پیشرانه و تجهیزات نسخه وارداتی باید از کاتالوگ همان مدل بررسی شود.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/MG_ZS.jpg"
+  },
+  {
+    "id": "MG_5",
+    "name": "ام‌جی ۵",
+    "brand": "MG",
+    "brandRaw": "MG؛ برند باسابقه بریتانیایی با تولید مدرن گروه SAIC",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت",
+    "market": "imported",
+    "statusRaw": "در فهرست مدل‌های وارداتی/قابل عرضه بازار ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "MG5 یک سدان شهری و خانوادگی با طراحی اسپرت، کابین کاربردی و ابعاد مناسب شهر است.",
+    "note": "موتور، گیربکس و امکانات با تیپ و بازار مقصد فرق دارد.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/MG_5.jpg"
+  },
+  {
+    "id": "MVM_X22_Pro",
+    "name": "ام‌وی‌ام X22 پرو",
+    "brand": "MVM",
+    "brandRaw": "MVM؛ مدیران خودرو، بر پایه محصولات چری",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور شهری کوچک",
+    "market": "domestic",
+    "statusRaw": "عرضه داخلی",
+    "fuel": "petrol",
+    "description": "X22 پرو کراس‌اوور کوچک و اقتصادی مدیران خودرو است که برای شهر، خانواده‌های کوچک و خریدارانی که ارتفاع بیشتر از زمین می‌خواهند طراحی شده است.",
+    "note": "نسخه دستی و اتوماتیک، موتور و سطح تجهیزات متفاوت دارند.",
+    "sources": [
+      "https://iranev.net/importer/mvm/",
+      "https://car.ir/prices/mvm"
+    ],
+    "image": "assets/images/cars/MVM_X22_Pro.jpg"
+  },
+  {
+    "id": "MVM_X33_Cross",
+    "name": "ام‌وی‌ام X33 کراس",
+    "brand": "MVM",
+    "brandRaw": "MVM؛ مدیران خودرو، بر پایه محصولات چری",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور شهری",
+    "market": "domestic",
+    "statusRaw": "عرضه داخلی",
+    "fuel": "petrol",
+    "description": "X33 کراس نسخه جدیدتر خانواده X33 است و با طراحی به‌روز، ارتفاع بیشتر و کابین مناسب استفاده شهری عرضه می‌شود. این مدل در نسخه‌های بنزینی و در برخی فهرست‌ها با نسخه برقی نیز دیده می‌شود.",
+    "note": "نوع قوای محرکه، گیربکس و تجهیزات بسته به نسخه دقیق متفاوت است.",
+    "sources": [
+      "https://iranev.net/importer/mvm/",
+      "https://car.ir/prices/mvm"
+    ],
+    "image": "assets/images/cars/MVM_X33_Cross.jpg"
+  },
+  {
+    "id": "MVM_X55_Pro",
+    "name": "ام‌وی‌ام X55 پرو",
+    "brand": "MVM",
+    "brandRaw": "MVM؛ مدیران خودرو، بر پایه محصولات چری",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور خانوادگی کامپکت",
+    "market": "domestic",
+    "statusRaw": "عرضه داخلی",
+    "fuel": "petrol",
+    "description": "X55 پرو کراس‌اوور خانوادگی MVM با کابین جادارتر از X22 و سطح تجهیزات بالاتر است. برای استفاده شهری، خانواده‌های کوچک و سفرهای جاده‌ای مناسب‌تر از مدل‌های کوچک‌تر این برند است.",
+    "note": "موتور توربو، گیربکس و امکانات بسته به تیپ و سال تولید متفاوت است.",
+    "sources": [
+      "https://iranev.net/importer/mvm/",
+      "https://car.ir/prices/mvm"
+    ],
+    "image": "assets/images/cars/MVM_X55_Pro.jpg"
+  },
+  {
+    "id": "MVM_X77",
+    "name": "ام‌وی‌ام X77",
+    "brand": "MVM",
+    "brandRaw": "MVM؛ برند مدیران خودرو برای محصولات چری",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور شهری",
+    "market": "other",
+    "statusRaw": "در فهرست مدل‌های جدید بازار ایران قرار گرفته است.",
+    "fuel": "petrol",
+    "description": "X77 یک کراس‌اوور خانوادگی جدید در سبد MVM است که بر طراحی مدرن، کابین کاربردی و امکانات روز تمرکز دارد.",
+    "note": "جزئیات موتور، گیربکس، تجهیزات و قیمت به تیپ و زمان عرضه وابسته است.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/MVM_X77.jpg"
+  },
+  {
+    "id": "MVM_110",
+    "name": "ام‌وی‌ام ۱۱۰",
+    "brand": "Chery",
+    "brandRaw": "مدیران خودرو/چری",
+    "body": "hatchback",
+    "bodyRaw": "هاچ‌بک کوچک شهری",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "MVM 110 خودرویی کوچک و کم‌مصرف برای رفت‌وآمد شهری و پارک آسان بود.",
+    "note": "نسخه 110S و تیپ‌های مختلف از نظر ظاهر و تجهیزات تفاوت دارند.",
+    "sources": [
+      "https://car.ir/prices/mvm"
+    ],
+    "image": "assets/images/cars/MVM_110.jpg"
+  },
+  {
+    "id": "MVM_315",
+    "name": "ام‌وی‌ام ۳۱۵",
+    "brand": "Chery",
+    "brandRaw": "مدیران خودرو/چری",
+    "body": "hatchback",
+    "bodyRaw": "هاچ‌بک یا سدان کامپکت",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "MVM 315 برای استفاده شهری و خانوادگی با دو نوع بدنه هاچ‌بک و سدان عرضه شد.",
+    "note": "نسل قدیم و جدید از نظر ظاهر و امکانات متفاوت‌اند.",
+    "sources": [
+      "https://car.ir/prices/mvm"
+    ],
+    "image": "assets/images/cars/MVM_315.jpg"
+  },
+  {
+    "id": "MVM_530",
+    "name": "ام‌وی‌ام ۵۳۰",
+    "brand": "Chery",
+    "brandRaw": "مدیران خودرو/چری",
+    "body": "sedan",
+    "bodyRaw": "سدان متوسط",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "530 سدان خانوادگی مدیران خودرو با فضای مناسب و تجهیزات متناسب با زمان عرضه بود.",
+    "note": "وضعیت فنی نمونه‌های قدیمی به نگهداری و سال تولید وابسته است.",
+    "sources": [
+      "https://car.ir/prices/mvm"
+    ],
+    "image": "assets/images/cars/MVM_530.jpg"
+  },
+  {
+    "id": "MVM_550",
+    "name": "ام‌وی‌ام ۵۵۰",
+    "brand": "Chery",
+    "brandRaw": "مدیران خودرو/چری",
+    "body": "sedan",
+    "bodyRaw": "سدان متوسط",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "550 نسخه به‌روزتر خانواده سدان‌های قدیمی MVM با کابین خانوادگی و امکانات بیشتر بود.",
+    "note": "تیپ‌های دستی و اتوماتیک مشخصات متفاوتی دارند.",
+    "sources": [
+      "https://car.ir/prices/mvm"
+    ],
+    "image": "assets/images/cars/MVM_550.jpg"
+  },
+  {
+    "id": "Opel_Mokka",
+    "name": "اوپل موکا",
+    "brand": "Opel",
+    "brandRaw": "Opel",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کوچک",
+    "market": "imported",
+    "statusRaw": "در فهرست مدل‌های وارداتی/بازار ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "Mokka یک کراس‌اوور شهری با ابعاد جمع‌وجور، طراحی متمایز و کابین مدرن است.",
+    "note": "موتور و امکانات نمونه وارداتی بر اساس نسل و تیپ تغییر می‌کند.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Opel_Mokka.jpg"
+  },
+  {
+    "id": "Opel_Corsa",
+    "name": "اوپل کورسا",
+    "brand": "Opel",
+    "brandRaw": "Opel",
+    "body": "hatchback",
+    "bodyRaw": "هاچ‌بک شهری/کامپکت",
+    "market": "imported",
+    "statusRaw": "از مدل‌های وارداتی قابل عرضه در بازار ایران است.",
+    "fuel": "petrol",
+    "description": "Corsa یک هاچ‌بک شهری با ابعاد مناسب، مصرف متعادل و تمرکز بر استفاده روزمره است.",
+    "note": "نسل، موتور و سطح تجهیزات نمونه موجود در ایران باید مشخص شود.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Opel_Corsa.jpg"
+  },
+  {
+    "id": "Opel_Grandland",
+    "name": "اوپل گرندلند",
+    "brand": "Opel",
+    "brandRaw": "Opel",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت/متوسط",
+    "market": "imported",
+    "statusRaw": "در فهرست مدل‌های وارداتی بازار ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "Grandland یک کراس‌اوور خانوادگی با فضای مناسب، طراحی مدرن و نسخه‌های بنزینی یا برقی در نسل‌های جدید است.",
+    "note": "نسل، موتور و تجهیزات نمونه وارداتی باید بررسی شود.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Opel_Grandland.jpg"
+  },
+  {
+    "id": "Xtrim_LX",
+    "name": "اکستریم LX",
+    "brand": "Xtrim",
+    "brandRaw": "Xtrim؛ مدیران خودرو، بر پایه محصولات Exeed",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور پریمیوم کامپکت",
+    "market": "domestic",
+    "statusRaw": "عرضه داخلی محدودتر و رده‌بالا",
+    "fuel": "petrol",
+    "description": "اکستریم LX کراس‌اووری پریمیوم با تمرکز بر طراحی مدرن، کابین مجهز و فناوری‌های کمک‌راننده است. این مدل در بخش بالاتر بازار کراس‌اوورهای ایران قرار می‌گیرد.",
+    "note": "موتور، نوع انتقال نیرو و سطح تجهیزات نسخه ایران باید از کاتالوگ تیپ دقیق خوانده شود.",
+    "sources": [
+      "https://car.ir/prices/m470-xtrim-tx",
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Xtrim_LX.jpg"
+  },
+  {
+    "id": "Xtrim_TXL",
+    "name": "اکستریم TXL",
+    "brand": "Xtrim",
+    "brandRaw": "Xtrim؛ برند لوکس مدیران خودرو با ریشه Exeed",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور متوسط لوکس",
+    "market": "other",
+    "statusRaw": "در فهرست خودروهای بازار ایران قرار دارد.",
+    "fuel": "petrol",
+    "description": "TXL یک کراس‌اوور خانوادگی لوکس با ابعاد متوسط، طراحی مدرن و تمرکز بر رفاه سرنشینان است.",
+    "note": "تجهیزات، موتور و نوع انتقال نیرو به نسخه عرضه‌شده بستگی دارد.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Xtrim_TXL.jpg"
+  },
+  {
+    "id": "Xtrim_VX",
+    "name": "اکستریم VX",
+    "brand": "Xtrim",
+    "brandRaw": "Xtrim؛ برند لوکس مدیران خودرو با ریشه Exeed",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند بزرگ لوکس",
+    "market": "other",
+    "statusRaw": "در فهرست مدل‌های بازار ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "VX بزرگ‌ترین محصول خانواده اکستریم در این مجموعه است و بر کابین جادار، تجهیزات لوکس و سفر خانوادگی تمرکز دارد.",
+    "note": "پیشرانه، تعداد صندلی و امکانات با تیپ و سال عرضه تغییر می‌کند.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Xtrim_VX.jpg"
+  },
+  {
+    "id": "Iran_Khodro_K112",
+    "name": "ایران‌خودرو K112",
+    "brand": "Iran Khodro",
+    "brandRaw": "ایران‌خودرو",
+    "body": "other",
+    "bodyRaw": "خودروی کوچک شهری",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "K112 برای ایجاد گزینه‌ای کوچک و اقتصادی در سبد ایران‌خودرو معرفی شده است.",
+    "note": "مشخصات نهایی، پیشرانه و زمان عرضه ممکن است با برنامه تولید تغییر کند.",
+    "sources": [
+      "https://car.ir/iran-khodro"
+    ],
+    "image": "assets/images/cars/Iran_Khodro_K112.jpg"
+  },
+  {
+    "id": "Iran_Khodro_Arisan_2",
+    "name": "ایران‌خودرو آریسان ۲",
+    "brand": "Iran Khodro",
+    "brandRaw": "ایران‌خودرو",
+    "body": "pickup",
+    "bodyRaw": "وانت سبک شهری",
+    "market": "domestic",
+    "statusRaw": "تولید و عرضه داخلی",
+    "fuel": "petrol",
+    "description": "آریسان ۲ برای حمل بار سبک و استفاده کاری درون‌شهری طراحی شده است. این خودرو به‌دلیل ابعاد مناسب، ساختار ساده و دسترسی نسبتاً آسان به قطعات، بیشتر برای کاربری‌های روزمره و خدماتی استفاده می‌شود.",
+    "note": "موتور، سوخت‌رسانی، تجهیزات و جزئیات فنی ممکن است بین تیپ‌ها و سال‌های تولید تفاوت داشته باشد.",
+    "sources": [
+      "https://saadatrent.com/mag/iran/iranian-cars/",
+      "https://car.ir/prices/iran-khodro"
+    ],
+    "image": "assets/images/cars/Iran_Khodro_Arisan_2.jpg"
+  },
+  {
+    "id": "Iran_Khodro_Tara",
+    "name": "ایران‌خودرو تارا",
+    "brand": "Iran Khodro",
+    "brandRaw": "ایران‌خودرو",
+    "body": "sedan",
+    "bodyRaw": "سدان خانوادگی کلاس C",
+    "market": "domestic",
+    "statusRaw": "تولید و عرضه داخلی",
+    "fuel": "petrol",
+    "description": "تارا یکی از سدان‌های جدیدتر ایران‌خودرو است که در نسخه‌های دستی و اتوماتیک عرضه شده است. طراحی به‌روزتر، کابین خانوادگی و تجهیزات ایمنی و رفاهی بیشتر، آن را در بخش میانی بازار داخلی قرار می‌دهد.",
+    "note": "نوع گیربکس، موتور، امکانات و جزئیات ظاهری باید بر اساس تیپ و سال تولید بررسی شود.",
+    "sources": [
+      "https://saadatrent.com/mag/iran/iranian-cars/",
+      "https://car.ir/prices/iran-khodro"
+    ],
+    "image": "assets/images/cars/Iran_Khodro_Tara.jpg"
+  },
+  {
+    "id": "Iran_Khodro_Dena_Plus",
+    "name": "ایران‌خودرو دنا پلاس",
+    "brand": "Iran Khodro",
+    "brandRaw": "ایران‌خودرو",
+    "body": "sedan",
+    "bodyRaw": "سدان خانوادگی کلاس C",
+    "market": "domestic",
+    "statusRaw": "تولید و عرضه داخلی",
+    "fuel": "petrol",
+    "description": "دنا پلاس سدان خانوادگی ایران‌خودرو است که نسبت به خانواده سمند، طراحی بیرونی و امکانات رفاهی به‌روزتری دارد. فضای کابین و صندوق مناسب، آن را به یکی از گزینه‌های شناخته‌شده بازار داخلی تبدیل کرده است.",
+    "note": "نسخه‌های دستی، توربو و اتوماتیک با تجهیزات متفاوت در بازار دیده می‌شوند؛ مشخصات دقیق باید بر اساس تیپ و سال خودرو بررسی شود.",
+    "sources": [
+      "https://saadatrent.com/mag/iran/iranian-cars/",
+      "https://car.ir/prices/iran-khodro"
+    ],
+    "image": "assets/images/cars/Iran_Khodro_Dena_Plus.jpg"
+  },
+  {
+    "id": "Iran_Khodro_Runna_Plus",
+    "name": "ایران‌خودرو رانا پلاس",
+    "brand": "Iran Khodro",
+    "brandRaw": "ایران‌خودرو",
+    "body": "sedan",
+    "bodyRaw": "سدان کوچک شهری",
+    "market": "domestic",
+    "statusRaw": "تولید و عرضه داخلی",
+    "fuel": "petrol",
+    "description": "رانا پلاس نسخه به‌روزشده رانا است و برای استفاده شهری و خانوادگی سبک طراحی شده است. ابعاد جمع‌وجور، هزینه نگهداری قابل‌مدیریت و دسترسی مناسب به شبکه خدمات ایران‌خودرو از ویژگی‌های اصلی آن هستند.",
+    "note": "تجهیزات ظاهری و فنی بین تیپ‌ها و سال‌های تولید یکسان نیست.",
+    "sources": [
+      "https://saadatrent.com/mag/iran/iranian-cars/",
+      "https://car.ir/prices/iran-khodro"
+    ],
+    "image": "assets/images/cars/Iran_Khodro_Runna_Plus.jpg"
+  },
+  {
+    "id": "Iran_Khodro_Reera",
+    "name": "ایران‌خودرو ری‌را",
+    "brand": "Iran Khodro",
+    "brandRaw": "ایران‌خودرو",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور شهری",
+    "market": "domestic",
+    "statusRaw": "محصول جدیدتر و در حال عرضه در بازار داخلی",
+    "fuel": "petrol",
+    "description": "ری‌را نخستین کراس‌اوور مدرن ایران‌خودرو در سبد فعلی این شرکت است. طراحی مرتفع، کابین خانوادگی و تجهیزات بیشتر نسبت به سدان‌های قدیمی‌تر، جایگاه آن را در بخش کراس‌اوورهای شهری مشخص می‌کند.",
+    "note": "نسخه موتور، گیربکس و سطح تجهیزات ممکن است با تغییر تیپ یا سال عرضه تغییر کند.",
+    "sources": [
+      "https://saadatrent.com/mag/iran/iranian-cars/",
+      "https://bestsellingcarsblog.com/2026/01/iran-full-year-2025-market-up-to-1-2-million-units-saipa-atlas-and-iran-khodro-reera-land/"
+    ],
+    "image": "assets/images/cars/Iran_Khodro_Reera.jpg"
+  },
+  {
+    "id": "Iran_Khodro_Sefir_R7",
+    "name": "ایران‌خودرو سفیر R7",
+    "brand": "Iran Khodro",
+    "brandRaw": "ایران‌خودرو",
+    "body": "crossover",
+    "bodyRaw": "خودروی جدید سواری/کراس‌اوور؛ نسخه عرضه‌شده ملاک است",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "سفیر R7 برای گسترش سبد محصولات جدید ایران‌خودرو معرفی شده است.",
+    "note": "کلاس دقیق، پیشرانه و امکانات بین نسخه‌های بنزینی و پلاگین‌هیبریدی فرق دارد.",
+    "sources": [
+      "https://car.ir/iran-khodro"
+    ],
+    "image": "assets/images/cars/Iran_Khodro_Sefir_R7.jpg"
+  },
+  {
+    "id": "Iran_Khodro_Samand",
+    "name": "ایران‌خودرو سمند",
+    "brand": "Iran Khodro",
+    "brandRaw": "ایران‌خودرو",
+    "body": "sedan",
+    "bodyRaw": "سدان متوسط خانوادگی",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "سمند نخستین سدان ملی ایران‌خودرو بود و با فضای کابین مناسب و قطعات فراوان شناخته می‌شود.",
+    "note": "نسخه‌های LX، EF7 و دوگانه‌سوز مشخصات متفاوتی دارند.",
+    "sources": [
+      "https://car.ir/iran-khodro"
+    ],
+    "image": "assets/images/cars/Iran_Khodro_Samand.jpg"
+  },
+  {
+    "id": "Iran_Khodro_Soren_Plus",
+    "name": "ایران‌خودرو سورن پلاس",
+    "brand": "Iran Khodro",
+    "brandRaw": "ایران‌خودرو",
+    "body": "sedan",
+    "bodyRaw": "سدان خانوادگی",
+    "market": "domestic",
+    "statusRaw": "تولید و عرضه داخلی",
+    "fuel": "petrol",
+    "description": "سورن پلاس ادامه به‌روزشده خانواده سمند است و با ظاهر اصلاح‌شده و تجهیزات بیشتر برای استفاده روزمره و خانوادگی عرضه می‌شود. ساختار فنی آشنا و فراوانی قطعات، از دلایل حضور پررنگ آن در بازار ایران است.",
+    "note": "پیشرانه، استاندارد آلایندگی و تجهیزات بسته به نسخه عرضه‌شده متفاوت است.",
+    "sources": [
+      "https://saadatrent.com/mag/iran/iranian-cars/",
+      "https://car.ir/prices/iran-khodro"
+    ],
+    "image": "assets/images/cars/Iran_Khodro_Soren_Plus.jpg"
+  },
+  {
+    "id": "Iran_Khodro_Luna_GRE",
+    "name": "ایران‌خودرو لونا GRE",
+    "brand": "Iran Khodro",
+    "brandRaw": "ایران‌خودرو",
+    "body": "sedan",
+    "bodyRaw": "سدان برقی کامپکت",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "electric",
+    "description": "لونا GRE برای رفت‌وآمد شهری و کاهش مصرف سوخت با قوای محرکه تمام‌برقی ارائه شده است.",
+    "note": "ظرفیت باتری، برد و تجهیزات نسخه عرضه‌شده باید از کاتالوگ رسمی بررسی شود.",
+    "sources": [
+      "https://car.ir/iran-khodro"
+    ],
+    "image": "assets/images/cars/Iran_Khodro_Luna_GRE.jpg"
+  },
+  {
+    "id": "Bahman_Isuzu_DMax",
+    "name": "ایسوزو D-Max",
+    "brand": "Bahman",
+    "brandRaw": "Isuzu/گروه بهمن",
+    "body": "pickup",
+    "bodyRaw": "پیکاپ دوکابین",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "D-Max پیکاپی کاری و آفرودی با تمرکز بر دوام، ظرفیت بار و قابلیت استفاده در مسیرهای دشوار است.",
+    "note": "نسل و موتور نسخه موجود در ایران باید بررسی شود.",
+    "sources": [
+      "https://car.ir/bahman"
+    ],
+    "image": "assets/images/cars/Bahman_Isuzu_DMax.jpg"
+  },
+  {
+    "id": "BAIC_BJ40",
+    "name": "بایک BJ40",
+    "brand": "BAIC",
+    "brandRaw": "BAIC",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند متوسط آفرودی",
+    "market": "imported",
+    "statusRaw": "در فهرست خودروهای وارداتی بازار ایران قرار دارد.",
+    "fuel": "petrol",
+    "description": "BJ40 یک SUV با ظاهر جعبه‌ای، قابلیت خارج‌جاده‌ای و ساختار مناسب سفر و مسیرهای دشوار است.",
+    "note": "موتور، انتقال نیرو و تجهیزات بر اساس تیپ عرضه‌شده تغییر می‌کند.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/BAIC_BJ40.jpg"
+  },
+  {
+    "id": "BAIC_X55",
+    "name": "بایک X55",
+    "brand": "BAIC",
+    "brandRaw": "BAIC",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت",
+    "market": "imported",
+    "statusRaw": "در فهرست مدل‌های وارداتی بازار ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "X55 یک کراس‌اوور خانوادگی شهری با طراحی مدرن، کابین دیجیتال و ابعاد متعادل است.",
+    "note": "نسل، موتور و امکانات به نسخه وارداتی وابسته است.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/BAIC_X55.jpg"
+  },
+  {
+    "id": "Pars_Khodro_Brilliance_H220",
+    "name": "برلیانس H220",
+    "brand": "پارس‌خودرو/Brilliance",
+    "brandRaw": "پارس‌خودرو/Brilliance",
+    "body": "hatchback",
+    "bodyRaw": "هاچ‌بک کوچک",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "H220 هاچ‌بک شهری برلیانس با ابعاد جمع‌وجور و گیربکس دستی یا اتوماتیک عرضه شد.",
+    "note": "سال تولید و تیپ روی امکانات خودرو اثر دارد.",
+    "sources": [
+      "https://car.ir/saipa"
+    ],
+    "image": "assets/images/cars/Pars_Khodro_Brilliance_H220.jpg"
+  },
+  {
+    "id": "Pars_Khodro_Brilliance_H230",
+    "name": "برلیانس H230",
+    "brand": "پارس‌خودرو/Brilliance",
+    "brandRaw": "پارس‌خودرو/Brilliance",
+    "body": "sedan",
+    "bodyRaw": "سدان کوچک",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "H230 سدان اقتصادی و شهری برلیانس با ابعاد مناسب و کابین ساده بود.",
+    "note": "نسخه‌های دستی و اتوماتیک مشخصات متفاوتی دارند.",
+    "sources": [
+      "https://car.ir/saipa"
+    ],
+    "image": "assets/images/cars/Pars_Khodro_Brilliance_H230.jpg"
+  },
+  {
+    "id": "Pars_Khodro_Brilliance_H320",
+    "name": "برلیانس H320",
+    "brand": "پارس‌خودرو/Brilliance",
+    "brandRaw": "پارس‌خودرو/Brilliance",
+    "body": "hatchback",
+    "bodyRaw": "هاچ‌بک کامپکت",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "H320 هاچ‌بک خانوادگی با کابین مناسب و طراحی شهری بود.",
+    "note": "فیس‌لیفت و تیپ‌های دستی و اتوماتیک تفاوت‌هایی دارند.",
+    "sources": [
+      "https://car.ir/saipa"
+    ],
+    "image": "assets/images/cars/Pars_Khodro_Brilliance_H320.jpg"
+  },
+  {
+    "id": "Pars_Khodro_Brilliance_H330",
+    "name": "برلیانس H330",
+    "brand": "پارس‌خودرو/Brilliance",
+    "brandRaw": "پارس‌خودرو/Brilliance",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "H330 سدان خانوادگی برلیانس با فضای مناسب و نسخه‌های مختلف گیربکس عرضه شد.",
+    "note": "تیپ و سال تولید روی تجهیزات و موتور اثر دارد.",
+    "sources": [
+      "https://car.ir/saipa"
+    ],
+    "image": "assets/images/cars/Pars_Khodro_Brilliance_H330.jpg"
+  },
+  {
+    "id": "Pars_Khodro_Brilliance_V5",
+    "name": "برلیانس V5",
+    "brand": "پارس‌خودرو/Brilliance",
+    "brandRaw": "پارس‌خودرو/Brilliance",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "V5 یک کراس‌اوور خانوادگی قدیمی‌تر برلیانس بود که فضای کابین و ارتفاع بیشتری از سدان‌ها داشت.",
+    "note": "تعداد محدود نمونه‌ها و تفاوت تیپ‌ها باید در نظر گرفته شود.",
+    "sources": [
+      "https://car.ir/saipa"
+    ],
+    "image": "assets/images/cars/Pars_Khodro_Brilliance_V5.jpg"
+  },
+  {
+    "id": "Bahman_Besturn_B30",
+    "name": "بستورن B30",
+    "brand": "Bahman",
+    "brandRaw": "Besturn/گروه بهمن",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "B30 یک سدان خانوادگی اقتصادی از محصولات قدیمی‌تر گروه بهمن بود.",
+    "note": "تولید محدود و تفاوت تیپ‌ها را باید در نظر گرفت.",
+    "sources": [
+      "https://car.ir/bahman"
+    ],
+    "image": "assets/images/cars/Bahman_Besturn_B30.jpg"
+  },
+  {
+    "id": "Bahman_Besturn_B50",
+    "name": "بستورن B50",
+    "brand": "Bahman",
+    "brandRaw": "Besturn/گروه بهمن",
+    "body": "sedan",
+    "bodyRaw": "سدان متوسط",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "B50 یک سدان خانوادگی جادارتر از B30 بود که در دوره‌ای توسط گروه بهمن عرضه شد.",
+    "note": "نسل و تیپ خودروهای موجود در بازار ایران تفاوت دارد.",
+    "sources": [
+      "https://car.ir/bahman"
+    ],
+    "image": "assets/images/cars/Bahman_Besturn_B50.jpg"
+  },
+  {
+    "id": "Bestune_B70",
+    "name": "بستون B70",
+    "brand": "Bestune",
+    "brandRaw": "Bestune؛ گروه FAW",
+    "body": "sedan",
+    "bodyRaw": "سدان/لیفت‌بک متوسط",
+    "market": "other",
+    "statusRaw": "در فهرست مدل‌های بازار ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "B70 یک خودروی خانوادگی با کابین جادار، طراحی مدرن و تمرکز بر راحتی سفر است.",
+    "note": "بدنه، موتور و تجهیزات با نسل و تیپ متفاوت است.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Bestune_B70.jpg"
+  },
+  {
+    "id": "Bestune_NAT",
+    "name": "بستون NAT",
+    "brand": "Bestune",
+    "brandRaw": "Bestune؛ گروه FAW چین",
+    "body": "crossover",
+    "bodyRaw": "خودروی برقی چندمنظوره/تاکسی شهری",
+    "market": "imported",
+    "statusRaw": "در فهرست مدل‌های وارداتی یا قابل عرضه بازار ایران دیده می‌شود.",
+    "fuel": "electric",
+    "description": "NAT یک خودروی برقی کاربردی با تمرکز بر فضای کابین و بهره‌برداری شهری است و در بعضی بازارها برای ناوگان حمل‌ونقل عرضه شده است.",
+    "note": "برد، ظرفیت باتری و چیدمان کابین به نسخه واردشده وابسته است.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Bestune_NAT.jpg"
+  },
+  {
+    "id": "Bestune_T77",
+    "name": "بستون T77",
+    "brand": "Bestune",
+    "brandRaw": "Bestune؛ برند گروه FAW چین",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت",
+    "market": "other",
+    "statusRaw": "در فهرست مدل‌های بازار ایران قرار دارد.",
+    "fuel": "petrol",
+    "description": "T77 یک کراس‌اوور خانوادگی با فضای کابین مناسب و طراحی مدرن است که برای استفاده شهری و سفرهای خانوادگی عرضه می‌شود.",
+    "note": "مشخصات موتور، گیربکس و تجهیزات بسته به تیپ و سال تولید فرق دارد.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Bestune_T77.jpg"
+  },
+  {
+    "id": "Bahman_Inovi",
+    "name": "بهمن Inovi",
+    "brand": "Bahman",
+    "brandRaw": "گروه بهمن؛ مدل جدید عرضه‌شده در فهرست بازار ایران",
+    "body": "other",
+    "bodyRaw": "مدل نوین سواری؛ کلاس و تیپ نهایی به نسخه عرضه‌شده وابسته است",
+    "market": "other",
+    "statusRaw": "نام آن در فهرست مدل‌های جدید بازار ایران آمده است.",
+    "fuel": "petrol",
+    "description": "Inovi از محصولات جدیدی است که برای توسعه سبد بهمن و پاسخ به نیازهای نوین بازار معرفی شده است. برای این مدل باید مشخصات نسخه نهایی نمایندگی را ملاک قرار داد.",
+    "note": "مشخصات فنی، قوای محرکه و امکانات ممکن است بین نسخه‌های وارداتی یا عرضه‌شده تفاوت داشته باشد.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Bahman_Inovi.jpg"
+  },
+  {
+    "id": "Bahman_Inroads",
+    "name": "بهمن اینرودز",
+    "brand": "Bahman",
+    "brandRaw": "گروه بهمن",
+    "body": "van",
+    "bodyRaw": "ون یا خودروی تجاری سبک",
+    "market": "domestic",
+    "statusRaw": "عرضه داخلی",
+    "fuel": "petrol",
+    "description": "اینرودز خودرویی جعبه‌ای و کاربردی برای حمل بار سبک و خدمات شهری است. فضای بار، دسترسی آسان و ساختار ساده، آن را برای کسب‌وکارهای کوچک و ناوگان خدماتی مناسب می‌کند.",
+    "note": "نسخه و تجهیزات تجاری ممکن است بر اساس سال تولید و نوع کاربری متفاوت باشد.",
+    "sources": [
+      "https://actgroup.ir/bahman-motor/",
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Bahman_Inroads.jpg"
+  },
+  {
+    "id": "Bahman_Dignity_Prime",
+    "name": "بهمن دیگنیتی پرایم",
+    "brand": "Bahman",
+    "brandRaw": "گروه بهمن",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کوپه",
+    "market": "domestic",
+    "statusRaw": "عرضه داخلی",
+    "fuel": "petrol",
+    "description": "دیگنیتی پرایم کراس‌اووری کوپه‌مانند با طراحی اسپرت و فضای مناسب برای استفاده خانوادگی است. خط سقف شیب‌دار و فرم بدنه آن را از کراس‌اوورهای جعبه‌ای معمولی متمایز می‌کند.",
+    "note": "تجهیزات، موتور و جعبه‌دنده با توجه به تیپ و سال عرضه متفاوت است.",
+    "sources": [
+      "https://actgroup.ir/bahman-motor/",
+      "https://iranev.net/importer/bahman-motor/"
+    ],
+    "image": "assets/images/cars/Bahman_Dignity_Prime.jpg"
+  },
+  {
+    "id": "Bahman_Dignity_Prestige",
+    "name": "بهمن دیگنیتی پرستیژ",
+    "brand": "Bahman",
+    "brandRaw": "گروه بهمن",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کوپه",
+    "market": "domestic",
+    "statusRaw": "عرضه داخلی",
+    "fuel": "petrol",
+    "description": "دیگنیتی پرستیژ نسخه قوی‌تر و مجهزتر خانواده دیگنیتی است و با سقف شیب‌دار، ظاهر اسپرت و کابین خانوادگی شناخته می‌شود. این خودرو برای خریدارانی طراحی شده که ظاهر کوپه‌مانند را در کنار فضای کراس‌اوور می‌خواهند.",
+    "note": "موتور، توان، گیربکس و تجهیزات نسخه پرستیژ با دیگنیتی پرایم تفاوت دارد.",
+    "sources": [
+      "https://actgroup.ir/bahman-motor/",
+      "https://iranev.net/importer/bahman-motor/"
+    ],
+    "image": "assets/images/cars/Bahman_Dignity_Prestige.jpg"
+  },
+  {
+    "id": "Bahman_Respect_2",
+    "name": "بهمن رسپکت ۲",
+    "brand": "Bahman",
+    "brandRaw": "گروه بهمن",
+    "body": "sedan",
+    "bodyRaw": "سدان خانوادگی کلاس C",
+    "market": "domestic",
+    "statusRaw": "عرضه داخلی",
+    "fuel": "petrol",
+    "description": "رسپکت ۲ سدان خانوادگی گروه بهمن است که با طراحی نسبتاً مدرن، کابین راحت و تجهیزات رفاهی برای رقابت در بخش سدان‌های متوسط عرضه شده است.",
+    "note": "نوع گیربکس، موتور، فیس‌لیفت و سطح امکانات بر اساس نسخه و سال عرضه تغییر می‌کند.",
+    "sources": [
+      "https://actgroup.ir/bahman-motor/",
+      "https://iranev.net/importer/bahman-motor/"
+    ],
+    "image": "assets/images/cars/Bahman_Respect_2.jpg"
+  },
+  {
+    "id": "Bahman_Fidelity_Elite",
+    "name": "بهمن فیدلیتی الیت",
+    "brand": "Bahman",
+    "brandRaw": "گروه بهمن",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور خانوادگی",
+    "market": "domestic",
+    "statusRaw": "عرضه داخلی",
+    "fuel": "petrol",
+    "description": "فیدلیتی الیت نسخه به‌روزشده خانواده فیدلیتی است و با کابین جادار، امکانات رفاهی زیاد و فرم کراس‌اوور خانوادگی عرضه می‌شود. خانواده فیدلیتی در ایران با تیپ‌های چندنفره و سطح تجهیزات متفاوت شناخته می‌شود.",
+    "note": "تعداد صندلی، موتور، گیربکس و امکانات باید بر اساس تیپ دقیق خودرو بررسی شود.",
+    "sources": [
+      "https://actgroup.ir/bahman-motor/",
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Bahman_Fidelity_Elite.jpg"
+  },
+  {
+    "id": "Bahman_Landmark",
+    "name": "بهمن لندمارک",
+    "brand": "Bahman",
+    "brandRaw": "گروه بهمن",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند متوسط",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "Landmark شاسی‌بلندی خانوادگی با ساختار مناسب سفر و مسیرهای خارج‌جاده‌ای بود.",
+    "note": "نمونه‌های بازار ایران از نظر موتور و انتقال نیرو یکسان نیستند.",
+    "sources": [
+      "https://car.ir/bahman"
+    ],
+    "image": "assets/images/cars/Bahman_Landmark.jpg"
+  },
+  {
+    "id": "Bahman_Caro",
+    "name": "بهمن کارو",
+    "brand": "Bahman",
+    "brandRaw": "گروه بهمن",
+    "body": "other",
+    "bodyRaw": "خودروی سواری کوچک/اقتصادی",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "کارو از خودروهای کوچک و اقتصادی عرضه‌شده در دوره‌های قدیمی فعالیت گروه بهمن بود.",
+    "note": "اطلاعات و مشخصات بسته به سال تولید و نسخه موجود متفاوت است.",
+    "sources": [
+      "https://car.ir/bahman"
+    ],
+    "image": "assets/images/cars/Bahman_Caro.jpg"
+  },
+  {
+    "id": "Bahman_Capra_U",
+    "name": "بهمن کاپرا U",
+    "brand": "Bahman",
+    "brandRaw": "گروه بهمن",
+    "body": "pickup",
+    "bodyRaw": "پیکاپ دوکابین",
+    "market": "domestic",
+    "statusRaw": "عرضه داخلی",
+    "fuel": "petrol",
+    "description": "کاپرا U پیکاپی کاربردی برای حمل بار، استفاده کاری و مسیرهای خارج‌شهری است. جایگاه آن در سبد بهمن بیشتر بر توان حمل بار، استحکام و قابلیت استفاده در مسیرهای متنوع تمرکز دارد.",
+    "note": "ظرفیت بار، موتور، نوع انتقال نیرو و تجهیزات بین تیپ‌ها و سال‌های عرضه متفاوت است.",
+    "sources": [
+      "https://actgroup.ir/bahman-motor/",
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Bahman_Capra_U.jpg"
+  },
+  {
+    "id": "Beijing_X7",
+    "name": "بیجینگ X7",
+    "brand": "Beijing؛ برند گروه BAIC",
+    "brandRaw": "Beijing؛ برند گروه BAIC",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور متوسط",
+    "market": "imported",
+    "statusRaw": "در فهرست مدل‌های وارداتی بازار ایران قرار دارد.",
+    "fuel": "petrol",
+    "description": "X7 یک کراس‌اوور خانوادگی با کابین جادار، نمایشگرهای دیجیتال و طراحی مدرن است.",
+    "note": "پیشرانه و تجهیزات با نسخه وارداتی و تیپ انتخابی تغییر می‌کند.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Beijing_X7.jpg"
+  },
+  {
+    "id": "BMW_3_Series",
+    "name": "بی‌ام‌و سری ۳",
+    "brand": "BMW",
+    "brandRaw": "BMW",
+    "body": "sedan",
+    "bodyRaw": "سدان لوکس کامپکت/اجرایی",
+    "market": "imported",
+    "statusRaw": "از خودروهای وارداتی و شناخته‌شده بازار ایران است.",
+    "fuel": "petrol",
+    "description": "سری ۳ بر هندلینگ، کیفیت کابین، عملکرد رانندگی و فناوری‌های لوکس تمرکز دارد و در نسل‌های مختلف در ایران حضور داشته است.",
+    "note": "نسل، موتور، تجهیزات و قیمت نمونه‌های موجود در بازار ایران متفاوت است.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/BMW_3_Series.jpg"
+  },
+  {
+    "id": "BYD_Atto_3",
+    "name": "بی‌وای‌دی Atto 3",
+    "brand": "BYD",
+    "brandRaw": "BYD",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت تمام‌برقی",
+    "market": "imported",
+    "statusRaw": "در فهرست مدل‌های برقی وارداتی بازار ایران قرار دارد.",
+    "fuel": "electric",
+    "description": "Atto 3 یک کراس‌اوور برقی خانوادگی با کابین مدرن، فضای مناسب و تمرکز بر رانندگی شهری است.",
+    "note": "ظرفیت باتری، برد و تجهیزات با نسخه وارداتی تغییر می‌کند.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/BYD_Atto_3.jpg"
+  },
+  {
+    "id": "BYD_Dolphin",
+    "name": "بی‌وای‌دی Dolphin",
+    "brand": "BYD",
+    "brandRaw": "BYD",
+    "body": "hatchback",
+    "bodyRaw": "هاچ‌بک کامپکت تمام‌برقی",
+    "market": "imported",
+    "statusRaw": "در فهرست خودروهای برقی وارداتی/قابل عرضه ایران دیده می‌شود.",
+    "fuel": "electric",
+    "description": "Dolphin یک هاچ‌بک برقی شهری با کابین کاربردی و ابعاد مناسب رفت‌وآمد روزانه است.",
+    "note": "برد، باتری و تجهیزات مطابق نسخه وارداتی باید بررسی شود.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/BYD_Dolphin.jpg"
+  },
+  {
+    "id": "BYD_Han",
+    "name": "بی‌وای‌دی Han",
+    "brand": "BYD",
+    "brandRaw": "BYD",
+    "body": "sedan",
+    "bodyRaw": "سدان بزرگ برقی یا پلاگین‌هیبریدی",
+    "market": "imported",
+    "statusRaw": "در فهرست خودروهای وارداتی/برقی بازار ایران دیده می‌شود.",
+    "fuel": "hybrid",
+    "description": "Han یک سدان لوکس با تمرکز بر شتاب، فناوری برقی و کیفیت کابین است و در نسخه‌های مختلف عرضه شده است.",
+    "note": "نوع سامانه محرکه و برد به تیپ وارداتی بستگی دارد.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/BYD_Han.jpg"
+  },
+  {
+    "id": "BYD_Qin_Plus",
+    "name": "بی‌وای‌دی Qin Plus",
+    "brand": "BYD",
+    "brandRaw": "BYD",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت برقی یا پلاگین‌هیبریدی",
+    "market": "imported",
+    "statusRaw": "در فهرست مدل‌های وارداتی بازار ایران دیده می‌شود.",
+    "fuel": "hybrid",
+    "description": "Qin Plus یک سدان خانوادگی با نسخه‌های برقی و پلاگین‌هیبریدی است که برای مصرف پایین و استفاده روزمره طراحی شده است.",
+    "note": "نوع سامانه قوای محرکه، باتری و برد به نسخه وارداتی بستگی دارد.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/BYD_Qin_Plus.jpg"
+  },
+  {
+    "id": "BYD_Seagull",
+    "name": "بی‌وای‌دی Seagull",
+    "brand": "BYD",
+    "brandRaw": "BYD",
+    "body": "hatchback",
+    "bodyRaw": "هاچ‌بک شهری تمام‌برقی",
+    "market": "imported",
+    "statusRaw": "در فهرست خودروهای وارداتی/برقی قابل عرضه ایران دیده می‌شود.",
+    "fuel": "electric",
+    "description": "Seagull یک خودروی کوچک برقی برای رفت‌وآمد روزانه است و بر ابعاد شهری، مصرف انرژی پایین و هزینه استفاده کمتر تمرکز دارد.",
+    "note": "ظرفیت باتری و برد عملی با نسخه وارداتی و شرایط آب‌وهوایی متفاوت است.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/BYD_Seagull.jpg"
+  },
+  {
+    "id": "BYD_Song_Plus",
+    "name": "بی‌وای‌دی Song Plus",
+    "brand": "BYD",
+    "brandRaw": "BYD",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت برقی یا پلاگین‌هیبریدی",
+    "market": "imported",
+    "statusRaw": "در فهرست خودروهای وارداتی بازار ایران قرار دارد.",
+    "fuel": "hybrid",
+    "description": "Song Plus یک کراس‌اوور خانوادگی با تمرکز بر فضای کابین، مصرف پایین و فناوری برقی/هیبریدی است.",
+    "note": "مشخصات باتری، برد و انتقال نیرو بر اساس نسخه عرضه‌شده فرق می‌کند.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/BYD_Song_Plus.jpg"
+  },
+  {
+    "id": "BYD_Tang",
+    "name": "بی‌وای‌دی Tang",
+    "brand": "BYD",
+    "brandRaw": "BYD",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند متوسط تا بزرگ برقی یا پلاگین‌هیبریدی",
+    "market": "imported",
+    "statusRaw": "در فهرست مدل‌های وارداتی بازار ایران قرار دارد.",
+    "fuel": "hybrid",
+    "description": "Tang یک SUV خانوادگی با فضای جادار، تجهیزات زیاد و نسخه‌های برقی یا هیبریدی است.",
+    "note": "تعداد صندلی، باتری و برد با مدل و تیپ متفاوت است.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/BYD_Tang.jpg"
+  },
+  {
+    "id": "Tank_300",
+    "name": "تانک ۳۰۰",
+    "brand": "Tank",
+    "brandRaw": "Tank؛ گروه Great Wall Motor",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند آفرودی متوسط",
+    "market": "imported",
+    "statusRaw": "در فهرست خودروهای وارداتی/قابل عرضه ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "Tank 300 با شاسی و ظاهر آفرودی، فاصله مناسب از زمین و تمرکز بر مسیرهای خارج جاده‌ای شناخته می‌شود؛ در شهر نیز به‌عنوان SUV خانوادگی استفاده می‌شود.",
+    "note": "انتقال نیرو، موتور و تجهیزات براساس تیپ وارداتی متفاوت است.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Tank_300.jpg"
+  },
+  {
+    "id": "Tank_700",
+    "name": "تانک ۷۰۰",
+    "brand": "Tank",
+    "brandRaw": "Tank؛ برند شاسی‌بلندهای لوکس گروه گریت‌وال موتورز",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند بزرگ و لوکس",
+    "market": "imported",
+    "statusRaw": "در فهرست خودروهای قابل عرضه/وارداتی بازار ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "Tank 700 یک شاسی‌بلند بزرگ با تمرکز بر توانایی جاده‌ای، تجهیزات لوکس و فضای کابین گسترده است و در رده بالای محصولات Tank قرار می‌گیرد.",
+    "note": "تعداد صندلی، موتور و تجهیزات بر اساس تیپ و بازار مقصد متفاوت است.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Tank_700.jpg"
+  },
+  {
+    "id": "Renault_Tondar_Pickup",
+    "name": "تندر پیکاپ",
+    "brand": "Renault",
+    "brandRaw": "رنو/پارس‌خودرو",
+    "body": "pickup",
+    "bodyRaw": "وانت سبک",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "تندر پیکاپ نسخه باری خانواده لوگان برای حمل بار سبک و استفاده کاری شهری بود.",
+    "note": "ظرفیت بار و تجهیزات نمونه‌ها با سال تولید فرق دارد.",
+    "sources": [
+      "https://car.ir/iran-khodro"
+    ],
+    "image": "assets/images/cars/Renault_Tondar_Pickup.jpg"
+  },
+  {
+    "id": "Toyota_RAV4",
+    "name": "تویوتا RAV4",
+    "brand": "Toyota",
+    "brandRaw": "Toyota",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت/متوسط",
+    "market": "imported",
+    "statusRaw": "از مدل‌های شناخته‌شده وارداتی بازار ایران است.",
+    "fuel": "petrol",
+    "description": "RAV4 یک کراس‌اوور خانوادگی با دوام شناخته‌شده، فضای کابین مناسب و نسخه‌های بنزینی یا هیبریدی در نسل‌های مختلف است.",
+    "note": "نسل، موتور، نوع انتقال نیرو و تجهیزات نسخه وارداتی را باید جداگانه بررسی کرد.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Toyota_RAV4.jpg"
+  },
+  {
+    "id": "Toyota_Fortuner",
+    "name": "تویوتا فورچونر",
+    "brand": "Toyota",
+    "brandRaw": "Toyota",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند متوسط شاسی‌بلند/آفرودی",
+    "market": "imported",
+    "statusRaw": "در فهرست مدل‌های وارداتی بازار ایران قرار دارد.",
+    "fuel": "petrol",
+    "description": "Fortuner یک SUV بدنه‌روی‌شاسی با توانایی مناسب در مسیرهای دشوار، فضای خانوادگی و در برخی نسخه‌ها سه ردیف صندلی است.",
+    "note": "موتور، تعداد صندلی و انتقال نیرو به نسل و تیپ وارداتی وابسته است.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Toyota_Fortuner.jpg"
+  },
+  {
+    "id": "Toyota_Land_Cruiser",
+    "name": "تویوتا لندکروزر",
+    "brand": "Toyota",
+    "brandRaw": "Toyota",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند بزرگ آفرودی",
+    "market": "imported",
+    "statusRaw": "از خودروهای وارداتی و قدیمیِ شناخته‌شده بازار ایران است.",
+    "fuel": "petrol",
+    "description": "Land Cruiser به استحکام، توانایی خارج‌جاده‌ای، فضای کابین و دوام بالا شهرت دارد و در نسل‌های مختلف در ایران حضور داشته است.",
+    "note": "نسل، موتور و تجهیزات خودروهای موجود در بازار ایران بسیار متنوع است.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Toyota_Land_Cruiser.jpg"
+  },
+  {
+    "id": "Toyota_Land_Cruiser_Prado",
+    "name": "تویوتا لندکروزر پرادو",
+    "brand": "Toyota",
+    "brandRaw": "Toyota",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند متوسط آفرودی",
+    "market": "imported",
+    "statusRaw": "از مدل‌های وارداتی شناخته‌شده بازار ایران است.",
+    "fuel": "petrol",
+    "description": "Prado شاسی‌بلندی مناسب سفر و مسیرهای خارج جاده‌ای است که نسبت به لندکروزر بزرگ‌تر، ابعاد جمع‌وجورتری دارد.",
+    "note": "نسل، موتور، گیربکس و تجهیزات خودروهای موجود در بازار ایران متفاوت است.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Toyota_Land_Cruiser_Prado.jpg"
+  },
+  {
+    "id": "Toyota_Hiace",
+    "name": "تویوتا هایس",
+    "brand": "Toyota",
+    "brandRaw": "Toyota",
+    "body": "van",
+    "bodyRaw": "ون/خودروی چندمنظوره تجاری",
+    "market": "imported",
+    "statusRaw": "از مدل‌های وارداتی و تجاری شناخته‌شده بازار ایران است.",
+    "fuel": "petrol",
+    "description": "Hiace برای جابه‌جایی سرنشین یا بار سبک طراحی شده و به دوام و کاربردپذیری معروف است.",
+    "note": "تعداد صندلی، طول بدنه و نوع موتور بر اساس نسخه وارداتی تغییر می‌کند.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Toyota_Hiace.jpg"
+  },
+  {
+    "id": "Toyota_Highlander",
+    "name": "تویوتا هایلندر",
+    "brand": "Toyota",
+    "brandRaw": "Toyota",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند متوسط/بزرگ خانوادگی",
+    "market": "imported",
+    "statusRaw": "در فهرست خودروهای وارداتی بازار ایران دیده می‌شود.",
+    "fuel": "hybrid",
+    "description": "Highlander یک SUV خانوادگی جادار است که در برخی نسل‌ها سه ردیف صندلی و نسخه هیبریدی دارد.",
+    "note": "نسل، تعداد صندلی و نوع پیشرانه نسخه وارداتی باید بررسی شود.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Toyota_Highlander.jpg"
+  },
+  {
+    "id": "Toyota_Hilux",
+    "name": "تویوتا هایلوکس",
+    "brand": "Toyota",
+    "brandRaw": "Toyota",
+    "body": "pickup",
+    "bodyRaw": "پیکاپ دوکابین/خودروی کاری",
+    "market": "imported",
+    "statusRaw": "از پیکاپ‌های وارداتی شناخته‌شده بازار ایران است.",
+    "fuel": "petrol",
+    "description": "Hilux برای حمل بار، سفر و مسیرهای خارج‌جاده‌ای طراحی شده و در نسخه‌های دوچرخ یا چهارچرخ محرک عرضه می‌شود.",
+    "note": "نسل، موتور، ظرفیت بار و انتقال نیرو با نمونه وارداتی تفاوت دارد.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Toyota_Hilux.jpg"
+  },
+  {
+    "id": "Toyota_Corolla",
+    "name": "تویوتا کرولا",
+    "brand": "Toyota",
+    "brandRaw": "تویوتا",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت",
+    "market": "imported",
+    "statusRaw": "وارداتی جدید و حاضر در بازار خودرو",
+    "fuel": "petrol",
+    "description": "کرولا سدان خانوادگی و شهری تویوتا است و به دوام، مصرف مناسب و بازار خدمات شناخته می‌شود. مدل‌های جدید واردشده به ایران شامل نسخه‌های بنزینی و در برخی عرضه‌ها هیبریدی هستند.",
+    "note": "موتور، توربو یا هیبریدی بودن و سطح تجهیزات بر اساس مدل سال و شرکت واردکننده تغییر می‌کند.",
+    "sources": [
+      "https://car.ir/prices/toyota",
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Toyota_Corolla.jpg"
+  },
+  {
+    "id": "Toyota_Corolla_Cross",
+    "name": "تویوتا کرولا کراس",
+    "brand": "Toyota",
+    "brandRaw": "تویوتا",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت هیبریدی",
+    "market": "imported",
+    "statusRaw": "وارداتی جدید",
+    "fuel": "hybrid",
+    "description": "کرولا کراس نسخه مرتفع و خانوادگی خانواده کرولا است و در عرضه‌های ایران بیشتر با سامانه هیبریدی شناخته می‌شود. ارتفاع بیشتر، فضای کابین کاربردی و مصرف پایین‌تر در شهر از ویژگی‌های اصلی آن هستند.",
+    "note": "مدل سال، باتری، موتور بنزینی و تجهیزات با توجه به شرکت واردکننده متفاوت است.",
+    "sources": [
+      "https://car.ir/prices/toyota",
+      "https://car.ir/news/32241-toyota-corolla-cross-nadin"
+    ],
+    "image": "assets/images/cars/Toyota_Corolla_Cross.jpg"
+  },
+  {
+    "id": "Toyota_Camry",
+    "name": "تویوتا کمری",
+    "brand": "Toyota",
+    "brandRaw": "Toyota",
+    "body": "sedan",
+    "bodyRaw": "سدان متوسط خانوادگی",
+    "market": "imported",
+    "statusRaw": "از سدان‌های وارداتی شناخته‌شده بازار ایران است.",
+    "fuel": "petrol",
+    "description": "Camry به سواری راحت، دوام، فضای کابین مناسب و عرضه در نسخه‌های بنزینی یا هیبریدی شهرت دارد.",
+    "note": "نسل، موتور و تجهیزات نمونه‌های مختلف موجود در ایران متفاوت است.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Toyota_Camry.jpg"
+  },
+  {
+    "id": "Toyota_Yaris",
+    "name": "تویوتا یاریس",
+    "brand": "Toyota",
+    "brandRaw": "تویوتا",
+    "body": "hatchback",
+    "bodyRaw": "خودروی کوچک شهری؛ در بازار ایران بیشتر به شکل سدان یا هاچ‌بک بسته به نسل",
+    "market": "imported",
+    "statusRaw": "وارداتی",
+    "fuel": "petrol",
+    "description": "یاریس خودروی کوچک و کم‌مصرف تویوتا برای استفاده شهری است. ابعاد جمع‌وجور، هزینه استفاده پایین‌تر و قابلیت اطمینان، ویژگی‌هایی هستند که آن را در بازار وارداتی ایران جذاب می‌کنند.",
+    "note": "نسل‌های مختلف یاریس بدنه، موتور و تجهیزات کاملاً متفاوتی دارند؛ فایل تصویر بر اساس مدل کلی نام‌گذاری شده است.",
+    "sources": [
+      "https://car.ir/prices/toyota",
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Toyota_Yaris.jpg"
+  },
+  {
+    "id": "Saipa_Tiba_2",
+    "name": "تیبا ۲",
+    "brand": "Saipa",
+    "brandRaw": "سایپا",
+    "body": "hatchback",
+    "bodyRaw": "هاچ‌بک شهری",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "تیبا ۲ نسخه هاچ‌بک خانواده تیبا با ابعاد شهری و هزینه نگهداری نسبتاً پایین بود.",
+    "note": "تیپ‌های EX، پلاس و سال تولید تفاوت‌های تجهیزاتی دارند.",
+    "sources": [
+      "https://car.ir/saipa"
+    ],
+    "image": "assets/images/cars/Saipa_Tiba_2.jpg"
+  },
+  {
+    "id": "Tigard_X35_Prime",
+    "name": "تیگارد X35 Prime",
+    "brand": "Tigard",
+    "brandRaw": "Tigard؛ برند بازار ایران",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور شهری کامپکت",
+    "market": "other",
+    "statusRaw": "در فهرست مدل‌های بازار ایران قرار دارد.",
+    "fuel": "petrol",
+    "description": "X35 Prime یک کراس‌اوور جمع‌وجور برای استفاده شهری و خانوادگی است و نسخه Prime طراحی و تجهیزات به‌روزشده‌تری ارائه می‌کند.",
+    "note": "موتور، گیربکس و آپشن‌ها با نسخه عرضه‌شده متفاوت است.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Tigard_X35_Prime.jpg"
+  },
+  {
+    "id": "Jetta_VS5",
+    "name": "جتا VS5",
+    "brand": "Jetta",
+    "brandRaw": "Jetta؛ برند مشترک گروه فولکس‌واگن و FAW در چین",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت",
+    "market": "imported",
+    "statusRaw": "در فهرست خودروهای وارداتی بازار ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "VS5 یک کراس‌اوور خانوادگی با ابعاد مناسب شهر، کابین کاربردی و مهندسی نزدیک به خانواده فولکس‌واگن است.",
+    "note": "موتور، انتقال نیرو و امکانات ایمنی براساس تیپ وارداتی متفاوت است.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Jetta_VS5.jpg"
+  },
+  {
+    "id": "Jetta_VS7",
+    "name": "جتا VS7",
+    "brand": "Jetta",
+    "brandRaw": "Jetta؛ برند مشترک فولکس‌واگن و FAW",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور متوسط",
+    "market": "imported",
+    "statusRaw": "در فهرست مدل‌های وارداتی بازار ایران قرار دارد.",
+    "fuel": "petrol",
+    "description": "VS7 نسخه بزرگ‌تر خانواده جتا است و برای فضای کابین بیشتر و استفاده خانوادگی طراحی شده است.",
+    "note": "مشخصات موتور و سطح تجهیزات بر اساس بازار مقصد و تیپ عرضه تغییر می‌کند.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Jetta_VS7.jpg"
+  },
+  {
+    "id": "JAC_J3",
+    "name": "جک J3",
+    "brand": "JAC",
+    "brandRaw": "JAC/کرمان موتور",
+    "body": "hatchback",
+    "bodyRaw": "سدان یا هاچ‌بک کوچک",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "J3 از نخستین محصولات جک در ایران بود و برای استفاده شهری و اقتصادی عرضه شد.",
+    "note": "نوع بدنه و تیپ خودروهای موجود متفاوت است.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/JAC_J3.jpg"
+  },
+  {
+    "id": "JAC_J5",
+    "name": "جک J5",
+    "brand": "JAC",
+    "brandRaw": "JAC/کرمان موتور",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "J5 یک سدان خانوادگی با فضای کابین مناسب و نسخه‌های دستی و اتوماتیک بود.",
+    "note": "موتور و گیربکس نسخه‌های مختلف متفاوت است.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/JAC_J5.jpg"
+  },
+  {
+    "id": "JAC_JS4",
+    "name": "جک JS4",
+    "brand": "JAC",
+    "brandRaw": "JAC",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت",
+    "market": "other",
+    "statusRaw": "در فهرست مدل‌های بازار ایران قرار دارد.",
+    "fuel": "petrol",
+    "description": "JS4 یک کراس‌اوور شهری با طراحی مدرن، ابعاد متعادل و کابین مناسب خانواده است.",
+    "note": "مشخصات نسخه عرضه‌شده در ایران باید از کاتالوگ رسمی بررسی شود.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/JAC_JS4.jpg"
+  },
+  {
+    "id": "JAC_S3",
+    "name": "جک S3",
+    "brand": "JAC",
+    "brandRaw": "JAC",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور شهری کوچک",
+    "market": "other",
+    "statusRaw": "از مدل‌های شناخته‌شده بازار ایران است.",
+    "fuel": "petrol",
+    "description": "S3 یک کراس‌اوور جمع‌وجور برای رفت‌وآمد شهری و استفاده خانوادگی روزمره است.",
+    "note": "نسخه مونتاژی، موتور و تجهیزات ممکن است با مدل‌های صادراتی تفاوت داشته باشد.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/JAC_S3.jpg"
+  },
+  {
+    "id": "JAC_S5",
+    "name": "جک S5",
+    "brand": "JAC",
+    "brandRaw": "JAC",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت",
+    "market": "imported",
+    "statusRaw": "از خودروهای شناخته‌شده مونتاژی بازار ایران است.",
+    "fuel": "petrol",
+    "description": "S5 یک کراس‌اوور خانوادگی با سابقه حضور طولانی در ایران و فضای مناسب برای استفاده شهری و سفر است.",
+    "note": "موتور، گیربکس و امکانات در نسخه‌های مختلف مونتاژی تفاوت دارد.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/JAC_S5.jpg"
+  },
+  {
+    "id": "Geely_Azkarra",
+    "name": "جیلی آزکارا",
+    "brand": "Geely",
+    "brandRaw": "Geely",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت",
+    "market": "imported",
+    "statusRaw": "در فهرست خودروهای وارداتی/قابل عرضه بازار ایران قرار دارد.",
+    "fuel": "hybrid",
+    "description": "Azkarra یک کراس‌اوور خانوادگی با امکانات مناسب و در برخی نسخه‌ها سامانه هیبریدی است.",
+    "note": "نسل، موتور و نوع سامانه محرکه نسخه وارداتی باید بررسی شود.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Geely_Azkarra.jpg"
+  },
+  {
+    "id": "Geely_Emgrand",
+    "name": "جیلی امگرند",
+    "brand": "Geely",
+    "brandRaw": "Geely",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت/متوسط",
+    "market": "imported",
+    "statusRaw": "از مدل‌های وارداتی یا مونتاژی شناخته‌شده بازار ایران است.",
+    "fuel": "petrol",
+    "description": "Emgrand یک سدان خانوادگی با فضای مناسب، هزینه استفاده متعادل و طراحی به‌روز در نسل‌های جدید است.",
+    "note": "نسل و مشخصات نسخه عرضه‌شده در ایران باید مشخص شود.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Geely_Emgrand.jpg"
+  },
+  {
+    "id": "Geely_Coolray",
+    "name": "جیلی کول‌ری",
+    "brand": "Geely",
+    "brandRaw": "Geely",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور شهری کوچک/کامپکت",
+    "market": "imported",
+    "statusRaw": "در فهرست مدل‌های وارداتی بازار ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "Coolray یک کراس‌اوور شهری اسپرت با ابعاد جمع‌وجور، کابین مدرن و طراحی جوان‌پسند است.",
+    "note": "موتور و گیربکس نمونه وارداتی ملاک مشخصات فنی است.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Geely_Coolray.jpg"
+  },
+  {
+    "id": "Dongfeng_H30_Cross",
+    "name": "دانگ‌فنگ H30 کراس",
+    "brand": "Iran Khodro",
+    "brandRaw": "دانگ‌فنگ/ایران‌خودرو",
+    "body": "crossover",
+    "bodyRaw": "هاچ‌بک کراس‌اوور شهری",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "H30 Cross با ارتفاع بیشتر از هاچ‌بک‌های معمول، فضای کاربردی و تجهیزات شهری عرضه شد.",
+    "note": "بیشتر نمونه‌های بازار ایران با موتور و گیربکس مشخص عرضه شده‌اند، اما سال تولید مهم است.",
+    "sources": [
+      "https://car.ir/iran-khodro"
+    ],
+    "image": "assets/images/cars/Dongfeng_H30_Cross.jpg"
+  },
+  {
+    "id": "Dongfeng_M5",
+    "name": "دانگ‌فنگ M5",
+    "brand": "Dongfeng",
+    "brandRaw": "Dongfeng",
+    "body": "van",
+    "bodyRaw": "ون چندمنظوره/خودروی تجاری سبک",
+    "market": "other",
+    "statusRaw": "در فهرست مدل‌های بازار ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "M5 برای جابه‌جایی سرنشین یا استفاده کاری طراحی شده و بر فضای کابین و کاربردپذیری تمرکز دارد.",
+    "note": "چیدمان صندلی، موتور و نوع کاربری به نسخه عرضه‌شده بستگی دارد.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Dongfeng_M5.jpg"
+  },
+  {
+    "id": "Dongfeng_S30",
+    "name": "دانگ‌فنگ S30",
+    "brand": "Iran Khodro",
+    "brandRaw": "دانگ‌فنگ/ایران‌خودرو",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "S30 سدان هم‌خانواده H30 Cross بود و برای استفاده خانوادگی شهری عرضه شد.",
+    "note": "تولید محدود باعث می‌شود وضعیت قطعات و نمونه‌های موجود را باید جداگانه بررسی کرد.",
+    "sources": [
+      "https://car.ir/iran-khodro"
+    ],
+    "image": "assets/images/cars/Dongfeng_S30.jpg"
+  },
+  {
+    "id": "Dongfeng_Shine",
+    "name": "دانگ‌فنگ Shine",
+    "brand": "Dongfeng",
+    "brandRaw": "Dongfeng",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت",
+    "market": "imported",
+    "statusRaw": "در فهرست مدل‌های وارداتی بازار ایران قرار دارد.",
+    "fuel": "petrol",
+    "description": "Shine یک سدان شهری و خانوادگی با طراحی مدرن، فضای کابین مناسب و امکانات روز است.",
+    "note": "موتور و گیربکس نسخه وارداتی باید ملاک مشخصات فنی قرار گیرد.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Dongfeng_Shine.jpg"
+  },
+  {
+    "id": "Dongfeng_T5_Evo",
+    "name": "دانگ‌فنگ T5 Evo",
+    "brand": "Dongfeng",
+    "brandRaw": "Dongfeng",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت اسپرت",
+    "market": "imported",
+    "statusRaw": "در فهرست خودروهای وارداتی/بازار ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "T5 Evo یک کراس‌اوور با ظاهر کوپه‌مانند، کابین مدرن و کاربرد خانوادگی شهری است.",
+    "note": "موتور، گیربکس و امکانات با تیپ وارداتی متفاوت است.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Dongfeng_T5_Evo.jpg"
+  },
+  {
+    "id": "Dayun_Y5",
+    "name": "دایون Y5",
+    "brand": "Dayun",
+    "brandRaw": "Dayun",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت",
+    "market": "other",
+    "statusRaw": "در فهرست خودروهای بازار ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "Y5 یک سدان شهری و خانوادگی با ابعاد جمع‌وجور و تمرکز بر استفاده روزمره است.",
+    "note": "مشخصات موتور و تجهیزات بر اساس نسخه عرضه‌شده در ایران تغییر می‌کند.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Dayun_Y5.jpg"
+  },
+  {
+    "id": "Dayun_Y7",
+    "name": "دایون Y7",
+    "brand": "Dayun",
+    "brandRaw": "Dayun",
+    "body": "sedan",
+    "bodyRaw": "سدان متوسط",
+    "market": "other",
+    "statusRaw": "در فهرست مدل‌های بازار ایران قرار دارد.",
+    "fuel": "petrol",
+    "description": "Y7 در رده بزرگ‌تر محصولات سواری دایون قرار می‌گیرد و برای استفاده خانوادگی و سفر طراحی شده است.",
+    "note": "سال ساخت، موتور، گیربکس و سطح امکانات باید از مشخصات نسخه نهایی بررسی شود.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Dayun_Y7.jpg"
+  },
+  {
+    "id": "Renault_PK",
+    "name": "رنو PK",
+    "brand": "Renault",
+    "brandRaw": "پارس‌خودرو/رنو",
+    "body": "hatchback",
+    "bodyRaw": "هاچ‌بک شهری قدیمی",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "PK نسخه‌ای ایرانیزه از رنو ۵ بود که سال‌ها به‌عنوان خودروی کوچک و اقتصادی در ایران عرضه شد.",
+    "note": "نمونه‌های قدیمی از نظر موتور، بدنه و تغییرات مالک تفاوت زیادی دارند.",
+    "sources": [
+      "https://car.ir/saipa"
+    ],
+    "image": "assets/images/cars/Renault_PK.jpg"
+  },
+  {
+    "id": "Renault_Arkana",
+    "name": "رنو آرکانا",
+    "brand": "Renault",
+    "brandRaw": "Renault",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کوپه کامپکت",
+    "market": "imported",
+    "statusRaw": "در فهرست خودروهای وارداتی بازار ایران قرار دارد.",
+    "fuel": "petrol",
+    "description": "Arkana یک کراس‌اوور با سقف شیب‌دار، ظاهر اسپرت و کاربرد خانوادگی شهری است.",
+    "note": "بازار مقصد، موتور و تجهیزات نسخه وارداتی باید بررسی شود.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Renault_Arkana.jpg"
+  },
+  {
+    "id": "Renault_Tondar_Plus",
+    "name": "رنو تندر پلاس",
+    "brand": "Iran Khodro",
+    "brandRaw": "رنو/ایران‌خودرو و پارس‌خودرو",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "تندر پلاس نسخه به‌روزتر خانواده لوگان با تغییرات ظاهری و تجهیزات بیشتر بود.",
+    "note": "نسخه دنده‌ای و اتوماتیک مشخصات متفاوتی دارند.",
+    "sources": [
+      "https://car.ir/iran-khodro"
+    ],
+    "image": "assets/images/cars/Renault_Tondar_Plus.jpg"
+  },
+  {
+    "id": "Renault_Tondar_90",
+    "name": "رنو تندر ۹۰",
+    "brand": "Iran Khodro",
+    "brandRaw": "رنو؛ تولید در ایران‌خودرو و پارس‌خودرو",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت اقتصادی",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "تندر ۹۰ یا لوگان به دوام، فضای کابین مناسب و هزینه نگهداری قابل‌مدیریت شهرت دارد.",
+    "note": "نسخه‌های E2، پارس‌تندر و دوگانه‌سوز تفاوت‌هایی دارند.",
+    "sources": [
+      "https://car.ir/iran-khodro"
+    ],
+    "image": "assets/images/cars/Renault_Tondar_90.jpg"
+  },
+  {
+    "id": "Renault_Sandero",
+    "name": "رنو ساندرو",
+    "brand": "Renault",
+    "brandRaw": "رنو؛ مونتاژ و عرضه پارس‌خودرو در ایران در دوره‌های گذشته",
+    "body": "hatchback",
+    "bodyRaw": "هاچ‌بک شهری",
+    "market": "discontinued",
+    "statusRaw": "تولید متوقف‌شده، اما بسیار رایج در بازار کارکرده",
+    "fuel": "petrol",
+    "description": "ساندرو هاچ‌بک شهری ساده و کاربردی است که در ایران به دلیل استهلاک قابل‌پیش‌بینی، فضای مناسب و شبکه قطعات شناخته می‌شود. نسخه استپ‌وی ارتفاع و ظاهر متفاوتی دارد و نباید با هاچ‌بک معمولی یکی دانسته شود.",
+    "note": "نسل، گیربکس دستی یا اتوماتیک و نسخه Stepway مشخصات متفاوتی دارند.",
+    "sources": [
+      "https://car.ir/prices/renault",
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Renault_Sandero.jpg"
+  },
+  {
+    "id": "Renault_Megane",
+    "name": "رنو مگان",
+    "brand": "Renault",
+    "brandRaw": "رنو/پارس‌خودرو",
+    "body": "hatchback",
+    "bodyRaw": "سدان یا هاچ‌بک کامپکت/متوسط",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "مگان با کابین راحت، ایمنی مناسب زمان خود و سواری متعادل در ایران عرضه شد.",
+    "note": "نسل و بدنهٔ وارداتی یا مونتاژی مشخصات متفاوتی دارند.",
+    "sources": [
+      "https://car.ir/saipa"
+    ],
+    "image": "assets/images/cars/Renault_Megane.jpg"
+  },
+  {
+    "id": "Pars_Khodro_Renault_Megane",
+    "name": "رنو مگان مونتاژی پارس‌خودرو",
+    "brand": "پارس‌خودرو/Renault",
+    "brandRaw": "پارس‌خودرو/Renault",
+    "body": "hatchback",
+    "bodyRaw": "سدان یا هاچ‌بک کامپکت/متوسط",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "مگان مونتاژی پارس‌خودرو از خودروهای خانوادگی شناخته‌شده دهه‌های گذشته ایران بود.",
+    "note": "نسل و بدنهٔ نمونه مونتاژی با نسخه‌های وارداتی متفاوت است.",
+    "sources": [
+      "https://car.ir/saipa"
+    ],
+    "image": "assets/images/cars/Pars_Khodro_Renault_Megane.jpg"
+  },
+  {
+    "id": "Renault_Koleos",
+    "name": "رنو کولئوس",
+    "brand": "Renault",
+    "brandRaw": "Renault",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند/کراس‌اوور متوسط",
+    "market": "imported",
+    "statusRaw": "از خودروهای وارداتی شناخته‌شده بازار ایران است.",
+    "fuel": "petrol",
+    "description": "Koleos یک کراس‌اوور خانوادگی با فضای کابین مناسب، سواری راحت و در برخی نسخه‌ها انتقال چهارچرخ محرک است.",
+    "note": "نسل و موتور خودروهای موجود در ایران متفاوت است.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Renault_Koleos.jpg"
+  },
+  {
+    "id": "Renault_Captur",
+    "name": "رنو کپچر",
+    "brand": "Renault",
+    "brandRaw": "Renault",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کوچک",
+    "market": "imported",
+    "statusRaw": "از مدل‌های وارداتی شناخته‌شده بازار ایران است.",
+    "fuel": "petrol",
+    "description": "Captur یک کراس‌اوور شهری جمع‌وجور با مصرف متعادل، کابین کاربردی و طراحی جوان‌پسند است.",
+    "note": "نسل، موتور و امکانات نمونه موجود در ایران متفاوت است.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Renault_Captur.jpg"
+  },
+  {
+    "id": "Zamyad_Z24",
+    "name": "زامیاد Z24",
+    "brand": "Saipa",
+    "brandRaw": "زامیاد، گروه سایپا",
+    "body": "pickup",
+    "bodyRaw": "وانت کاری",
+    "market": "domestic",
+    "statusRaw": "تولید داخلی و بسیار رایج در کاربری‌های باربری",
+    "fuel": "petrol",
+    "description": "Z24 وانت قدیمی و شناخته‌شده زامیاد است که بیشتر برای حمل بار، کشاورزی و کاربری‌های خدماتی استفاده می‌شود. شاسی مقاوم، اتاق بار ساده و تعمیرپذیری از ویژگی‌های مورد توجه آن هستند.",
+    "note": "نمونه‌های بنزینی و دوگانه‌سوز و مدل‌های سال‌های مختلف ممکن است مشخصات متفاوت داشته باشند.",
+    "sources": [
+      "https://car.ir/prices/saipa",
+      "https://bestsellingcarsblog.com/2026/01/iran-full-year-2025-market-up-to-1-2-million-units-saipa-atlas-and-iran-khodro-reera-land/"
+    ],
+    "image": "assets/images/cars/Zamyad_Z24.jpg"
+  },
+  {
+    "id": "Zamyad_Zagros",
+    "name": "زامیاد زاگرس",
+    "brand": "Saipa",
+    "brandRaw": "زامیاد/گروه سایپا",
+    "body": "pickup",
+    "bodyRaw": "پیکاپ دوکابین",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "زاگرس برای ارائه پیکاپ دوکابین مدرن‌تر و کاربردی‌تر در سبد زامیاد معرفی شده است.",
+    "note": "مشخصات موتور، ظرفیت بار و انتقال نیرو به نسخه عرضه‌شده بستگی دارد.",
+    "sources": [
+      "https://car.ir/saipa"
+    ],
+    "image": "assets/images/cars/Zamyad_Zagros.jpg"
+  },
+  {
+    "id": "Zamyad_Shooka",
+    "name": "زامیاد شوکا",
+    "brand": "Saipa",
+    "brandRaw": "زامیاد/گروه سایپا",
+    "body": "pickup",
+    "bodyRaw": "پیکاپ سبک",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "شوکا پیکاپی برای حمل بار سبک و استفاده روستایی/کاری بود و نسخه بنزینی و دوگانه‌سوز داشت.",
+    "note": "وضعیت فنی خودروهای کارکرده به سال و نگهداری وابسته است.",
+    "sources": [
+      "https://car.ir/saipa"
+    ],
+    "image": "assets/images/cars/Zamyad_Shooka.jpg"
+  },
+  {
+    "id": "Zamyad_Padra_Plus",
+    "name": "زامیاد پادرا پلاس",
+    "brand": "Saipa",
+    "brandRaw": "زامیاد، گروه سایپا",
+    "body": "pickup",
+    "bodyRaw": "وانت سبک و نیمه‌سنگین",
+    "market": "domestic",
+    "statusRaw": "تولید و عرضه داخلی",
+    "fuel": "petrol",
+    "description": "پادرا پلاس وانت کاری زامیاد است که برای حمل بار و استفاده خدماتی طراحی شده و از نظر ظاهر و کابین نسبت به Z24 به‌روزشده‌تر است. ساختار ساده و قابلیت استفاده کاری، ویژگی اصلی آن در بازار ایران است.",
+    "note": "موتور، ظرفیت بار و نوع تجهیزات ممکن است با نسخه و سال تولید تغییر کند.",
+    "sources": [
+      "https://car.ir/prices/saipa",
+      "https://saadatrent.com/mag/iran/iranian-cars/"
+    ],
+    "image": "assets/images/cars/Zamyad_Padra_Plus.jpg"
+  },
+  {
+    "id": "Zamyad_Karoon",
+    "name": "زامیاد کارون",
+    "brand": "Saipa",
+    "brandRaw": "زامیاد، گروه سایپا",
+    "body": "pickup",
+    "bodyRaw": "پیکاپ دوکابین / وانت کاربردی",
+    "market": "domestic",
+    "statusRaw": "تولید و عرضه داخلی",
+    "fuel": "petrol",
+    "description": "کارون پیکاپ جدیدتر زامیاد برای حمل بار و استفاده خانوادگی یا کاری در مسیرهای شهری و خارج‌شهری است. نسبت به وانت‌های سنتی زامیاد ظاهر و کابین به‌روزتری دارد.",
+    "note": "ظرفیت بار، قوای محرکه و تجهیزات بر اساس تیپ و سال عرضه متفاوت است.",
+    "sources": [
+      "https://car.ir/prices/saipa",
+      "https://saadatrent.com/mag/iran/iranian-cars/"
+    ],
+    "image": "assets/images/cars/Zamyad_Karoon.jpg"
+  },
+  {
+    "id": "Zotye_DL5",
+    "name": "زوتی DL5",
+    "brand": "Zotye",
+    "brandRaw": "Zotye",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور شهری",
+    "market": "other",
+    "statusRaw": "در فهرست مدل‌های بازار ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "DL5 یک کراس‌اوور جمع‌وجور برای استفاده شهری است که بر ابعاد مناسب، امکانات قابل قبول و هزینه استفاده متعادل تمرکز دارد.",
+    "note": "جزئیات فنی و تجهیزات براساس نسخه و شرکت عرضه‌کننده در ایران تغییر می‌کند.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Zotye_DL5.jpg"
+  },
+  {
+    "id": "Saipa_P90_Cadila",
+    "name": "سایپا P90 / کادیلا",
+    "brand": "Saipa",
+    "brandRaw": "سایپا",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "کادیلا برای نوسازی یک پلتفرم قدیمی و ارائه سدان اقتصادی داخلی معرفی شده است.",
+    "note": "موتور، امکانات و نام تجاری نسخه نهایی ممکن است تغییر کند.",
+    "sources": [
+      "https://car.ir/saipa"
+    ],
+    "image": "assets/images/cars/Saipa_P90_Cadila.jpg"
+  },
+  {
+    "id": "Saipa_SP0",
+    "name": "سایپا SP0",
+    "brand": "Saipa",
+    "brandRaw": "سایپا",
+    "body": "hatchback",
+    "bodyRaw": "هاچ‌بک شهری جدید",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "SP0 برای افزودن یک خودروی کوچک و شهری به سبد سایپا معرفی شده است.",
+    "note": "مشخصات تولید انبوه و نسخه نهایی ممکن است با نمونه‌های اولیه تفاوت داشته باشد.",
+    "sources": [
+      "https://car.ir/saipa"
+    ],
+    "image": "assets/images/cars/Saipa_SP0.jpg"
+  },
+  {
+    "id": "Saipa_Aria",
+    "name": "سایپا آریا",
+    "brand": "Saipa",
+    "brandRaw": "سایپا",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور شهری",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "آریا نسخه کراس‌اوور خانواده شاهین است و برای استفاده شهری و خانوادگی طراحی شده است.",
+    "note": "موتور، گیربکس و زمان عرضه نهایی ممکن است بر اساس تیپ تغییر کند.",
+    "sources": [
+      "https://car.ir/saipa"
+    ],
+    "image": "assets/images/cars/Saipa_Aria.jpg"
+  },
+  {
+    "id": "Saipa_Ario_S300",
+    "name": "سایپا آریو S300",
+    "brand": "Saipa",
+    "brandRaw": "سایپا/زوتی",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "آریو S300 نسخه بازار ایران از سدان زوتی بود و با گیربکس دستی یا اتوماتیک عرضه شد.",
+    "note": "تیپ و سال تولید روی امکانات و قوای محرکه اثر دارد.",
+    "sources": [
+      "https://car.ir/saipa"
+    ],
+    "image": "assets/images/cars/Saipa_Ario_S300.jpg"
+  },
+  {
+    "id": "Saipa_Atlas",
+    "name": "سایپا اطلس",
+    "brand": "Saipa",
+    "brandRaw": "سایپا",
+    "body": "crossover",
+    "bodyRaw": "هاچ‌بک کراس / کراس‌اوور شهری کوچک",
+    "market": "other",
+    "statusRaw": "محصول جدیدتر و در حال عرضه",
+    "fuel": "petrol",
+    "description": "اطلس عضو جدیدتر خانواده محصولات اقتصادی سایپا است و با ارتفاع و ظاهر کراس‌اوورمانند برای استفاده شهری و خانوادگی سبک عرضه می‌شود. این خودرو از نظر معماری کلی با خانواده پلتفرم X200 سایپا ارتباط دارد.",
+    "note": "تیپ‌های دستی و اتوماتیک و سطح تجهیزات متفاوت در بازار وجود دارد.",
+    "sources": [
+      "https://saadatrent.com/mag/iran/iranian-cars/",
+      "https://car.ir/prices/saipa"
+    ],
+    "image": "assets/images/cars/Saipa_Atlas.jpg"
+  },
+  {
+    "id": "Saipa_Tiba",
+    "name": "سایپا تیبا",
+    "brand": "Saipa",
+    "brandRaw": "سایپا",
+    "body": "sedan",
+    "bodyRaw": "سدان کوچک اقتصادی",
+    "market": "discontinued",
+    "statusRaw": "تولید متوقف‌شده یا محدود، با حضور در بازار کارکرده",
+    "fuel": "petrol",
+    "description": "تیبا از محصولات مهم سایپا در خانواده X200 و جانشین اقتصادی‌تر پراید بود. سادگی فنی، مصرف قابل‌قبول و قطعات فراوان باعث شد نسخه‌های سدان و تیبا ۲ در بازار ایران شناخته‌شده باشند.",
+    "note": "تیپ‌های SX، EX و نسخه‌های دوگانه‌سوز مشخصات و تجهیزات یکسانی ندارند.",
+    "sources": [
+      "https://car.ir/prices/saipa",
+      "https://bestsellingcarsblog.com/2026/01/iran-full-year-2025-market-up-to-1-2-million-units-saipa-atlas-and-iran-khodro-reera-land/"
+    ],
+    "image": "assets/images/cars/Saipa_Tiba.jpg"
+  },
+  {
+    "id": "Saipa_Saina_S",
+    "name": "سایپا ساینا S",
+    "brand": "Saipa",
+    "brandRaw": "سایپا",
+    "body": "sedan",
+    "bodyRaw": "سدان کوچک اقتصادی",
+    "market": "domestic",
+    "statusRaw": "تولید و عرضه داخلی",
+    "fuel": "petrol",
+    "description": "ساینا S نسخه به‌روزشده ساینا است؛ یک سدان اقتصادی شهری که از خانواده فنی تیبا و پلتفرم X200 سایپا ریشه می‌گیرد. در بازار ایران با گیربکس دستی و در برخی تیپ‌ها با گیربکس اتوماتیک عرضه شده است.",
+    "note": "سایپا برای خانواده ساینا موتور ۱.۵ لیتری و تیپ‌های دستی و CVT را معرفی کرده، اما تجهیزات دقیق به نسخه بستگی دارد.",
+    "sources": [
+      "https://saipagroup.co/saina/",
+      "https://car.ir/prices/m233-saipa-saina"
+    ],
+    "image": "assets/images/cars/Saipa_Saina_S.jpg"
+  },
+  {
+    "id": "Saipa_Sahand",
+    "name": "سایپا سهند",
+    "brand": "Saipa",
+    "brandRaw": "سایپا",
+    "body": "sedan",
+    "bodyRaw": "سدان کوچک شهری",
+    "market": "other",
+    "statusRaw": "محصول جدیدتر و در حال عرضه",
+    "fuel": "petrol",
+    "description": "سهند سدان جدیدتر سایپا و ادامه تکامل‌یافته خانواده ساینا است. طراحی بیرونی و کابین آن به‌روزتر شده و برای رفت‌وآمد شهری و استفاده خانوادگی سبک در نظر گرفته شده است.",
+    "note": "نسخه‌های S و اتوماتیک ممکن است از نظر موتور، گیربکس و تجهیزات متفاوت باشند.",
+    "sources": [
+      "https://saadatrent.com/mag/iran/iranian-cars/",
+      "https://car.ir/prices/m344-saipa-sahand"
+    ],
+    "image": "assets/images/cars/Saipa_Sahand.jpg"
+  },
+  {
+    "id": "Saipa_Sinogold_EV",
+    "name": "سایپا سینوگلد برقی",
+    "brand": "Saipa",
+    "brandRaw": "سایپا/سینوگلد",
+    "body": "other",
+    "bodyRaw": "خودروی شهری تمام‌برقی",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "electric",
+    "description": "سینوگلد برای استفاده شهری و توسعه حمل‌ونقل برقی در ایران معرفی شده است.",
+    "note": "ظرفیت باتری، برد و تیپ نهایی باید از اطلاعات عرضه‌کننده بررسی شود.",
+    "sources": [
+      "https://car.ir/saipa"
+    ],
+    "image": "assets/images/cars/Saipa_Sinogold_EV.jpg"
+  },
+  {
+    "id": "Saipa_Shahin",
+    "name": "سایپا شاهین",
+    "brand": "Saipa",
+    "brandRaw": "سایپا",
+    "body": "sedan",
+    "bodyRaw": "سدان خانوادگی",
+    "market": "domestic",
+    "statusRaw": "تولید و عرضه داخلی",
+    "fuel": "petrol",
+    "description": "شاهین سدان اصلی‌تر و بزرگ‌تر سایپا در نسل جدید محصولات این شرکت است. طراحی بدنه و کابین آن نسبت به خانواده کوییک و ساینا رسمی‌تر و خانوادگی‌تر است و در نسخه‌های دستی و اتوماتیک عرضه شده است.",
+    "note": "موتور، نوع توربوشارژ، گیربکس و امکانات بین تیپ‌ها و سال‌های تولید تفاوت دارد.",
+    "sources": [
+      "https://car.ir/prices/m234-saipa-shahin",
+      "https://saadatrent.com/mag/iran/iranian-cars/"
+    ],
+    "image": "assets/images/cars/Saipa_Shahin.jpg"
+  },
+  {
+    "id": "Saipa_Shahin_Plus",
+    "name": "سایپا شاهین پلاس",
+    "brand": "Saipa",
+    "brandRaw": "سایپا",
+    "body": "sedan",
+    "bodyRaw": "سدان خانوادگی اتوماتیک",
+    "market": "other",
+    "statusRaw": "محصول جدیدتر و در حال عرضه",
+    "fuel": "petrol",
+    "description": "شاهین پلاس نسخه مجهزتر شاهین است که با تمرکز بر گیربکس اتوماتیک و امکانات رفاهی بیشتر عرضه شده است. این مدل برای استفاده خانوادگی و رفت‌وآمد روزمره در بخش سدان‌های داخلی قرار می‌گیرد.",
+    "note": "در گزارش‌های بازار، شاهین پلاس اتوماتیک با موتور ۱.۶ لیتری ME16 معرفی شده است؛ تجهیزات و جزئیات نهایی را باید بر اساس تیپ بررسی کرد.",
+    "sources": [
+      "https://car.ir/news/31384-price-saipa-day-1404",
+      "https://car.ir/prices/saipa"
+    ],
+    "image": "assets/images/cars/Saipa_Shahin_Plus.jpg"
+  },
+  {
+    "id": "Saipa_Pride_Saba",
+    "name": "سایپا پراید صبا",
+    "brand": "Saipa",
+    "brandRaw": "سایپا",
+    "body": "sedan",
+    "bodyRaw": "سدان کوچک شهری",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "صبا از نخستین نسخه‌های پراید سدان در ایران بود و نقش بزرگی در حمل‌ونقل شهری داشت.",
+    "note": "خودروهای موجود بسیار قدیمی‌اند و وضعیت فنی آن‌ها به نگهداری وابسته است.",
+    "sources": [
+      "https://car.ir/saipa"
+    ],
+    "image": "assets/images/cars/Saipa_Pride_Saba.jpg"
+  },
+  {
+    "id": "Saipa_Pride_111",
+    "name": "سایپا پراید ۱۱۱",
+    "brand": "Saipa",
+    "brandRaw": "سایپا",
+    "body": "hatchback",
+    "bodyRaw": "هاچ‌بک شهری",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "پراید ۱۱۱ نسخه هاچ‌بک خانواده پراید بود و به ابعاد کوچک و هزینه تعمیر پایین شناخته می‌شد.",
+    "note": "تیپ‌ها و سال تولید از نظر امکانات و ایمنی متفاوت‌اند.",
+    "sources": [
+      "https://car.ir/saipa"
+    ],
+    "image": "assets/images/cars/Saipa_Pride_111.jpg"
+  },
+  {
+    "id": "Saipa_Pride_131",
+    "name": "سایپا پراید ۱۳۱",
+    "brand": "Saipa",
+    "brandRaw": "سایپا",
+    "body": "sedan",
+    "bodyRaw": "سدان کوچک اقتصادی",
+    "market": "discontinued",
+    "statusRaw": "تولید متوقف‌شده، اما از پرتعدادترین خودروهای بازار کارکرده",
+    "fuel": "petrol",
+    "description": "پراید ۱۳۱ نسخه سدان پرتیراژ خانواده پراید در ایران است. هزینه نگهداری پایین، فراوانی قطعات و مصرف سوخت نسبتاً کم، دلیل حضور گسترده آن در ناوگان شهری و بازار دست‌دوم بوده است.",
+    "note": "سال تولید، تیپ و سوخت مصرفی روی مشخصات واقعی هر نمونه اثر می‌گذارد.",
+    "sources": [
+      "https://car.ir/prices/saipa",
+      "https://bestsellingcarsblog.com/2026/01/iran-full-year-2025-market-up-to-1-2-million-units-saipa-atlas-and-iran-khodro-reera-land/"
+    ],
+    "image": "assets/images/cars/Saipa_Pride_131.jpg"
+  },
+  {
+    "id": "Saipa_Pride_132",
+    "name": "سایپا پراید ۱۳۲",
+    "brand": "Saipa",
+    "brandRaw": "سایپا",
+    "body": "sedan",
+    "bodyRaw": "سدان کوچک شهری",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "پراید ۱۳۲ نسخه فیس‌لیفت سدان پراید بود و سال‌ها از خودروهای پرتیراژ ایران محسوب می‌شد.",
+    "note": "تیپ‌های مختلف و تبدیل‌های دوگانه‌سوز مشخصات متفاوتی دارند.",
+    "sources": [
+      "https://car.ir/saipa"
+    ],
+    "image": "assets/images/cars/Saipa_Pride_132.jpg"
+  },
+  {
+    "id": "Saipa_Pride_141",
+    "name": "سایپا پراید ۱۴۱",
+    "brand": "Saipa",
+    "brandRaw": "سایپا",
+    "body": "sedan",
+    "bodyRaw": "سدان لیفت‌بک کوچک",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "پراید ۱۴۱ نسخه لیفت‌بک خانواده پراید بود که صندوق و فرم عقب متفاوتی از ۱۳۱ داشت.",
+    "note": "تفاوت تیپ‌ها و سال تولید باید در توضیحات نمونه مشخص شود.",
+    "sources": [
+      "https://car.ir/saipa"
+    ],
+    "image": "assets/images/cars/Saipa_Pride_141.jpg"
+  },
+  {
+    "id": "Saipa_Pride_151",
+    "name": "سایپا پراید ۱۵۱",
+    "brand": "Saipa",
+    "brandRaw": "سایپا",
+    "body": "pickup",
+    "bodyRaw": "وانت سبک شهری",
+    "market": "domestic",
+    "statusRaw": "عرضه داخلی و حضور پررنگ در کاربری‌های خدماتی",
+    "fuel": "petrol",
+    "description": "پراید ۱۵۱ نسخه وانت خانواده پراید است و برای حمل بار سبک در شهر استفاده می‌شود. ابعاد کوچک و هزینه نگهداری پایین، آن را برای کسب‌وکارهای شهری و بارهای کم‌حجم مناسب کرده است.",
+    "note": "ظرفیت بار، تجهیزات و استانداردها با توجه به تیپ و سال تولید متفاوت است.",
+    "sources": [
+      "https://car.ir/prices/saipa",
+      "https://saadatrent.com/mag/iran/iranian-cars/"
+    ],
+    "image": "assets/images/cars/Saipa_Pride_151.jpg"
+  },
+  {
+    "id": "Saipa_Quick",
+    "name": "سایپا کوییک",
+    "brand": "Saipa",
+    "brandRaw": "سایپا",
+    "body": "hatchback",
+    "bodyRaw": "هاچ‌بک کراس شهری",
+    "market": "domestic",
+    "statusRaw": "تولید و عرضه داخلی",
+    "fuel": "petrol",
+    "description": "کوییک هاچ‌بک شهری با ارتفاع و پوشش‌های بدنه بیشتر نسبت به هاچ‌بک‌های معمولی است. تنوع تیپ، قیمت اقتصادی و در دسترس بودن قطعات باعث شده در بازار ایران گزینه‌ای پرتعداد باشد.",
+    "note": "نسخه‌های دنده‌ای، CVT، S و R از نظر گیربکس و امکانات با هم تفاوت دارند.",
+    "sources": [
+      "https://car.ir/prices/saipa",
+      "https://car.ir/prices/m232-saipa-quick"
+    ],
+    "image": "assets/images/cars/Saipa_Quick.jpg"
+  },
+  {
+    "id": "Suba_M4",
+    "name": "سوبا M4",
+    "brand": "Farda",
+    "brandRaw": "فردا موتورز",
+    "body": "van",
+    "bodyRaw": "ون خانوادگی / MPV سه‌ردیفه",
+    "market": "domestic",
+    "statusRaw": "عرضه داخلی",
+    "fuel": "petrol",
+    "description": "سوبا M4 خودروی چندنفره فردا موتورز است و برای خانواده‌های پرجمعیت، سفر و حمل سرنشین طراحی شده است. فرم بدنه جعبه‌ای و سه ردیف صندلی، کاربرد اصلی آن را از کراس‌اوورها جدا می‌کند.",
+    "note": "نسخه‌های بنزینی و هیبریدی و تعداد صندلی ممکن است مشخصات متفاوتی داشته باشند.",
+    "sources": [
+      "https://actgroup.ir/farda-motors/",
+      "https://car.ir/prices?page=1"
+    ],
+    "image": "assets/images/cars/Suba_M4.jpg"
+  },
+  {
+    "id": "Suzuki_Kizashi",
+    "name": "سوزوکی کیزاشی",
+    "brand": "Suzuki",
+    "brandRaw": "Suzuki/ایران‌خودرو",
+    "body": "sedan",
+    "bodyRaw": "سدان متوسط",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "کیزاشی سدان متوسط سوزوکی با طراحی اسپرت، کابین جادار و نسخه‌های دنده‌ای و اتوماتیک بود.",
+    "note": "خودروهای موجود در ایران از نظر تیپ و انتقال نیرو متفاوت‌اند.",
+    "sources": [
+      "https://car.ir/iran-khodro"
+    ],
+    "image": "assets/images/cars/Suzuki_Kizashi.jpg"
+  },
+  {
+    "id": "Suzuki_Grand_Vitara",
+    "name": "سوزوکی گرند ویتارا",
+    "brand": "Iran Khodro",
+    "brandRaw": "سوزوکی؛ مونتاژ و عرضه ایران‌خودرو در دوره‌های گذشته",
+    "body": "crossover",
+    "bodyRaw": "SUV یا کراس‌اوور کامپکت",
+    "market": "discontinued",
+    "statusRaw": "تولید متوقف‌شده یا وارداتی، با بازار کارکرده فعال",
+    "fuel": "petrol",
+    "description": "گرند ویتارا از خودروهای دو منظوره شناخته‌شده در ایران است و برای استفاده شهری، سفر و مسیرهای خارج‌شهری کاربرد دارد. نمونه‌های مونتاژی ایران‌خودرو و نسل‌های وارداتی از نظر موتور و سامانه انتقال نیرو متفاوت‌اند.",
+    "note": "تعداد سیلندر، حجم موتور و چهارچرخ محرک بودن باید از روی مدل سال و تیپ مشخص شود.",
+    "sources": [
+      "https://car.ir/prices",
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Suzuki_Grand_Vitara.jpg"
+  },
+  {
+    "id": "Citroen_C3",
+    "name": "سیتروئن C3",
+    "brand": "Saipa",
+    "brandRaw": "سیتروئن/سایپا",
+    "body": "hatchback",
+    "bodyRaw": "هاچ‌بک کامپکت",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "C3 یک هاچ‌بک شهری با طراحی متمایز، ابعاد جمع‌وجور و کابین مناسب استفاده روزمره بود.",
+    "note": "نمونه‌های تولید محدود ممکن است از نظر موتور و تجهیزات تفاوت داشته باشند.",
+    "sources": [
+      "https://car.ir/saipa"
+    ],
+    "image": "assets/images/cars/Citroen_C3.jpg"
+  },
+  {
+    "id": "Citroen_C5",
+    "name": "سیتروئن C5",
+    "brand": "Saipa",
+    "brandRaw": "Citroën/سایپا",
+    "body": "sedan",
+    "bodyRaw": "سدان متوسط",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "C5 سدان متوسط سیتروئن با تمرکز بر راحتی سواری و کابین خانوادگی بود.",
+    "note": "نسل و تیپ‌های موجود در بازار ایران از نظر موتور و تجهیزات متفاوت‌اند.",
+    "sources": [
+      "https://car.ir/saipa"
+    ],
+    "image": "assets/images/cars/Citroen_C5.jpg"
+  },
+  {
+    "id": "Citroen_Xantia",
+    "name": "سیتروئن زانتیا",
+    "brand": "Saipa",
+    "brandRaw": "سیتروئن/سایپا",
+    "body": "other",
+    "bodyRaw": "لیفت‌بک متوسط",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "زانتیا به سواری نرم، سیستم تعلیق هیدروپنوماتیک و هندلینگ مناسب زمان خود معروف بود.",
+    "note": "مدل‌های ۱۸۰۰ و ۲۰۰۰ مشخصات متفاوتی دارند.",
+    "sources": [
+      "https://car.ir/saipa"
+    ],
+    "image": "assets/images/cars/Citroen_Xantia.jpg"
+  },
+  {
+    "id": "Farda_SX5",
+    "name": "فردا SX5",
+    "brand": "Farda",
+    "brandRaw": "فردا موتورز",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور شهری",
+    "market": "domestic",
+    "statusRaw": "عرضه داخلی",
+    "fuel": "petrol",
+    "description": "فردا SX5 کراس‌اوور خانوادگی فردا موتورز است که برای رانندگی شهری و سفرهای جاده‌ای طراحی شده است. فضای کابین و ارتفاع بیشتر از زمین، آن را از سدان‌های اقتصادی متمایز می‌کند.",
+    "note": "در منابع بازار، این خودرو با خانواده محصولات FMC و فورتینگ مرتبط است؛ موتور و گیربکس به نسخه عرضه‌شده بستگی دارد.",
+    "sources": [
+      "https://actgroup.ir/farda-motors/",
+      "https://car.ir/prices?page=1"
+    ],
+    "image": "assets/images/cars/Farda_SX5.jpg"
+  },
+  {
+    "id": "Farda_SX6",
+    "name": "فردا SX6",
+    "brand": "Farda",
+    "brandRaw": "فردا موتورز",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور متوسط هفت‌نفره",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "SX6 یک کراس‌اوور خانوادگی با سه ردیف صندلی و تمرکز بر فضای کابین است.",
+    "note": "تیپ و مشخصات نسخه عرضه‌شده را باید از کاتالوگ فردا موتور بررسی کرد.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Farda_SX6.jpg"
+  },
+  {
+    "id": "Farda_T5",
+    "name": "فردا T5",
+    "brand": "Farda",
+    "brandRaw": "فردا موتورز",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور خانوادگی",
+    "market": "domestic",
+    "statusRaw": "عرضه داخلی",
+    "fuel": "petrol",
+    "description": "فردا T5 کراس‌اوور خانوادگی بزرگ‌تر از SX5 است و برای استفاده شهری، سفر و خانواده طراحی شده است. کابین جادارتر و گیربکس اتوماتیک از ویژگی‌های عمومی نسخه عرضه‌شده در ایران هستند.",
+    "note": "مشخصات پیشرانه، گیربکس و آپشن‌ها باید بر اساس مدل و تیپ دقیق بررسی شود.",
+    "sources": [
+      "https://actgroup.ir/farda-motors/",
+      "https://car.ir/prices?page=1"
+    ],
+    "image": "assets/images/cars/Farda_T5.jpg"
+  },
+  {
+    "id": "Farda_511",
+    "name": "فردا ۵۱۱",
+    "brand": "Farda",
+    "brandRaw": "فردا موتورز",
+    "body": "sedan",
+    "bodyRaw": "سدان کوچک شهری",
+    "market": "domestic",
+    "statusRaw": "عرضه داخلی و بازار کارکرده",
+    "fuel": "petrol",
+    "description": "فردا ۵۱۱ سدان شهری فردا موتورز است که بر پایه یک محصول چانگان توسعه یافته و برای استفاده روزمره و خانوادگی سبک در ایران عرضه شد. ابعاد جمع‌وجور و گیربکس اتوماتیک از ویژگی‌های شناخته‌شده آن هستند.",
+    "note": "سال تولید، تیپ و نوع گیربکس روی مشخصات دقیق خودرو اثر می‌گذارد.",
+    "sources": [
+      "https://actgroup.ir/farda-motors/",
+      "https://car.ir/prices?page=1"
+    ],
+    "image": "assets/images/cars/Farda_511.jpg"
+  },
+  {
+    "id": "Foton_Tunland_G7",
+    "name": "فوتون تونلند G7",
+    "brand": "Foton",
+    "brandRaw": "Foton",
+    "body": "pickup",
+    "bodyRaw": "پیکاپ دوکابین",
+    "market": "other",
+    "statusRaw": "از پیکاپ‌های عرضه‌شده در بازار ایران است.",
+    "fuel": "petrol",
+    "description": "Tunland G7 برای کار، سفر و مسیرهای خارج‌جاده‌ای طراحی شده و بر ظرفیت بار و کابین دوکابین تمرکز دارد.",
+    "note": "موتور، انتقال نیرو و تجهیزات براساس تیپ عرضه تغییر می‌کند.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Foton_Tunland_G7.jpg"
+  },
+  {
+    "id": "Foton_Tunland_G9",
+    "name": "فوتون تونلند G9",
+    "brand": "Foton",
+    "brandRaw": "Foton",
+    "body": "pickup",
+    "bodyRaw": "پیکاپ دوکابین بزرگ",
+    "market": "other",
+    "statusRaw": "در فهرست مدل‌های بازار ایران قرار دارد.",
+    "fuel": "petrol",
+    "description": "Tunland G9 یک پیکاپ بزرگ‌تر با فضای کابین و توان کاری بیشتر برای استفاده جاده‌ای و خارج‌جاده‌ای است.",
+    "note": "ظرفیت بار، موتور و انتقال نیرو به نسخه نهایی بستگی دارد.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Foton_Tunland_G9.jpg"
+  },
+  {
+    "id": "Foton_Sauvana",
+    "name": "فوتون ساوانا",
+    "brand": "Foton",
+    "brandRaw": "Foton",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند متوسط آفرودی",
+    "market": "imported",
+    "statusRaw": "از مدل‌های وارداتی/عرضه‌شده در بازار ایران است.",
+    "fuel": "petrol",
+    "description": "Sauvana یک SUV بدنه‌روی‌شاسی با توانایی مناسب مسیرهای خارج‌جاده‌ای و استفاده خانوادگی است.",
+    "note": "موتور و انتقال نیرو در نمونه‌های مختلف موجود در ایران متفاوت است.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Foton_Sauvana.jpg"
+  },
+  {
+    "id": "Volkswagen_ID4",
+    "name": "فولکس‌واگن ID.4",
+    "brand": "Volkswagen",
+    "brandRaw": "Volkswagen",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت تمام‌برقی",
+    "market": "imported",
+    "statusRaw": "در فهرست خودروهای وارداتی/برقی بازار ایران دیده می‌شود.",
+    "fuel": "electric",
+    "description": "ID.4 یک کراس‌اوور برقی خانوادگی با کابین جادار و سواری آرام است که برای استفاده شهری و سفر طراحی شده است.",
+    "note": "ظرفیت باتری، توان موتور و برد به نسخه وارداتی و شرایط استفاده وابسته است.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Volkswagen_ID4.jpg"
+  },
+  {
+    "id": "Volkswagen_Tiguan",
+    "name": "فولکس‌واگن تیگوان",
+    "brand": "Volkswagen",
+    "brandRaw": "Volkswagen",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت/متوسط",
+    "market": "imported",
+    "statusRaw": "از مدل‌های وارداتی شناخته‌شده بازار ایران است.",
+    "fuel": "petrol",
+    "description": "Tiguan یک کراس‌اوور خانوادگی با سواری متعادل، کابین کاربردی و نسخه‌های مختلف انتقال نیرو است.",
+    "note": "نسل، موتور و امکانات نمونه وارداتی متفاوت است.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Volkswagen_Tiguan.jpg"
+  },
+  {
+    "id": "Volkswagen_Passat",
+    "name": "فولکس‌واگن پاسات",
+    "brand": "Volkswagen",
+    "brandRaw": "Volkswagen",
+    "body": "sedan",
+    "bodyRaw": "سدان متوسط خانوادگی",
+    "market": "imported",
+    "statusRaw": "از مدل‌های وارداتی باسابقه بازار ایران است.",
+    "fuel": "petrol",
+    "description": "Passat یک سدان خانوادگی با کابین جادار، سواری راحت و کاربرد مناسب سفرهای بین‌شهری است.",
+    "note": "نسل، موتور و تجهیزات نسخه‌های مختلف موجود در ایران تفاوت دارد.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Volkswagen_Passat.jpg"
+  },
+  {
+    "id": "Fownix_F9",
+    "name": "فونیکس F9",
+    "brand": "Fownix",
+    "brandRaw": "فونیکس؛ برند مدیران خودرو با ریشه چری/اکسید",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور بزرگ و لوکس",
+    "market": "other",
+    "statusRaw": "در فهرست مدل‌های جدید بازار ایران دیده می‌شود؛ تیپ و زمان عرضه باید با کاتالوگ رسمی تطبیق داده شود.",
+    "fuel": "petrol",
+    "description": "F9 برای جایگاه بالاتر سبد فونیکس و استفاده خانوادگی طراحی شده و بر فضای کابین، امکانات رفاهی و ظاهر لوکس تمرکز دارد.",
+    "note": "موتور، گیربکس، امکانات و قیمت با سال تولید و تیپ عرضه تغییر می‌کند.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Fownix_F9.jpg"
+  },
+  {
+    "id": "Fownix_FX",
+    "name": "فونیکس FX",
+    "brand": "Fownix",
+    "brandRaw": "فونیکس؛ مدیران خودرو، بر پایه محصولات چری",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کوپه‌مانند",
+    "market": "domestic",
+    "statusRaw": "عرضه داخلی",
+    "fuel": "petrol",
+    "description": "فونیکس FX کراس‌اووری اسپرت با سقف شیب‌دار و طراحی جوان‌پسند است. این مدل در نسخه‌های مختلف با تمرکز بر امکانات، شتاب و ظاهر متفاوت از کراس‌اوورهای خانوادگی معمولی عرضه شده است.",
+    "note": "نسخه اکسلنت، پریمیوم و دو دیفرانسیل یا تک‌دیفرانسیل مشخصات یکسانی ندارند.",
+    "sources": [
+      "https://iranev.net/importer/mvm/",
+      "https://car.ir/prices/mvm"
+    ],
+    "image": "assets/images/cars/Fownix_FX.jpg"
+  },
+  {
+    "id": "Fownix_Arrizo_6_GT",
+    "name": "فونیکس آریزو ۶ GT",
+    "brand": "Fownix",
+    "brandRaw": "فونیکس؛ مدیران خودرو/چری",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت اسپرت",
+    "market": "other",
+    "statusRaw": "در فهرست مدل‌های بازار ایران قرار دارد.",
+    "fuel": "petrol",
+    "description": "Arrizo 6 GT نسخه اسپرت‌تر خانواده آریزو ۶ است و با طراحی تهاجمی‌تر و تمرکز بیشتر بر عملکرد عرضه می‌شود.",
+    "note": "مشخصات فنی، گیربکس و امکانات به تیپ و سال تولید وابسته است.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Fownix_Arrizo_6_GT.jpg"
+  },
+  {
+    "id": "Fownix_Arrizo_8",
+    "name": "فونیکس آریزو ۸",
+    "brand": "Fownix",
+    "brandRaw": "فونیکس؛ مدیران خودرو، بر پایه محصولات چری",
+    "body": "sedan",
+    "bodyRaw": "سدان بزرگ و لوکس",
+    "market": "domestic",
+    "statusRaw": "عرضه داخلی",
+    "fuel": "petrol",
+    "description": "فونیکس آریزو ۸ سدان رده‌بالای مدیران خودرو است و با طراحی کشیده، کابین جادار و تجهیزات فناوری‌محور در بخش بالاتر بازار قرار می‌گیرد.",
+    "note": "موتور، سیستم انتقال نیرو و تجهیزات نسخه‌های مختلف می‌تواند متفاوت باشد.",
+    "sources": [
+      "https://iranev.net/importer/mvm/",
+      "https://car.ir/prices/mvm"
+    ],
+    "image": "assets/images/cars/Fownix_Arrizo_8.jpg"
+  },
+  {
+    "id": "Fownix_Tiggo_7_Pro_Max",
+    "name": "فونیکس تیگو ۷ پرو مکس",
+    "brand": "Fownix",
+    "brandRaw": "فونیکس؛ مدیران خودرو، بر پایه محصولات چری",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور خانوادگی",
+    "market": "domestic",
+    "statusRaw": "عرضه داخلی",
+    "fuel": "petrol",
+    "description": "تیگو ۷ پرو مکس کراس‌اوور متوسط فونیکس است که با فضای خانوادگی، امکانات رفاهی و نسخه‌های بنزینی یا برقی-هیبریدی در بازار ایران شناخته می‌شود.",
+    "note": "نوع موتور، تک‌دیفرانسیل یا دو‌دیفرانسیل بودن و تجهیزات به تیپ دقیق بستگی دارد.",
+    "sources": [
+      "https://iranev.net/importer/mvm/",
+      "https://car.ir/prices/mvm"
+    ],
+    "image": "assets/images/cars/Fownix_Tiggo_7_Pro_Max.jpg"
+  },
+  {
+    "id": "Fownix_Tiggo_8_Pro_Max",
+    "name": "فونیکس تیگو ۸ پرو مکس",
+    "brand": "Fownix",
+    "brandRaw": "فونیکس؛ مدیران خودرو، بر پایه محصولات چری",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور سه‌ردیفه خانوادگی",
+    "market": "domestic",
+    "statusRaw": "عرضه داخلی",
+    "fuel": "petrol",
+    "description": "تیگو ۸ پرو مکس پرچم‌دار کراس‌اوورهای خانوادگی فونیکس در ایران است و با سه ردیف صندلی، کابین جادار و سطح بالای امکانات عرضه می‌شود.",
+    "note": "نسخه بنزینی و پلاگین‌هیبریدی از نظر موتور، باتری و سیستم انتقال نیرو متفاوت هستند.",
+    "sources": [
+      "https://iranev.net/importer/mvm/",
+      "https://car.ir/prices/mvm"
+    ],
+    "image": "assets/images/cars/Fownix_Tiggo_8_Pro_Max.jpg"
+  },
+  {
+    "id": "Fiat_Tipo",
+    "name": "فیات تیپو",
+    "brand": "Fiat",
+    "brandRaw": "Fiat",
+    "body": "hatchback",
+    "bodyRaw": "سدان یا هاچ‌بک کامپکت",
+    "market": "imported",
+    "statusRaw": "در فهرست مدل‌های وارداتی/قابل عرضه ایران قرار دارد.",
+    "fuel": "petrol",
+    "description": "Tipo یک خودروی خانوادگی کامپکت با هزینه استفاده متعادل و نسخه‌های مختلف بدنه است.",
+    "note": "نوع بدنه، موتور و امکانات به نمونه وارداتی وابسته است.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Fiat_Tipo.jpg"
+  },
+  {
+    "id": "Fiat_500",
+    "name": "فیات ۵۰۰",
+    "brand": "Fiat",
+    "brandRaw": "Fiat",
+    "body": "hatchback",
+    "bodyRaw": "هاچ‌بک شهری کوچک",
+    "market": "imported",
+    "statusRaw": "در فهرست خودروهای وارداتی بازار ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "Fiat 500 یک هاچ‌بک شهری کوچک با طراحی نمادین، ابعاد مناسب پارک و تمرکز بر استفاده روزمره است.",
+    "note": "نسل، موتور و تجهیزات نسخه وارداتی باید بررسی شود.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Fiat_500.jpg"
+  },
+  {
+    "id": "Lamari_Echo",
+    "name": "لاماری Echo",
+    "brand": "Lamari",
+    "brandRaw": "لاماری؛ برند آرین موتور",
+    "body": "other",
+    "bodyRaw": "خودروی جدید بازار لاماری؛ کلاس دقیق به نسخه عرضه‌شده وابسته است",
+    "market": "other",
+    "statusRaw": "در فهرست مدل‌های جدید بازار ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "Echo برای گسترش محصولات لاماری معرفی شده و باید مشخصات نسخه نهایی وارداتی یا مونتاژی آن از منبع رسمی بررسی شود.",
+    "note": "مشخصات فنی و سطح تجهیزات ممکن است بین نسخه‌های معرفی‌شده و عرضه نهایی تفاوت داشته باشد.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Lamari_Echo.jpg"
+  },
+  {
+    "id": "Lamari_Eama",
+    "name": "لاماری ایما",
+    "brand": "Lamari",
+    "brandRaw": "آرین پارس موتور؛ بر پایه Forthing T5 EVO",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کوپه‌مانند",
+    "market": "domestic",
+    "statusRaw": "عرضه داخلی",
+    "fuel": "petrol",
+    "description": "لاماری ایما کراس‌اووری اسپرت با سقف شیب‌دار و طراحی برجسته است که در ایران توسط آرین پارس موتور عرضه می‌شود. فضای کابین خانوادگی و ظاهر جوان‌پسند، دو ویژگی اصلی آن در بازار ایران هستند.",
+    "note": "موتور، گیربکس و تجهیزات ممکن است با تغییر تیپ یا نسخه فیس‌لیفت متفاوت شود.",
+    "sources": [
+      "https://car.ir/prices",
+      "https://forthing.com.tr/t5-evo/"
+    ],
+    "image": "assets/images/cars/Lamari_Eama.jpg"
+  },
+  {
+    "id": "Lamari_Eama_HEV",
+    "name": "لاماری ایما HEV",
+    "brand": "Lamari",
+    "brandRaw": "آرین پارس موتور؛ نسخه هیبریدی خانواده لاماری ایما",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور هیبریدی",
+    "market": "other",
+    "statusRaw": "عرضه جدیدتر و محدودتر",
+    "fuel": "hybrid",
+    "description": "لاماری ایما HEV نسخه هیبریدی ایما است که موتور بنزینی را با سامانه برقی ترکیب می‌کند. هدف اصلی آن کاهش مصرف سوخت و ارائه رانندگی نرم‌تر در شهر است.",
+    "note": "ظرفیت باتری، برد برقی، توان ترکیبی و تجهیزات باید بر اساس نسخه نهایی عرضه‌شده بررسی شود.",
+    "sources": [
+      "https://car.ir/prices",
+      "https://bestsellingcarsblog.com/2026/01/iran-full-year-2025-market-up-to-1-2-million-units-saipa-atlas-and-iran-khodro-reera-land/"
+    ],
+    "image": "assets/images/cars/Lamari_Eama_HEV.jpg"
+  },
+  {
+    "id": "Lamaco_Flo",
+    "name": "لاماکو Flo",
+    "brand": "Lamaco",
+    "brandRaw": "لاماکو",
+    "body": "other",
+    "bodyRaw": "مدل جدید شهری؛ کلاس دقیق به نسخه عرضه‌شده وابسته است",
+    "market": "other",
+    "statusRaw": "در فهرست مدل‌های جدید بازار ایران قرار گرفته است.",
+    "fuel": "petrol",
+    "description": "Flo از مدل‌های جدید لاماکو است که برای توسعه گزینه‌های نوین بازار معرفی شده؛ جزئیات نهایی آن باید از عرضه‌کننده رسمی گرفته شود.",
+    "note": "مشخصات پیشرانه، ابعاد و تجهیزات ممکن است با بازارهای دیگر متفاوت باشد.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Lamaco_Flo.jpg"
+  },
+  {
+    "id": "Lucano_L7",
+    "name": "لوکانو L7",
+    "brand": "Lucano",
+    "brandRaw": "لوکانو؛ عرضه در بازار ایران",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور متوسط",
+    "market": "domestic",
+    "statusRaw": "عرضه داخلی جدیدتر",
+    "fuel": "petrol",
+    "description": "لوکانو L7 کراس‌اووری خانوادگی با طراحی مدرن و سطح تجهیزات بالاتر است. در گزارش‌های بازار ایران، این نام با نسخه بازار ایران از JAECOO J7 مرتبط دانسته می‌شود.",
+    "note": "موتور، نوع انتقال نیرو و امکانات ممکن است با توجه به تیپ و سال عرضه تفاوت داشته باشد.",
+    "sources": [
+      "https://car.ir/prices?page=1",
+      "https://bestsellingcarsblog.com/2026/01/iran-full-year-2025-market-up-to-1-2-million-units-saipa-atlas-and-iran-khodro-reera-land/"
+    ],
+    "image": "assets/images/cars/Lucano_L7.jpg"
+  },
+  {
+    "id": "Lucano_L8",
+    "name": "لوکانو L8",
+    "brand": "Lucano",
+    "brandRaw": "لوکانو؛ برند محصولات لوکس گروه ماموت با ریشه جکائو/چری",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند متوسط تا بزرگ",
+    "market": "other",
+    "statusRaw": "در فهرست مدل‌های بازار ایران قرار گرفته است.",
+    "fuel": "petrol",
+    "description": "L8 برای رده بالاتر محصولات لوکانو ساخته شده و بر فضای کابین، ظاهر لوکس و امکانات رفاهی تمرکز دارد.",
+    "note": "مشخصات فنی و تعداد صندلی بر اساس تیپ و نسخه عرضه‌شده متفاوت است.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Lucano_L8.jpg"
+  },
+  {
+    "id": "Leapmotor_T03",
+    "name": "لیپ‌موتور T03",
+    "brand": "Leapmotor",
+    "brandRaw": "Leapmotor",
+    "body": "hatchback",
+    "bodyRaw": "هاچ‌بک شهری تمام‌برقی",
+    "market": "imported",
+    "statusRaw": "در فهرست مدل‌های جدید/وارداتی بازار ایران دیده می‌شود.",
+    "fuel": "electric",
+    "description": "T03 یک خودروی کوچک برقی برای رفت‌وآمد شهری است و به‌دلیل ابعاد جمع‌وجور، پارک آسان و هزینه انرژی پایین شناخته می‌شود.",
+    "note": "برد، ظرفیت باتری و امکانات نسخه واردشده باید از کاتالوگ رسمی بررسی شود.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Leapmotor_T03.jpg"
+  },
+  {
+    "id": "Manyan_Terra",
+    "name": "مانیان Terra",
+    "brand": "Manyan",
+    "brandRaw": "Manyan",
+    "body": "other",
+    "bodyRaw": "خودروی جدید بازار؛ کلاس دقیق نسخه عرضه‌شده باید با کاتالوگ رسمی تطبیق شود",
+    "market": "other",
+    "statusRaw": "در فهرست مدل‌های بازار ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "Terra از مدل‌های جدید حاضر در فهرست بازار ایران است و برای اطلاع از نوع کاربری، پیشرانه و ظرفیت باید نسخه نهایی عرضه را بررسی کرد.",
+    "note": "مشخصات مدل‌های صادراتی لزوماً با نسخه ایران یکسان نیست.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Manyan_Terra.jpg"
+  },
+  {
+    "id": "Morattab_Pazhan",
+    "name": "مرتب پاژن",
+    "brand": "شرکت مرتب خودرو",
+    "brandRaw": "شرکت مرتب خودرو",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند آفرودی",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "پاژن شاسی‌بلندی مونتاژی با ساختار مناسب مسیرهای خارج‌جاده‌ای و کاربری سخت بود.",
+    "note": "نمونه‌های مختلف از نظر موتور، بدنه و تجهیزات تفاوت دارند.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Morattab_Pazhan.jpg"
+  },
+  {
+    "id": "Mercedes_Benz_C_Class",
+    "name": "مرسدس‌بنز کلاس C",
+    "brand": "Mercedes-Benz",
+    "brandRaw": "Mercedes-Benz",
+    "body": "sedan",
+    "bodyRaw": "سدان لوکس کامپکت/اجرایی",
+    "market": "imported",
+    "statusRaw": "از مدل‌های وارداتی و شناخته‌شده بازار ایران است.",
+    "fuel": "petrol",
+    "description": "کلاس C یک سدان لوکس با تمرکز بر راحتی، کیفیت ساخت، فناوری و تجربه رانندگی است و در نسل‌های مختلف عرضه شده است.",
+    "note": "نسل، موتور و سطح امکانات خودروهای موجود در ایران تفاوت زیادی دارد.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Mercedes_Benz_C_Class.jpg"
+  },
+  {
+    "id": "Bahman_Mazda_2",
+    "name": "مزدا ۲ مونتاژی",
+    "brand": "Mazda",
+    "brandRaw": "Mazda/گروه بهمن",
+    "body": "hatchback",
+    "bodyRaw": "هاچ‌بک یا سدان کوچک",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "مزدا ۲ خودرویی جمع‌وجور با مصرف متعادل و مناسب استفاده شهری بود.",
+    "note": "نوع بدنه و سال تولید روی مشخصات خودرو اثر دارد.",
+    "sources": [
+      "https://car.ir/bahman"
+    ],
+    "image": "assets/images/cars/Bahman_Mazda_2.jpg"
+  },
+  {
+    "id": "Mazda_3",
+    "name": "مزدا ۳",
+    "brand": "Mazda",
+    "brandRaw": "مزدا",
+    "body": "hatchback",
+    "bodyRaw": "سدان یا هاچ‌بک کامپکت",
+    "market": "imported",
+    "statusRaw": "وارداتی، مونتاژی در دوره‌های گذشته و حاضر در بازار کارکرده",
+    "fuel": "petrol",
+    "description": "مزدا ۳ خودروی کامپکت با هندلینگ و طراحی اسپرت‌تر از بسیاری از سدان‌های خانوادگی است. نسل مونتاژی بهمن و نسخه‌های وارداتی جدید در موتور، بدنه و امکانات با هم تفاوت دارند.",
+    "note": "برای تعیین مشخصات دقیق باید نسل، کشور مبدأ و تیپ خودرو مشخص شود.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/",
+      "https://car.ir/prices?page=1"
+    ],
+    "image": "assets/images/cars/Mazda_3.jpg"
+  },
+  {
+    "id": "Bahman_Mazda_323",
+    "name": "مزدا ۳۲۳",
+    "brand": "Mazda",
+    "brandRaw": "Mazda/گروه بهمن",
+    "body": "hatchback",
+    "bodyRaw": "سدان یا هاچ‌بک کامپکت",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "مزدا ۳۲۳ از خودروهای مونتاژی موفق گروه بهمن بود و به دوام و سواری مناسب شهرت داشت.",
+    "note": "نسخه‌های F و SL از نظر بدنه و تجهیزات متفاوت‌اند.",
+    "sources": [
+      "https://car.ir/bahman"
+    ],
+    "image": "assets/images/cars/Bahman_Mazda_323.jpg"
+  },
+  {
+    "id": "Maxus_Clout",
+    "name": "مکسوس Clout",
+    "brand": "Maxus",
+    "brandRaw": "Maxus؛ گروه SAIC",
+    "body": "pickup",
+    "bodyRaw": "پیکاپ دوکابین",
+    "market": "other",
+    "statusRaw": "در فهرست خودروهای بازار ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "Clout یک پیکاپ دوکابین مدرن برای استفاده شهری، سفر و حمل بار سبک است و بر کابین مجهز و ظاهر لوکس‌تر تمرکز دارد.",
+    "note": "نوع موتور، ظرفیت بار و انتقال نیرو براساس تیپ عرضه متفاوت است.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Maxus_Clout.jpg"
+  },
+  {
+    "id": "Maxus_Star_H",
+    "name": "مکسوس Star H",
+    "brand": "Maxus",
+    "brandRaw": "Maxus؛ گروه SAIC",
+    "body": "other",
+    "bodyRaw": "مدل جدید مکسوس در بازار ایران",
+    "market": "other",
+    "statusRaw": "در فهرست مدل‌های جدید بازار ایران قرار دارد.",
+    "fuel": "petrol",
+    "description": "Star H برای گسترش محصولات جدید مکسوس معرفی شده و جایگاه دقیق آن بسته به نسخه عرضه‌شده در ایران تعیین می‌شود.",
+    "note": "مشخصات فنی و امکانات را باید از بروشور رسمی همان تیپ استخراج کرد.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Maxus_Star_H.jpg"
+  },
+  {
+    "id": "Maxus_Tiarra",
+    "name": "مکسوس Tiarra",
+    "brand": "Maxus",
+    "brandRaw": "Maxus؛ برند گروه SAIC",
+    "body": "other",
+    "bodyRaw": "مدل جدید مکسوس در بازار ایران؛ کلاس نسخه عرضه‌شده باید با کاتالوگ رسمی تطبیق شود",
+    "market": "other",
+    "statusRaw": "در فهرست مدل‌های جدید بازار ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "Tiarra برای گسترش سبد مکسوس معرفی شده و جایگاه و مشخصات آن به نسخه وارداتی یا عرضه‌شده در ایران وابسته است.",
+    "note": "از تعمیم مشخصات نسخه‌های بازارهای دیگر به نسخه ایران خودداری شود.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Maxus_Tiarra.jpg"
+  },
+  {
+    "id": "Mitsubishi_ASX",
+    "name": "میتسوبیشی ASX",
+    "brand": "Mitsubishi",
+    "brandRaw": "Mitsubishi",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت",
+    "market": "imported",
+    "statusRaw": "از مدل‌های وارداتی بازار ایران است.",
+    "fuel": "petrol",
+    "description": "ASX یک کراس‌اوور شهری جمع‌وجور با کاربرد خانوادگی و هزینه استفاده متعادل است.",
+    "note": "نسل، موتور و امکانات نمونه‌های موجود در ایران متفاوت است.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Mitsubishi_ASX.jpg"
+  },
+  {
+    "id": "Mitsubishi_Outlander",
+    "name": "میتسوبیشی اوتلندر",
+    "brand": "Mitsubishi",
+    "brandRaw": "Mitsubishi",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند/کراس‌اوور متوسط",
+    "market": "imported",
+    "statusRaw": "از مدل‌های وارداتی شناخته‌شده بازار ایران است.",
+    "fuel": "petrol",
+    "description": "Outlander یک SUV خانوادگی با فضای مناسب و در بعضی نسل‌ها با ظرفیت هفت نفر و سامانه چهارچرخ محرک عرضه شده است.",
+    "note": "نسل، موتور، تعداد صندلی و تجهیزات نمونه موجود در ایران متفاوت است.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Mitsubishi_Outlander.jpg"
+  },
+  {
+    "id": "Mitsubishi_Eclipse_Cross",
+    "name": "میتسوبیشی اکلیپس کراس",
+    "brand": "Mitsubishi",
+    "brandRaw": "Mitsubishi",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت",
+    "market": "imported",
+    "statusRaw": "در فهرست مدل‌های وارداتی ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "Eclipse Cross یک کراس‌اوور با طراحی اسپرت و کابین کاربردی است که برای شهر و سفرهای خانوادگی عرضه می‌شود.",
+    "note": "نسل، موتور و انتقال نیرو به تیپ وارداتی وابسته است.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Mitsubishi_Eclipse_Cross.jpg"
+  },
+  {
+    "id": "Nissan_Altima",
+    "name": "نیسان آلتیما",
+    "brand": "Nissan",
+    "brandRaw": "Nissan",
+    "body": "sedan",
+    "bodyRaw": "سدان متوسط",
+    "market": "imported",
+    "statusRaw": "از مدل‌های وارداتی قابل مشاهده در بازار ایران است.",
+    "fuel": "petrol",
+    "description": "Altima یک سدان متوسط با کابین راحت، فضای مناسب سفر و نسخه‌های مختلف بنزینی یا هیبریدی در نسل‌های متفاوت است.",
+    "note": "نسل و مشخصات موتور نسخه وارداتی باید جداگانه بررسی شود.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Nissan_Altima.jpg"
+  },
+  {
+    "id": "Nissan_XTrail",
+    "name": "نیسان ایکس‌تریل",
+    "brand": "Nissan",
+    "brandRaw": "نیسان",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور خانوادگی",
+    "market": "imported",
+    "statusRaw": "وارداتی و حاضر در فهرست خودروهای وارداتی",
+    "fuel": "petrol",
+    "description": "ایکس‌تریل کراس‌اوور خانوادگی بزرگ‌تر نیسان است و برای سفر، فضای کابین و ارتفاع بیشتر از زمین طراحی شده است. نمونه‌های مختلف آن ممکن است با موتور و سامانه انتقال قدرت متفاوت در ایران دیده شوند.",
+    "note": "نسل، مدل سال و تیپ برای تشخیص نوع موتور و امکانات اهمیت دارد.",
+    "sources": [
+      "https://car.ir/prices",
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Nissan_XTrail.jpg"
+  },
+  {
+    "id": "Nissan_Sentra",
+    "name": "نیسان سنترا",
+    "brand": "Nissan",
+    "brandRaw": "Nissan",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت",
+    "market": "imported",
+    "statusRaw": "در فهرست مدل‌های وارداتی بازار ایران قرار دارد.",
+    "fuel": "petrol",
+    "description": "Sentra یک سدان شهری و خانوادگی با فضای مناسب و تمرکز بر مصرف متعادل و راحتی روزمره است.",
+    "note": "نسل، موتور و گیربکس نمونه وارداتی تعیین‌کننده مشخصات نهایی است.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Nissan_Sentra.jpg"
+  },
+  {
+    "id": "Nissan_Sylphy",
+    "name": "نیسان سیلفی",
+    "brand": "Nissan",
+    "brandRaw": "نیسان",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت",
+    "market": "imported",
+    "statusRaw": "وارداتی جدیدتر",
+    "fuel": "petrol",
+    "description": "سیلفی سدان شهری و خانوادگی نیسان است که در فهرست خودروهای وارداتی ایران قرار گرفته و به مصرف سوخت و فضای مناسب کابین توجه دارد. نسخه‌های بنزینی و هیبریدی آن در بازارهای مختلف وجود دارند.",
+    "note": "موتور و سامانه هیبریدی یا بنزینی باید مطابق نسخه واردشده بررسی شود.",
+    "sources": [
+      "https://car.ir/prices",
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Nissan_Sylphy.jpg"
+  },
+  {
+    "id": "Nissan_Qashqai",
+    "name": "نیسان قشقایی",
+    "brand": "Nissan",
+    "brandRaw": "Nissan",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت",
+    "market": "imported",
+    "statusRaw": "در فهرست خودروهای وارداتی بازار ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "Qashqai یک کراس‌اوور خانوادگی شهری با ابعاد متعادل، سواری راحت و فضای کابین مناسب است.",
+    "note": "نسل، موتور و امکانات نسخه وارداتی باید از کاتالوگ همان سال مشخص شود.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Nissan_Qashqai.jpg"
+  },
+  {
+    "id": "Nissan_Patrol",
+    "name": "نیسان پاترول",
+    "brand": "Nissan",
+    "brandRaw": "Nissan",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند بزرگ آفرودی",
+    "market": "imported",
+    "statusRaw": "در فهرست خودروهای وارداتی و شناخته‌شده بازار ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "Patrol یک شاسی‌بلند بزرگ با توانایی آفرودی، فضای جادار و تجهیزات رفاهی فراوان در نسل‌های جدید است.",
+    "note": "نسل، موتور، تعداد صندلی و امکانات نسخه موجود در ایران متفاوت است.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Nissan_Patrol.jpg"
+  },
+  {
+    "id": "Bahman_Haval_H2",
+    "name": "هاوال H2",
+    "brand": "Haval",
+    "brandRaw": "Haval/گروه بهمن",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "H2 یک کراس‌اوور شهری جمع‌وجور با طراحی خانوادگی و امکانات مناسب زمان عرضه بود.",
+    "note": "تعداد محدود خودروها و تفاوت تیپ وارداتی را باید در نظر گرفت.",
+    "sources": [
+      "https://car.ir/bahman"
+    ],
+    "image": "assets/images/cars/Bahman_Haval_H2.jpg"
+  },
+  {
+    "id": "Haval_H6_HEV",
+    "name": "هاوال H6 HEV",
+    "brand": "Haval",
+    "brandRaw": "Haval؛ برند شاسی‌بلندهای گروه Great Wall Motor",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت هیبریدی",
+    "market": "imported",
+    "statusRaw": "در فهرست مدل‌های قابل عرضه/وارداتی بازار ایران دیده می‌شود.",
+    "fuel": "hybrid",
+    "description": "H6 HEV یک کراس‌اوور خانوادگی با سامانه بنزینی-برقی است که برای ترکیب توان مناسب و مصرف پایین‌تر طراحی شده است.",
+    "note": "اجزای سامانه هیبریدی و تجهیزات بر اساس تیپ و بازار مقصد تغییر می‌کند.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Haval_H6_HEV.jpg"
+  },
+  {
+    "id": "Bahman_Haval_H9",
+    "name": "هاوال H9",
+    "brand": "Haval",
+    "brandRaw": "Haval/گروه بهمن",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند بزرگ آفرودی",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "H9 شاسی‌بلندی بزرگ و بدنه‌روی‌شاسی با فضای خانوادگی و توانایی مناسب خارج‌جاده‌ای است.",
+    "note": "نسل، موتور و تعداد صندلی نمونه‌های موجود متفاوت است.",
+    "sources": [
+      "https://car.ir/bahman"
+    ],
+    "image": "assets/images/cars/Bahman_Haval_H9.jpg"
+  },
+  {
+    "id": "Haima_7X",
+    "name": "هایما 7X",
+    "brand": "Iran Khodro",
+    "brandRaw": "هایما؛ مونتاژ و عرضه ایران‌خودرو در ایران",
+    "body": "van",
+    "bodyRaw": "ون خانوادگی / MPV",
+    "market": "other",
+    "statusRaw": "عرضه محدودتر نسبت به سدان‌ها و کراس‌اوورها",
+    "fuel": "petrol",
+    "description": "هایما 7X خودروی خانوادگی چندنفره با سه ردیف صندلی است. طراحی آن بین ون و کراس‌اوور قرار می‌گیرد و برای خانواده‌های پرجمعیت و سفر مناسب‌تر از سدان‌های معمولی است.",
+    "note": "تعداد صندلی، موتور و تجهیزات در نسخه‌های عرضه‌شده ممکن است متفاوت باشد.",
+    "sources": [
+      "https://car.ir/prices/iran-khodro",
+      "https://saadatrent.com/mag/iran/iranian-cars/"
+    ],
+    "image": "assets/images/cars/Haima_7X.jpg"
+  },
+  {
+    "id": "Haima_8S",
+    "name": "هایما 8S",
+    "brand": "Iran Khodro",
+    "brandRaw": "هایما؛ مونتاژ و عرضه ایران‌خودرو در ایران",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور خانوادگی",
+    "market": "domestic",
+    "statusRaw": "عرضه داخلی",
+    "fuel": "petrol",
+    "description": "هایما 8S کراس‌اوور بزرگ‌تر و مجهزتر خانواده هایما در ایران است. ابعاد خانوادگی، کابین جادار و تجهیزات رفاهی بیشتر، آن را در بخش کراس‌اوورهای متوسط و بالاتر قرار می‌دهد.",
+    "note": "موتور توربو، گیربکس و سطح تجهیزات بر اساس مدل و تیپ واردشده یا مونتاژشده تفاوت دارد.",
+    "sources": [
+      "https://car.ir/prices/iran-khodro",
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Haima_8S.jpg"
+  },
+  {
+    "id": "Haima_S5",
+    "name": "هایما S5",
+    "brand": "Iran Khodro",
+    "brandRaw": "هایما؛ مونتاژ و عرضه ایران‌خودرو در ایران",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور شهری کامپکت",
+    "market": "domestic",
+    "statusRaw": "عرضه داخلی و بازار کارکرده",
+    "fuel": "petrol",
+    "description": "هایما S5 کراس‌اوور جمع‌وجوری است که برای استفاده شهری و خانوادگی طراحی شده و در بازار ایران با نسخه‌های مختلف موتور و گیربکس دیده می‌شود.",
+    "note": "S5 معمولی، توربو و نسخه‌های جدیدتر از نظر قوای محرکه و امکانات یکسان نیستند.",
+    "sources": [
+      "https://car.ir/prices/iran-khodro",
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Haima_S5.jpg"
+  },
+  {
+    "id": "Haima_S7",
+    "name": "هایما S7",
+    "brand": "Iran Khodro",
+    "brandRaw": "هایما؛ مونتاژ و عرضه ایران‌خودرو در ایران",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور خانوادگی",
+    "market": "domestic",
+    "statusRaw": "عرضه داخلی و بازار کارکرده",
+    "fuel": "petrol",
+    "description": "هایما S7 یکی از شناخته‌شده‌ترین کراس‌اوورهای مونتاژی ایران‌خودرو است و با فضای کابین مناسب و فرم خانوادگی در بازار حضور دارد.",
+    "note": "نسخه‌های تنفس طبیعی و توربو، سال تولید و سطح تجهیزات مشخصات متفاوتی دارند.",
+    "sources": [
+      "https://car.ir/prices/iran-khodro",
+      "https://saadatrent.com/mag/iran/iranian-cars/"
+    ],
+    "image": "assets/images/cars/Haima_S7.jpg"
+  },
+  {
+    "id": "Honda_CRV",
+    "name": "هوندا CR-V",
+    "brand": "Honda",
+    "brandRaw": "Honda",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت/متوسط",
+    "market": "imported",
+    "statusRaw": "در فهرست خودروهای وارداتی بازار ایران قرار دارد.",
+    "fuel": "petrol",
+    "description": "CR-V یک کراس‌اوور خانوادگی جادار با سواری راحت و نسخه‌های بنزینی یا هیبریدی در نسل‌های مختلف است.",
+    "note": "نسل، موتور و تجهیزات نسخه وارداتی مشخصات نهایی را تعیین می‌کند.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Honda_CRV.jpg"
+  },
+  {
+    "id": "Honda_HR_V",
+    "name": "هوندا HR-V",
+    "brand": "Honda",
+    "brandRaw": "Honda",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کوچک",
+    "market": "imported",
+    "statusRaw": "در فهرست مدل‌های وارداتی بازار ایران دیده می‌شود.",
+    "fuel": "hybrid",
+    "description": "HR-V یک کراس‌اوور شهری جمع‌وجور با فضای کابین کاربردی و در برخی نسل‌ها سامانه هیبریدی است.",
+    "note": "نسل و نوع پیشرانه نسخه وارداتی ملاک اطلاعات دقیق است.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Honda_HR_V.jpg"
+  },
+  {
+    "id": "Honda_ZR_V",
+    "name": "هوندا ZR-V",
+    "brand": "Honda",
+    "brandRaw": "Honda",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت",
+    "market": "imported",
+    "statusRaw": "در فهرست مدل‌های وارداتی بازار ایران قرار دارد.",
+    "fuel": "hybrid",
+    "description": "ZR-V یک کراس‌اوور شهری با ابعاد متعادل، کابین مدرن و در برخی بازارها نسخه هیبریدی است.",
+    "note": "نسل و نوع پیشرانه نسخه وارداتی باید از کاتالوگ رسمی مشخص شود.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Honda_ZR_V.jpg"
+  },
+  {
+    "id": "Honda_Civic",
+    "name": "هوندا سیویک",
+    "brand": "Honda",
+    "brandRaw": "Honda",
+    "body": "hatchback",
+    "bodyRaw": "سدان یا هاچ‌بک کامپکت",
+    "market": "imported",
+    "statusRaw": "از مدل‌های وارداتی قابل مشاهده در بازار ایران است.",
+    "fuel": "petrol",
+    "description": "Civic یک خودروی کامپکت شناخته‌شده با مصرف متعادل، هندلینگ مناسب و کابین کاربردی است.",
+    "note": "نسل، نوع بدنه و موتور نمونه وارداتی باید جداگانه بررسی شود.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Honda_Civic.jpg"
+  },
+  {
+    "id": "Hongqi_E_QM5",
+    "name": "هونگچی E-QM5",
+    "brand": "Hongqi",
+    "brandRaw": "Hongqi؛ گروه FAW",
+    "body": "sedan",
+    "bodyRaw": "سدان برقی متوسط",
+    "market": "imported",
+    "statusRaw": "در فهرست مدل‌های وارداتی بازار ایران دیده می‌شود.",
+    "fuel": "electric",
+    "description": "E-QM5 یک سدان تمام‌برقی با تمرکز بر فضای کابین، سواری آرام و استفاده شهری است و در برخی بازارها برای ناوگان نیز استفاده می‌شود.",
+    "note": "ظرفیت باتری، برد و تجهیزات با نسخه و شرایط واردات تغییر می‌کند.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Hongqi_E_QM5.jpg"
+  },
+  {
+    "id": "Hongqi_H5",
+    "name": "هونگچی H5",
+    "brand": "Hongqi",
+    "brandRaw": "Hongqi؛ برند لوکس گروه FAW چین",
+    "body": "sedan",
+    "bodyRaw": "سدان متوسط لوکس",
+    "market": "imported",
+    "statusRaw": "در فهرست خودروهای وارداتی/قابل عرضه ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "H5 یک سدان خانوادگی لوکس با طراحی رسمی، کابین مجهز و سواری مناسب سفرهای شهری و بین‌شهری است.",
+    "note": "موتور، هیبرید بودن، امکانات و قیمت به نسخه واردشده بستگی دارد.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Hongqi_H5.jpg"
+  },
+  {
+    "id": "Hyundai_Ioniq_5",
+    "name": "هیوندای آیونیک ۵",
+    "brand": "Hyundai",
+    "brandRaw": "Hyundai",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور تمام‌برقی",
+    "market": "imported",
+    "statusRaw": "در فهرست مدل‌های برقی وارداتی بازار ایران قرار دارد.",
+    "fuel": "electric",
+    "description": "Ioniq 5 یک خودروی برقی با طراحی متمایز، کابین جادار و فناوری شارژ سریع است.",
+    "note": "ظرفیت باتری، برد و تجهیزات نسخه وارداتی باید جداگانه بررسی شود.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Hyundai_Ioniq_5.jpg"
+  },
+  {
+    "id": "Hyundai_Elantra",
+    "name": "هیوندای النترا",
+    "brand": "Hyundai",
+    "brandRaw": "هیوندای",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت",
+    "market": "imported",
+    "statusRaw": "وارداتی و حاضر در بازار خودروهای کارکرده",
+    "fuel": "petrol",
+    "description": "النترا سدان شهری و خانوادگی هیوندای است که با ابعاد متعادل، مصرف مناسب و سواری نرم شناخته می‌شود. نسل و تیپ واردشده به ایران روی موتور، گیربکس و امکانات اثر مستقیم دارد.",
+    "note": "النتراهای وارداتی جدید و نمونه‌های قدیمی بازار کارکرده مشخصات یکسانی ندارند.",
+    "sources": [
+      "https://car.ir/prices/hyundai",
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Hyundai_Elantra.jpg"
+  },
+  {
+    "id": "Hyundai_Accent",
+    "name": "هیوندای اکسنت",
+    "brand": "Hyundai",
+    "brandRaw": "Hyundai",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت",
+    "market": "imported",
+    "statusRaw": "از مدل‌های وارداتی و شناخته‌شده بازار ایران است.",
+    "fuel": "petrol",
+    "description": "Accent یک سدان شهری و خانوادگی با ابعاد مناسب، مصرف متعادل و هزینه نگهداری قابل مدیریت است.",
+    "note": "نسل، موتور و امکانات نسخه‌های مختلف موجود در ایران متفاوت است.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Hyundai_Accent.jpg"
+  },
+  {
+    "id": "Hyundai_Tucson",
+    "name": "هیوندای توسان",
+    "brand": "Hyundai",
+    "brandRaw": "هیوندای",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت",
+    "market": "imported",
+    "statusRaw": "وارداتی و عرضه‌شده در طرح‌های واردات",
+    "fuel": "petrol",
+    "description": "توسان کراس‌اوور خانوادگی هیوندای است و به دلیل ارتفاع مناسب، کابین کاربردی و بازار خدمات و قطعات شناخته‌شده، در ایران محبوبیت زیادی دارد.",
+    "note": "نسل‌های قدیمی و نسخه توربو ۲۰۲۵ از نظر موتور، ابعاد و تجهیزات متفاوت‌اند.",
+    "sources": [
+      "https://car.ir/news/30865-hyundai-tucson-kia-sportage-price",
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Hyundai_Tucson.jpg"
+  },
+  {
+    "id": "Hyundai_Santa_Fe",
+    "name": "هیوندای سانتافه",
+    "brand": "Hyundai",
+    "brandRaw": "Hyundai",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند متوسط خانوادگی",
+    "market": "imported",
+    "statusRaw": "از خودروهای وارداتی شناخته‌شده بازار ایران است.",
+    "fuel": "petrol",
+    "description": "Santa Fe یک SUV خانوادگی جادار با سواری راحت و نسخه‌های مختلف بنزینی یا هیبریدی در نسل‌های گوناگون است.",
+    "note": "نسل، موتور و تعداد صندلی نسخه موجود در ایران متفاوت است.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Hyundai_Santa_Fe.jpg"
+  },
+  {
+    "id": "Hyundai_Sonata",
+    "name": "هیوندای سوناتا",
+    "brand": "Hyundai",
+    "brandRaw": "Hyundai",
+    "body": "sedan",
+    "bodyRaw": "سدان متوسط",
+    "market": "imported",
+    "statusRaw": "از سدان‌های وارداتی شناخته‌شده بازار ایران است.",
+    "fuel": "petrol",
+    "description": "Sonata یک سدان خانوادگی متوسط با کابین راحت، سواری مناسب و سابقه حضور طولانی در بازار ایران است.",
+    "note": "نسل، موتور و سطح تجهیزات خودروهای موجود در ایران بسیار متنوع است.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Hyundai_Sonata.jpg"
+  },
+  {
+    "id": "Hyundai_Palisade",
+    "name": "هیوندای پالیسید",
+    "brand": "Hyundai",
+    "brandRaw": "Hyundai",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند بزرگ سه‌ردیفه",
+    "market": "imported",
+    "statusRaw": "در فهرست خودروهای وارداتی بازار ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "Palisade یک SUV بزرگ خانوادگی با کابین جادار، امکانات رفاهی فراوان و تمرکز بر سفرهای طولانی است.",
+    "note": "موتور، تعداد صندلی و تجهیزات با تیپ وارداتی فرق دارد.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Hyundai_Palisade.jpg"
+  },
+  {
+    "id": "Hyundai_Kona",
+    "name": "هیوندای کونا",
+    "brand": "Hyundai",
+    "brandRaw": "Hyundai",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کوچک",
+    "market": "imported",
+    "statusRaw": "در فهرست مدل‌های وارداتی بازار ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "Kona یک کراس‌اوور شهری با طراحی متمایز، ابعاد جمع‌وجور و نسخه‌های بنزینی یا برقی در نسل‌های مختلف است.",
+    "note": "نوع پیشرانه و امکانات نسخه وارداتی باید از کاتالوگ رسمی مشخص شود.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Hyundai_Kona.jpg"
+  },
+  {
+    "id": "Venucia_D60_Plus",
+    "name": "ونوسیا D60 Plus",
+    "brand": "Venucia",
+    "brandRaw": "Venucia؛ دانگ‌فنگ-نیسان",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت",
+    "market": "imported",
+    "statusRaw": "در فهرست مدل‌های وارداتی/قابل عرضه بازار ایران قرار دارد.",
+    "fuel": "petrol",
+    "description": "D60 Plus یک سدان شهری و خانوادگی با ابعاد جمع‌وجور، کابین کاربردی و طراحی به‌روزتر از نسل‌های قبلی است.",
+    "note": "موتور، گیربکس و سطح امکانات ممکن است بین تیپ‌ها متفاوت باشد.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Venucia_D60_Plus.jpg"
+  },
+  {
+    "id": "Venucia_Star",
+    "name": "ونوسیا Star",
+    "brand": "Venucia",
+    "brandRaw": "Venucia؛ برند مشترک دانگ‌فنگ و نیسان در چین",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور متوسط",
+    "market": "imported",
+    "statusRaw": "در فهرست خودروهای وارداتی بازار ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "Star یک کراس‌اوور خانوادگی با کابین مدرن و امکانات رفاهی متنوع است که جایگاه بالاتری از مدل‌های کوچک ونوسیا دارد.",
+    "note": "نوع موتور و تجهیزات با نسخه عرضه‌شده متفاوت است.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Venucia_Star.jpg"
+  },
+  {
+    "id": "Venucia_V_Online",
+    "name": "ونوسیا V-Online",
+    "brand": "Venucia",
+    "brandRaw": "Venucia؛ دانگ‌فنگ-نیسان",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت",
+    "market": "imported",
+    "statusRaw": "در فهرست مدل‌های بازار/وارداتی ایران قرار دارد.",
+    "fuel": "petrol",
+    "description": "V-Online یک کراس‌اوور شهری با طراحی اسپرت و کابین دیجیتال است که برای خانواده‌های شهری و سفرهای سبک مناسب است.",
+    "note": "پیشرانه و امکانات بسته به تیپ و بازار مقصد تغییر می‌کند.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Venucia_V_Online.jpg"
+  },
+  {
+    "id": "Venucia_V_Online_Hybrid",
+    "name": "ونوسیا V-Online Hybrid",
+    "brand": "Venucia",
+    "brandRaw": "Venucia؛ دانگ‌فنگ-نیسان",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت هیبریدی",
+    "market": "imported",
+    "statusRaw": "در فهرست مدل‌های وارداتی بازار ایران دیده می‌شود.",
+    "fuel": "hybrid",
+    "description": "نسخه هیبریدی V-Online همان بدنه کراس‌اوور را با سامانه بنزینی-برقی و هدف کاهش مصرف ارائه می‌کند.",
+    "note": "برد الکتریکی، باتری و جزئیات تجهیزات باید بر اساس کاتالوگ نسخه وارداتی بررسی شود.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Venucia_V_Online_Hybrid.jpg"
+  },
+  {
+    "id": "Peugeot_RD",
+    "name": "پژو RD",
+    "brand": "Iran Khodro",
+    "brandRaw": "ایران‌خودرو/پژو",
+    "body": "sedan",
+    "bodyRaw": "سدان اقتصادی دیفرانسیل عقب",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "RD ترکیبی از بدنه پژو ۴۰۵ و قوای محرکه دیفرانسیل عقب خانواده پیکان بود.",
+    "note": "مدل‌های سال‌های مختلف تفاوت‌هایی در موتور و تجهیزات دارند.",
+    "sources": [
+      "https://car.ir/iran-khodro"
+    ],
+    "image": "assets/images/cars/Peugeot_RD.jpg"
+  },
+  {
+    "id": "Peugeot_Roa",
+    "name": "پژو روآ",
+    "brand": "Iran Khodro",
+    "brandRaw": "ایران‌خودرو/پژو",
+    "body": "sedan",
+    "bodyRaw": "سدان اقتصادی",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "روآ نسخه‌ای ایرانیزه و اقتصادی بر پایه پلتفرم قدیمی پژو/پیکان بود و هزینه تعمیر نسبتاً پایینی داشت.",
+    "note": "روآ و روآ سال از نظر موتور و تجهیزات تفاوت دارند.",
+    "sources": [
+      "https://car.ir/iran-khodro"
+    ],
+    "image": "assets/images/cars/Peugeot_Roa.jpg"
+  },
+  {
+    "id": "Peugeot_Pars",
+    "name": "پژو پارس",
+    "brand": "Iran Khodro",
+    "brandRaw": "پژو؛ تولید و مونتاژ ایران‌خودرو در ایران",
+    "body": "sedan",
+    "bodyRaw": "سدان خانوادگی",
+    "market": "discontinued",
+    "statusRaw": "تولید متوقف‌شده یا محدود، با حضور بسیار زیاد در بازار کارکرده",
+    "fuel": "petrol",
+    "description": "پژو پارس نسخه ایران‌سازی‌شده و به‌روزشده خانواده ۴۰۵ است. طراحی آشنا، فضای مناسب کابین و صندوق و فراوانی تعمیرکار و قطعه، مهم‌ترین دلایل محبوبیت آن در بازار ایران بوده‌اند.",
+    "note": "تیپ‌های مختلف پارس از نظر موتور، تجهیزات و استاندارد آلایندگی تفاوت دارند.",
+    "sources": [
+      "https://bestsellingcarsblog.com/2026/01/iran-full-year-2025-market-up-to-1-2-million-units-saipa-atlas-and-iran-khodro-reera-land/",
+      "https://car.ir/prices/iran-khodro"
+    ],
+    "image": "assets/images/cars/Peugeot_Pars.jpg"
+  },
+  {
+    "id": "Peugeot_2008",
+    "name": "پژو ۲۰۰۸",
+    "brand": "Iran Khodro",
+    "brandRaw": "ایران‌خودرو/پژو",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کوچک",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "۲۰۰۸ نخستین کراس‌اوور مدرن پژو در بازار ایران بود و ابعاد شهری، موتور توربو و کابین کاربردی داشت.",
+    "note": "تعداد محدود تولید و تفاوت نسخه‌های وارداتی و مونتاژی را باید در نظر گرفت.",
+    "sources": [
+      "https://car.ir/iran-khodro"
+    ],
+    "image": "assets/images/cars/Peugeot_2008.jpg"
+  },
+  {
+    "id": "Peugeot_206",
+    "name": "پژو ۲۰۶",
+    "brand": "Iran Khodro",
+    "brandRaw": "پژو؛ تولید و مونتاژ ایران‌خودرو در ایران",
+    "body": "hatchback",
+    "bodyRaw": "هاچ‌بک کوچک شهری",
+    "market": "discontinued",
+    "statusRaw": "تولید متوقف‌شده در برخی نسخه‌ها، اما بسیار پرحضور در بازار کارکرده",
+    "fuel": "petrol",
+    "description": "پژو ۲۰۶ یکی از شناخته‌شده‌ترین هاچ‌بک‌های بازار ایران است. ابعاد جمع‌وجور، مصرف مناسب و فراوانی قطعات باعث شده است نسخه‌های تولید داخل آن همچنان در بازار دست‌دوم تقاضای زیادی داشته باشند.",
+    "note": "تیپ، موتور و امکانات میان نسخه‌های وارداتی، مونتاژی و سال‌های مختلف متفاوت است.",
+    "sources": [
+      "https://bestsellingcarsblog.com/2026/01/iran-full-year-2025-market-up-to-1-2-million-units-saipa-atlas-and-iran-khodro-reera-land/",
+      "https://car.ir/prices/iran-khodro"
+    ],
+    "image": "assets/images/cars/Peugeot_206.jpg"
+  },
+  {
+    "id": "Peugeot_206_Sedan",
+    "name": "پژو ۲۰۶ صندوقدار",
+    "brand": "Iran Khodro",
+    "brandRaw": "ایران‌خودرو/پژو",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "نسخه صندوقدار ۲۰۶ با صندوق عقب جداگانه و کابین جمع‌وجور برای استفاده شهری و خانوادگی عرضه شد.",
+    "note": "تیپ‌های V1، V8، V9 و V20 تفاوت فنی و تجهیزاتی دارند.",
+    "sources": [
+      "https://car.ir/iran-khodro"
+    ],
+    "image": "assets/images/cars/Peugeot_206_Sedan.jpg"
+  },
+  {
+    "id": "Peugeot_207i",
+    "name": "پژو ۲۰۷i",
+    "brand": "Iran Khodro",
+    "brandRaw": "پژو؛ تولید و مونتاژ ایران‌خودرو در ایران",
+    "body": "hatchback",
+    "bodyRaw": "هاچ‌بک کوچک شهری",
+    "market": "domestic",
+    "statusRaw": "تولید و عرضه داخلی",
+    "fuel": "petrol",
+    "description": "پژو ۲۰۷i نسخه ایران‌خودرو از خانواده ۲۰۷ است که از نظر فنی با پلتفرم ۲۰۶ ارتباط دارد و با ظاهر به‌روزشده، تجهیزات شهری و بازار خریدوفروش فعال عرضه می‌شود.",
+    "note": "نسخه‌های دستی، اتوماتیک، صندوقدار و سقف شیشه‌ای ممکن است مشخصات و تجهیزات متفاوت داشته باشند.",
+    "sources": [
+      "https://saadatrent.com/mag/iran/iranian-cars/",
+      "https://car.ir/prices/iran-khodro"
+    ],
+    "image": "assets/images/cars/Peugeot_207i.jpg"
+  },
+  {
+    "id": "Peugeot_301",
+    "name": "پژو ۳۰۱",
+    "brand": "Iran Khodro",
+    "brandRaw": "ایران‌خودرو/پژو",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "۳۰۱ یک سدان اقتصادی و خانوادگی با تمرکز بر فضای کابین و هزینه استفاده متعادل بود.",
+    "note": "نسخه‌های تولید داخل و وارداتی از نظر موتور و تجهیزات یکسان نیستند.",
+    "sources": [
+      "https://car.ir/iran-khodro"
+    ],
+    "image": "assets/images/cars/Peugeot_301.jpg"
+  },
+  {
+    "id": "Peugeot_405",
+    "name": "پژو ۴۰۵",
+    "brand": "Iran Khodro",
+    "brandRaw": "پژو؛ تولید و مونتاژ ایران‌خودرو در ایران",
+    "body": "sedan",
+    "bodyRaw": "سدان خانوادگی",
+    "market": "discontinued",
+    "statusRaw": "تولید داخلی متوقف‌شده، اما بسیار رایج در بازار کارکرده",
+    "fuel": "petrol",
+    "description": "پژو ۴۰۵ از باسابقه‌ترین سدان‌های بازار ایران است و سال‌ها در ایران‌خودرو تولید شد. ساختار ساده، قطعات فراوان و هزینه تعمیر قابل‌پیش‌بینی باعث شده نمونه‌های کارکرده آن همچنان در بازار حضور داشته باشند.",
+    "note": "مدل‌های GLX، SLX و نسخه‌های دوگانه‌سوز از نظر موتور و تجهیزات یکسان نیستند.",
+    "sources": [
+      "https://bestsellingcarsblog.com/2026/01/iran-full-year-2025-market-up-to-1-2-million-units-saipa-atlas-and-iran-khodro-reera-land/",
+      "https://car.ir/prices/iran-khodro"
+    ],
+    "image": "assets/images/cars/Peugeot_405.jpg"
+  },
+  {
+    "id": "Peugeot_407",
+    "name": "پژو ۴۰۷",
+    "brand": "Peugeot",
+    "brandRaw": "پژو؛ عرضه محدود در ایران",
+    "body": "sedan",
+    "bodyRaw": "سدان متوسط",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "۴۰۷ سدان متوسط پژو با کابین جادارتر و تجهیزات بیشتر از خانواده ۴۰۵ بود.",
+    "note": "نمونه‌های موجود در ایران از نظر گیربکس و امکانات تفاوت دارند.",
+    "sources": [
+      "https://car.ir/iran-khodro"
+    ],
+    "image": "assets/images/cars/Peugeot_407.jpg"
+  },
+  {
+    "id": "Iran_Khodro_Peykan",
+    "name": "پیکان",
+    "brand": "Iran Khodro",
+    "brandRaw": "ایران‌ناسیونال/ایران‌خودرو",
+    "body": "sedan",
+    "bodyRaw": "سدان کلاسیک خانوادگی",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "پیکان سال‌ها خودروی اصلی حمل‌ونقل خانوادگی ایران بود و نقش مهمی در شکل‌گیری صنعت خودروسازی کشور داشت.",
+    "note": "مدل‌های سواری، وانت و سال‌های تولید از نظر ظاهر و مشخصات متفاوت‌اند.",
+    "sources": [
+      "https://car.ir/iran-khodro"
+    ],
+    "image": "assets/images/cars/Iran_Khodro_Peykan.jpg"
+  },
+  {
+    "id": "Changan_Alsvin",
+    "name": "چانگان Alsvin",
+    "brand": "Changan",
+    "brandRaw": "Changan",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت اقتصادی",
+    "market": "imported",
+    "statusRaw": "از مدل‌های وارداتی/قابل عرضه در بازار ایران است.",
+    "fuel": "petrol",
+    "description": "Alsvin یک سدان جمع‌وجور برای استفاده شهری و خانوادگی است که بر هزینه استفاده پایین و ابعاد مناسب تمرکز دارد.",
+    "note": "موتور، گیربکس و تجهیزات با نسخه وارداتی متفاوت است.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Changan_Alsvin.jpg"
+  },
+  {
+    "id": "Changan_CS15",
+    "name": "چانگان CS15",
+    "brand": "Saipa",
+    "brandRaw": "چانگان/سایپا",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کوچک",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "CS15 یک کراس‌اوور شهری کوچک با ابعاد مناسب و مصرف متعادل است.",
+    "note": "سال مدل و تیپ وارداتی، موتور و سطح تجهیزات را تعیین می‌کند.",
+    "sources": [
+      "https://car.ir/saipa"
+    ],
+    "image": "assets/images/cars/Changan_CS15.jpg"
+  },
+  {
+    "id": "Changan_CS35",
+    "name": "چانگان CS35",
+    "brand": "Saipa",
+    "brandRaw": "چانگان/سایپا",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "CS35 از نخستین کراس‌اوورهای چانگان در بازار ایران بود و برای شهر و خانواده طراحی شد.",
+    "note": "نسخه قدیمی با CS35 Plus از نظر ظاهر و مشخصات متفاوت است.",
+    "sources": [
+      "https://car.ir/saipa"
+    ],
+    "image": "assets/images/cars/Changan_CS35.jpg"
+  },
+  {
+    "id": "Changan_CS35_Plus",
+    "name": "چانگان CS35 Plus",
+    "brand": "Changan",
+    "brandRaw": "Changan",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور شهری کامپکت",
+    "market": "imported",
+    "statusRaw": "در فهرست خودروهای وارداتی/بازار ایران قرار دارد.",
+    "fuel": "petrol",
+    "description": "CS35 Plus یک کراس‌اوور شهری با ابعاد متعادل، طراحی مدرن و کابین مناسب خانواده است.",
+    "note": "موتور، گیربکس و سطح تجهیزات نسخه عرضه‌شده متفاوت است.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Changan_CS35_Plus.jpg"
+  },
+  {
+    "id": "Changan_CS55_Plus",
+    "name": "چانگان CS55 Plus",
+    "brand": "Changan",
+    "brandRaw": "Changan",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت",
+    "market": "imported",
+    "statusRaw": "در فهرست مدل‌های وارداتی بازار ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "CS55 Plus یک کراس‌اوور خانوادگی بزرگ‌تر از CS35 با کابین مدرن و فضای مناسب سفر است.",
+    "note": "نوع موتور و امکانات ایمنی بر اساس تیپ وارداتی تغییر می‌کند.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Changan_CS55_Plus.jpg"
+  },
+  {
+    "id": "Changan_CS75_Plus",
+    "name": "چانگان CS75 Plus",
+    "brand": "Changan",
+    "brandRaw": "Changan",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور متوسط",
+    "market": "imported",
+    "statusRaw": "در فهرست خودروهای وارداتی بازار ایران قرار دارد.",
+    "fuel": "petrol",
+    "description": "CS75 Plus یک کراس‌اوور خانوادگی جادار با طراحی مدرن و تمرکز بر تجهیزات رفاهی است.",
+    "note": "نسل، موتور و تعداد تجهیزات به نسخه وارداتی بستگی دارد.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Changan_CS75_Plus.jpg"
+  },
+  {
+    "id": "Changan_Uni_K",
+    "name": "چانگان Uni-K",
+    "brand": "Saipa",
+    "brandRaw": "چانگان/سایپا",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور متوسط لوکس",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "Uni-K یک کراس‌اوور بزرگ با طراحی مدرن، کابین دیجیتال و تمرکز بر رفاه خانوادگی است.",
+    "note": "موتور، انتقال نیرو و تجهیزات نسخه وارداتی ملاک اطلاعات نهایی است.",
+    "sources": [
+      "https://car.ir/saipa"
+    ],
+    "image": "assets/images/cars/Changan_Uni_K.jpg"
+  },
+  {
+    "id": "Changan_Eado",
+    "name": "چانگان ایدو",
+    "brand": "Saipa",
+    "brandRaw": "چانگان/سایپا",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "Eado یک سدان خانوادگی با طراحی مدرن و فضای مناسب برای استفاده شهری بود.",
+    "note": "نسل و تیپ نمونه‌های موجود در ایران متفاوت است.",
+    "sources": [
+      "https://car.ir/saipa"
+    ],
+    "image": "assets/images/cars/Changan_Eado.jpg"
+  },
+  {
+    "id": "Chery_Arrizo_5_Sport",
+    "name": "چری آریزو ۵ اسپرت",
+    "brand": "Chery",
+    "brandRaw": "چری؛ عرضه در ایران توسط مدیران خودرو با برند MVM",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت",
+    "market": "domestic",
+    "statusRaw": "عرضه داخلی",
+    "fuel": "petrol",
+    "description": "آریزو ۵ اسپرت نسخه به‌روزشده سدان اقتصادی چری است که برای استفاده شهری و خانوادگی عرضه می‌شود. طراحی متعادل، صندوق مناسب و امکانات نسبتاً کامل، آن را در بخش سدان‌های مونتاژی قرار می‌دهد.",
+    "note": "موتور توربو، گیربکس و سطح تجهیزات بر اساس تیپ و سال عرضه متفاوت است.",
+    "sources": [
+      "https://iranev.net/importer/mvm/",
+      "https://car.ir/prices/mvm"
+    ],
+    "image": "assets/images/cars/Chery_Arrizo_5_Sport.jpg"
+  },
+  {
+    "id": "Chery_Tiggo_4_Pro",
+    "name": "چری تیگو ۴ پرو",
+    "brand": "Chery",
+    "brandRaw": "Chery",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور شهری کامپکت",
+    "market": "other",
+    "statusRaw": "در فهرست مدل‌های بازار ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "Tiggo 4 Pro یک کراس‌اوور جمع‌وجور با کابین کاربردی، طراحی مدرن و مناسب استفاده شهری است.",
+    "note": "مشخصات نسخه وارداتی یا مونتاژی و سطح تجهیزات باید جداگانه بررسی شود.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Chery_Tiggo_4_Pro.jpg"
+  },
+  {
+    "id": "Chery_Tiggo_5",
+    "name": "چری تیگو ۵",
+    "brand": "MVM",
+    "brandRaw": "مدیران خودرو/Chery",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "Tiggo 5 از کراس‌اوورهای قدیمی و موفق مدیران خودرو با فضای خانوادگی و سواری شهری بود.",
+    "note": "نسخه‌های ساده و فیس‌لیفت از نظر ظاهر و امکانات متفاوت‌اند.",
+    "sources": [
+      "https://car.ir/prices/mvm"
+    ],
+    "image": "assets/images/cars/Chery_Tiggo_5.jpg"
+  },
+  {
+    "id": "Chery_Tiggo_7",
+    "name": "چری تیگو ۷",
+    "brand": "MVM",
+    "brandRaw": "مدیران خودرو/Chery",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "Tiggo 7 کراس‌اوور خانوادگی با طراحی مدرن‌تر و امکانات بیشتر از تیگو ۵ بود.",
+    "note": "نسخه‌های IE، فیس‌لیفت و فونیکس از نظر مشخصات متفاوت‌اند.",
+    "sources": [
+      "https://car.ir/prices/mvm"
+    ],
+    "image": "assets/images/cars/Chery_Tiggo_7.jpg"
+  },
+  {
+    "id": "Chery_Tiggo_8_Pro",
+    "name": "چری تیگو ۸ پرو",
+    "brand": "Chery",
+    "brandRaw": "Chery",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند متوسط سه‌ردیفه",
+    "market": "other",
+    "statusRaw": "در فهرست محصولات بازار ایران قرار دارد.",
+    "fuel": "petrol",
+    "description": "Tiggo 8 Pro یک SUV خانوادگی جادار با امکانات رفاهی زیاد و تمرکز بر سفر است.",
+    "note": "موتور، تعداد صندلی و تجهیزات با تیپ و سال عرضه فرق دارد.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Chery_Tiggo_8_Pro.jpg"
+  },
+  {
+    "id": "Chery_Tiggo_8_Pro_e+",
+    "name": "چری تیگو ۸ پرو e+",
+    "brand": "Chery",
+    "brandRaw": "Chery",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند متوسط پلاگین‌هیبریدی",
+    "market": "other",
+    "statusRaw": "در فهرست مدل‌های برقی/هیبریدی بازار ایران دیده می‌شود.",
+    "fuel": "hybrid",
+    "description": "Tiggo 8 Pro e+ نسخه پلاگین‌هیبریدی یک SUV خانوادگی جادار است و برای ترکیب توان مناسب و مصرف پایین‌تر طراحی شده است.",
+    "note": "ظرفیت باتری، برد و تجهیزات بر اساس تیپ عرضه‌شده تغییر می‌کند.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Chery_Tiggo_8_Pro_e+.jpg"
+  },
+  {
+    "id": "Chery_Arrizo_6_Pro",
+    "name": "چری/فونیکس آریزو ۶ پرو",
+    "brand": "Chery",
+    "brandRaw": "چری؛ عرضه در ایران توسط مدیران خودرو",
+    "body": "sedan",
+    "bodyRaw": "سدان خانوادگی کلاس C",
+    "market": "domestic",
+    "statusRaw": "عرضه داخلی",
+    "fuel": "petrol",
+    "description": "آریزو ۶ پرو سدان خانوادگی با کابین جادارتر و تجهیزات بیشتر از آریزو ۵ است. این خودرو در بازار ایران با نام‌گذاری MVM یا فونیکس و تیپ‌های متفاوت دیده می‌شود.",
+    "note": "نام برند، موتور، گیربکس و امکانات بسته به نسخه بازار ایران باید جداگانه بررسی شود.",
+    "sources": [
+      "https://iranev.net/importer/mvm/",
+      "https://car.ir/prices/mvm"
+    ],
+    "image": "assets/images/cars/Chery_Arrizo_6_Pro.jpg"
+  },
+  {
+    "id": "Bahman_Capra_2",
+    "name": "کاپرا ۲",
+    "brand": "Bahman",
+    "brandRaw": "گروه بهمن",
+    "body": "pickup",
+    "bodyRaw": "پیکاپ دوکابین",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "Capra 2 برای حمل بار، استفاده روستایی و مسیرهای خارج‌جاده‌ای طراحی شده است.",
+    "note": "موتور و انتقال نیرو با نسخه و سال تولید تفاوت دارد.",
+    "sources": [
+      "https://car.ir/bahman"
+    ],
+    "image": "assets/images/cars/Bahman_Capra_2.jpg"
+  },
+  {
+    "id": "Kia_K5",
+    "name": "کیا K5",
+    "brand": "Kia",
+    "brandRaw": "Kia",
+    "body": "sedan",
+    "bodyRaw": "سدان متوسط",
+    "market": "imported",
+    "statusRaw": "در فهرست خودروهای وارداتی بازار ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "K5 نام نسل جدیدتر سدان خانواده اپتیما است و با طراحی اسپرت‌تر، کابین مدرن و کاربرد خانوادگی عرضه می‌شود.",
+    "note": "موتور، گیربکس و امکانات ایمنی مطابق تیپ وارداتی تغییر می‌کند.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Kia_K5.jpg"
+  },
+  {
+    "id": "Kia_Sportage",
+    "name": "کیا اسپورتیج",
+    "brand": "Kia",
+    "brandRaw": "کیا",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت",
+    "market": "imported",
+    "statusRaw": "وارداتی و عرضه‌شده در طرح‌های واردات",
+    "fuel": "petrol",
+    "description": "اسپورتیج کراس‌اوور خانوادگی کیا است و به خاطر طراحی، فضای کابین و امکانات رفاهی در بازار ایران شناخته می‌شود. مدل ۲۰۲۵ نیز در طرح‌های وارداتی ایران عرضه شده است.",
+    "note": "نسل‌های قبلی و نسخه ۲۰۲۵ از نظر پیشرانه، اندازه و تجهیزات تفاوت دارند.",
+    "sources": [
+      "https://car.ir/news/30865-hyundai-tucson-kia-sportage-price",
+      "https://car.ir/prices/kia"
+    ],
+    "image": "assets/images/cars/Kia_Sportage.jpg"
+  },
+  {
+    "id": "Kia_Telluride",
+    "name": "کیا تلوراید",
+    "brand": "Kia",
+    "brandRaw": "Kia",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند بزرگ سه‌ردیفه",
+    "market": "imported",
+    "statusRaw": "در فهرست مدل‌های وارداتی بازار ایران قرار دارد.",
+    "fuel": "petrol",
+    "description": "Telluride برای سفر خانوادگی، فضای کابین زیاد و تجهیزات رفاهی طراحی شده و در رده SUVهای بزرگ کیا قرار می‌گیرد.",
+    "note": "موتور، تعداد صندلی و سطح تجهیزات براساس تیپ وارداتی تغییر می‌کند.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Kia_Telluride.jpg"
+  },
+  {
+    "id": "Saipa_Rio",
+    "name": "کیا ریو مونتاژی سایپا",
+    "brand": "Saipa",
+    "brandRaw": "کیا/سایپا",
+    "body": "hatchback",
+    "bodyRaw": "سدان یا هاچ‌بک کامپکت",
+    "market": "other",
+    "statusRaw": "",
+    "fuel": "petrol",
+    "description": "ریو از خودروهای مونتاژی سایپا بود و به مصرف متعادل و ابعاد مناسب شهری شناخته می‌شد.",
+    "note": "نسل و نوع بدنه نمونه‌های موجود در ایران متفاوت است.",
+    "sources": [
+      "https://car.ir/saipa"
+    ],
+    "image": "assets/images/cars/Saipa_Rio.jpg"
+  },
+  {
+    "id": "Kia_Cerato",
+    "name": "کیا سراتو",
+    "brand": "Kia",
+    "brandRaw": "کیا",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت",
+    "market": "imported",
+    "statusRaw": "وارداتی، مونتاژی در دوره‌های گذشته و حاضر در بازار کارکرده",
+    "fuel": "petrol",
+    "description": "سراتو سدان شهری و خانوادگی کیا است که با سواری متعادل، کابین چهار یا پنج‌نفره و بازار قطعات شناخته می‌شود. نسخه‌های وارداتی و مونتاژی ایران از نظر موتور و امکانات یکسان نیستند.",
+    "note": "سال ساخت و نسل خودرو برای تشخیص موتور، گیربکس و تجهیزات ضروری است.",
+    "sources": [
+      "https://car.ir/prices/kia",
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Kia_Cerato.jpg"
+  },
+  {
+    "id": "Kia_Seltos",
+    "name": "کیا سلتوس",
+    "brand": "Kia",
+    "brandRaw": "Kia",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کوچک تا کامپکت",
+    "market": "imported",
+    "statusRaw": "در فهرست خودروهای وارداتی ایران قرار دارد.",
+    "fuel": "petrol",
+    "description": "Seltos یک کراس‌اوور شهری با ابعاد مناسب، کابین کاربردی و طراحی جوان‌پسند است.",
+    "note": "موتور، گیربکس و سطح تجهیزات به نسخه و بازار مقصد وابسته است.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Kia_Seltos.jpg"
+  },
+  {
+    "id": "Kia_Sorento",
+    "name": "کیا سورنتو",
+    "brand": "Kia",
+    "brandRaw": "Kia",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند متوسط خانوادگی",
+    "market": "imported",
+    "statusRaw": "از مدل‌های وارداتی شناخته‌شده بازار ایران است.",
+    "fuel": "petrol",
+    "description": "Sorento یک SUV خانوادگی جادار است که در نسل‌های مختلف با دو یا سه ردیف صندلی و نسخه‌های متنوع عرضه شده است.",
+    "note": "نسل، موتور و انتقال نیرو خودروهای موجود در ایران متفاوت است.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Kia_Sorento.jpg"
+  },
+  {
+    "id": "Kia_Carnival",
+    "name": "کیا کارنیوال",
+    "brand": "Kia",
+    "brandRaw": "Kia",
+    "body": "van",
+    "bodyRaw": "ون چندمنظوره خانوادگی",
+    "market": "imported",
+    "statusRaw": "در فهرست خودروهای وارداتی بازار ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "Carnival یک MPV جادار برای خانواده‌های پرجمعیت است و بر تعداد صندلی، راحتی و فضای بار تمرکز دارد.",
+    "note": "تعداد صندلی، موتور و امکانات بر اساس نسل و تیپ متفاوت است.",
+    "sources": [
+      "https://www.saadatrent.com/mag/iran/imported-cars-list/"
+    ],
+    "image": "assets/images/cars/Kia_Carnival.jpg"
+  },
+  {
+    "id": "KMC_A5",
+    "name": "کی‌ام‌سی A5",
+    "brand": "KMC",
+    "brandRaw": "KMC؛ کرمان‌موتور",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور شهری",
+    "market": "domestic",
+    "statusRaw": "عرضه داخلی",
+    "fuel": "petrol",
+    "description": "KMC A5 کراس‌اووری شهری با طراحی اسپرت است که در سبد محصولات کرمان‌موتور قرار گرفته است. در گزارش‌های بازار، این مدل با ریشه فنی SWM G01 شناخته می‌شود و برای استفاده شهری و خانوادگی عرضه شده است.",
+    "note": "نام‌گذاری، موتور و تجهیزات نسخه ایران باید بر اساس کاتالوگ همان سال بررسی شود.",
+    "sources": [
+      "https://www.kermanmotorzibaie.ir/",
+      "https://bestsellingcarsblog.com/2026/01/iran-full-year-2025-market-up-to-1-2-million-units-saipa-atlas-and-iran-khodro-reera-land/"
+    ],
+    "image": "assets/images/cars/KMC_A5.jpg"
+  },
+  {
+    "id": "KMC_EJ7",
+    "name": "کی‌ام‌سی EJ7",
+    "brand": "KMC",
+    "brandRaw": "KMC؛ کرمان‌موتور",
+    "body": "sedan",
+    "bodyRaw": "سدان برقی",
+    "market": "imported",
+    "statusRaw": "عرضه محدودتر و وابسته به واردات یا ظرفیت عرضه",
+    "fuel": "electric",
+    "description": "KMC EJ7 سدان برقی برند KMC است که برای استفاده شهری کم‌مصرف و کاهش وابستگی به سوخت فسیلی طراحی شده است. برد، باتری و تجهیزات شارژ از مهم‌ترین عوامل بررسی آن در بازار ایران هستند.",
+    "note": "مشخصات باتری، برد و امکانات بر اساس مدل و سال عرضه می‌تواند تغییر کند.",
+    "sources": [
+      "https://hoseinikhodro.com/cars/",
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/KMC_EJ7.jpg"
+  },
+  {
+    "id": "KMC_J4",
+    "name": "کی‌ام‌سی J4",
+    "brand": "JAC",
+    "brandRaw": "JAC؛ مونتاژ و عرضه با برند KMC توسط کرمان‌موتور",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت",
+    "market": "domestic",
+    "statusRaw": "عرضه داخلی و بازار کارکرده",
+    "fuel": "petrol",
+    "description": "J4 سدان اقتصادی و کم‌مصرفی است که در ایران توسط کرمان‌موتور عرضه شده است. ابعاد متعادل، صندوق مناسب و هزینه استفاده نسبتاً قابل‌مدیریت، کاربرد اصلی آن را به رفت‌وآمد شهری و خانوادگی تبدیل می‌کند.",
+    "note": "نوع گیربکس و تجهیزات دقیق بر اساس تیپ و سال تولید متفاوت است.",
+    "sources": [
+      "https://actgroup.ir/kerman-motor/",
+      "https://car.ir/prices?page=1"
+    ],
+    "image": "assets/images/cars/KMC_J4.jpg"
+  },
+  {
+    "id": "KMC_J7",
+    "name": "کی‌ام‌سی J7",
+    "brand": "JAC",
+    "brandRaw": "JAC؛ عرضه با برند KMC توسط کرمان‌موتور",
+    "body": "sedan",
+    "bodyRaw": "سدان فست‌بک خانوادگی",
+    "market": "domestic",
+    "statusRaw": "عرضه داخلی",
+    "fuel": "petrol",
+    "description": "KMC J7 سدان فست‌بک با طراحی کشیده و ظاهر اسپرت‌تر از سدان‌های اقتصادی است. کابین جادارتر و تجهیزات بیشتر، آن را در بخش سدان‌های متوسط بازار ایران قرار می‌دهد.",
+    "note": "موتور توربو، گیربکس و امکانات ایمنی و رفاهی ممکن است بر اساس تیپ تغییر کند.",
+    "sources": [
+      "https://actgroup.ir/kerman-motor/",
+      "https://www.kermanmotorzibaie.ir/"
+    ],
+    "image": "assets/images/cars/KMC_J7.jpg"
+  },
+  {
+    "id": "KMC_K7",
+    "name": "کی‌ام‌سی K7",
+    "brand": "JAC",
+    "brandRaw": "JAC؛ عرضه با برند KMC توسط کرمان‌موتور",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور خانوادگی",
+    "market": "domestic",
+    "statusRaw": "عرضه داخلی و بازار کارکرده",
+    "fuel": "petrol",
+    "description": "KMC K7 کراس‌اوور متوسط با کابین خانوادگی و سطح تجهیزات بالاتر از مدل‌های اقتصادی‌تر کرمان‌موتور است. فرم بدنه و ارتفاع بیشتر، آن را برای استفاده شهری و سفر مناسب می‌کند.",
+    "note": "قوای محرکه و امکانات بر اساس تیپ و سال عرضه متفاوت است.",
+    "sources": [
+      "https://actgroup.ir/kerman-motor/",
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/KMC_K7.jpg"
+  },
+  {
+    "id": "KMC_SR3",
+    "name": "کی‌ام‌سی SR3",
+    "brand": "KMC",
+    "brandRaw": "KMC؛ کرمان‌موتور",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور شهری",
+    "market": "other",
+    "statusRaw": "عرضه جدیدتر",
+    "fuel": "petrol",
+    "description": "KMC SR3 کراس‌اوور شهری جمع‌وجوری است که برای رفت‌وآمد روزانه و خانواده‌های کوچک طراحی شده است. ابعاد شهری و امکانات رفاهی آن، جایگاهش را میان سدان‌های اقتصادی و کراس‌اوورهای بزرگ‌تر مشخص می‌کند.",
+    "note": "مشخصات موتور، گیربکس و تجهیزات نهایی باید از کاتالوگ نسخه عرضه‌شده در ایران خوانده شود.",
+    "sources": [
+      "https://www.kermanmotorzibaie.ir/",
+      "https://car.ir/prices?page=1"
+    ],
+    "image": "assets/images/cars/KMC_SR3.jpg"
+  },
+  {
+    "id": "KMC_T8",
+    "name": "کی‌ام‌سی T8",
+    "brand": "KMC",
+    "brandRaw": "KMC؛ کرمان‌موتور",
+    "body": "pickup",
+    "bodyRaw": "پیکاپ دوکابین",
+    "market": "domestic",
+    "statusRaw": "عرضه داخلی",
+    "fuel": "petrol",
+    "description": "KMC T8 پیکاپ دوکابین برای کاربری کاری، سفر و مسیرهای خارج‌شهری است. فاصله زیاد از زمین، اتاق بار و قابلیت استفاده در مسیرهای دشوار، مهم‌ترین ویژگی‌های کاربردی آن هستند.",
+    "note": "نوع انتقال نیرو، موتور و تجهیزات در نسخه‌های مختلف متفاوت است.",
+    "sources": [
+      "https://actgroup.ir/kerman-motor/",
+      "https://www.kermanmotorzibaie.ir/"
+    ],
+    "image": "assets/images/cars/KMC_T8.jpg"
+  },
+  {
+    "id": "KMC_T9",
+    "name": "کی‌ام‌سی T9",
+    "brand": "KMC",
+    "brandRaw": "KMC؛ کرمان‌موتور",
+    "body": "pickup",
+    "bodyRaw": "پیکاپ دوکابین",
+    "market": "other",
+    "statusRaw": "عرضه جدیدتر",
+    "fuel": "petrol",
+    "description": "KMC T9 پیکاپ بزرگ‌تر و جدیدتر کرمان‌موتور است که برای حمل بار، سفر و استفاده خارج‌شهری طراحی شده و امکانات رفاهی بیشتری از وانت‌های سنتی ارائه می‌کند.",
+    "note": "ظرفیت بار، نوع انتقال نیرو و تجهیزات ممکن است بین تیپ‌ها و سال‌های عرضه فرق داشته باشد.",
+    "sources": [
+      "https://www.kermanmotorzibaie.ir/",
+      "https://car.ir/prices?page=1"
+    ],
+    "image": "assets/images/cars/KMC_T9.jpg"
+  },
+  {
+    "id": "KMC_X5",
+    "name": "کی‌ام‌سی X5",
+    "brand": "KMC",
+    "brandRaw": "KMC؛ کرمان‌موتور",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور خانوادگی",
+    "market": "domestic",
+    "statusRaw": "عرضه داخلی",
+    "fuel": "petrol",
+    "description": "KMC X5 کراس‌اووری خانوادگی با ظاهر مدرن و کابین مناسب استفاده شهری و سفر است. این مدل در سبد فعلی KMC یکی از گزینه‌های اصلی بخش کراس‌اوورهای متوسط به‌شمار می‌رود.",
+    "note": "موتور، گیربکس و امکانات ایمنی و رفاهی را باید بر اساس تیپ و سال خودرو بررسی کرد.",
+    "sources": [
+      "https://www.kermanmotorzibaie.ir/",
+      "https://car.ir/prices?page=1"
+    ],
+    "image": "assets/images/cars/KMC_X5.jpg"
+  },
+  {
+    "id": "KMC_Eagle",
+    "name": "کی‌ام‌سی ایگل",
+    "brand": "KMC",
+    "brandRaw": "KMC؛ کرمان‌موتور",
+    "body": "sedan",
+    "bodyRaw": "سدان کوچک و اقتصادی",
+    "market": "domestic",
+    "statusRaw": "عرضه داخلی",
+    "fuel": "petrol",
+    "description": "KMC Eagle سدان شهری کرمان‌موتور است که برای استفاده روزمره، رفت‌وآمد خانوادگی سبک و بازار اقتصادی طراحی شده است. این مدل در گزارش‌های بازار با پایه فنی JAC J4 مرتبط دانسته می‌شود.",
+    "note": "موتور، گیربکس و سطح تجهیزات به نسخه و سال تولید وابسته است.",
+    "sources": [
+      "https://www.kermanmotorzibaie.ir/",
+      "https://bestsellingcarsblog.com/2026/01/iran-full-year-2025-market-up-to-1-2-million-units-saipa-atlas-and-iran-khodro-reera-land/"
+    ],
+    "image": "assets/images/cars/KMC_Eagle.jpg"
+  },
+  {
+    "id": "Great_Wall_Poer",
+    "name": "گریت‌وال Poer",
+    "brand": "Great Wall",
+    "brandRaw": "Great Wall",
+    "body": "pickup",
+    "bodyRaw": "پیکاپ دوکابین مدرن",
+    "market": "imported",
+    "statusRaw": "در فهرست مدل‌های وارداتی/بازار ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "Poer یک پیکاپ دوکابین مجهزتر با تمرکز بر استفاده کاری، سفر و توان خارج‌جاده‌ای است.",
+    "note": "موتور، انتقال نیرو و سطح تجهیزات به تیپ عرضه‌شده بستگی دارد.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Great_Wall_Poer.jpg"
+  },
+  {
+    "id": "Great_Wall_Wingle_7",
+    "name": "گریت‌وال وینگل ۷",
+    "brand": "Great Wall",
+    "brandRaw": "Great Wall",
+    "body": "pickup",
+    "bodyRaw": "پیکاپ دوکابین",
+    "market": "other",
+    "statusRaw": "از پیکاپ‌های عرضه‌شده/شناخته‌شده بازار ایران است.",
+    "fuel": "petrol",
+    "description": "Wingle 7 برای حمل بار، کاربری روزمره و مسیرهای خارج‌جاده‌ای طراحی شده است.",
+    "note": "موتور، ظرفیت بار و انتقال نیرو بر اساس نسخه موجود در ایران متفاوت است.",
+    "sources": [
+      "https://car.ir/prices"
+    ],
+    "image": "assets/images/cars/Great_Wall_Wingle_7.jpg"
+  }
+]

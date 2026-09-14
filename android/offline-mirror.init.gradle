@@ -1,0 +1,118 @@
+// Gradle init script — adds an offline Maven mirror to every build's
+// repositories, including the Flutter tool's included `:gradle` build, whose
+// settings file (inside the Flutter SDK) declares its own repositories with
+// FAIL_ON_PROJECT_REPOS and therefore cannot be patched from this project.
+//
+// Why this exists: this build environment's HTTP proxy returns empty (0-byte)
+// bodies for dl.google.com, so Android Gradle Plugin artifacts cannot be
+// downloaded. The same artifacts are present in the local Gradle cache;
+// tools/seed_from_build.sh lays them out as a standard file-based Maven
+// repository, and this script makes Gradle resolve against it.
+//
+// `gradle.beforeSettings` is used because it fires before each settings script
+// is evaluated, which is early enough for both plugin resolution and normal
+// dependency resolution to see the repository.
+//
+// Install (Gradle auto-loads this directory):
+//   cp android/offline-mirror.init.gradle ~/.gradle/init.d/offline-mirror.gradle
+//
+// Override the mirror location with: -PlocalMirror=/path/to/local-maven-repo
+// On an open network this is harmless: the mirror is simply tried first.
+// It can be removed along with local-maven-repo/ and the ~/.gradle/init.d copy.
+
+// Unity's generated Android project already declares Google's and Maven
+// Central's repositories. A partial mirror can expose a POM without its
+// matching AAR/JAR and prevent Gradle from falling through to a complete
+// cached/public artifact, so leave Unity-generated Android builds alone.
+def unityAndroidBuildRoot = gradle.startParameter.currentDir
+if (unityAndroidBuildRoot != null && unityAndroidBuildRoot.name == "launcher" && unityAndroidBuildRoot.parentFile != null) {
+    unityAndroidBuildRoot = unityAndroidBuildRoot.parentFile
+}
+def isUnityGeneratedAndroidBuild = unityAndroidBuildRoot != null &&
+    new File(unityAndroidBuildRoot, "launcher").isDirectory() &&
+    new File(unityAndroidBuildRoot, "unityLibrary").isDirectory()
+if (isUnityGeneratedAndroidBuild) {
+    logger.lifecycle("Using cached dependencies offline for Unity-generated Android build: ${unityAndroidBuildRoot}")
+    gradle.startParameter.offline = true
+    return
+}
+
+def mirrorDir = null
+
+// 1) Explicit override.
+if (gradle.startParameter.projectProperties.containsKey("localMirror")) {
+    mirrorDir = new File(gradle.startParameter.projectProperties["localMirror"])
+}
+// 2) Default: the repository sitting next to this script (project checkout use).
+if (mirrorDir == null || !mirrorDir.exists()) {
+    def here = initscript.sourceFile?.parentFile
+    if (here != null) {
+        def candidate = new File(here, "local-maven-repo")
+        if (candidate.exists()) {
+            mirrorDir = candidate
+        }
+    }
+}
+// 3) Fallback: the known project location for this machine.
+if (mirrorDir == null || !mirrorDir.exists()) {
+    def fallback = new File("F:/Khodro/local-maven-repo")
+    if (fallback.exists()) {
+        mirrorDir = fallback
+    }
+}
+
+if (mirrorDir != null && mirrorDir.exists()) {
+    def mirrorUri = mirrorDir.toURI()
+    logger.lifecycle("Using offline Maven mirror: ${mirrorDir}")
+
+    def addMirror = { repos ->
+        if (repos.findByName("localOfflineMirror") == null) {
+            def mirror = repos.maven { repo ->
+                repo.name = "localOfflineMirror"
+                repo.url = mirrorUri
+                // Resolve from plain artifacts so Gradle Module Metadata
+                // (.module) files are not required.
+                repo.metadataSources { sources ->
+                    sources.mavenPom()
+                    sources.artifact()
+                }
+            }
+            // Prefer the mirror: on this network dl.google.com answers 404 for
+            // many coordinates it actually serves, so "declared repo first,
+            // mirror as fallback" fails the build on every such miss. A stale
+            // partial mirror entry (pom without jar) must be completed or
+            // removed, and tools/fetch_missing.sh does exactly that.
+            repos.remove(mirror)
+            repos.addFirst(mirror)
+        }
+    }
+
+    // Fires before each settings script is evaluated — for the root project and
+    // for the Flutter tool's included build alike.
+    gradle.beforeSettings { settings ->
+        addMirror(settings.pluginManagement.repositories)
+        addMirror(settings.dependencyResolutionManagement.repositories)
+    }
+
+    // Buildscript repositories, for the root project's `classpath` configuration.
+    gradle.allprojects { project ->
+        addMirror(project.buildscript.repositories)
+    }
+
+    // Regular project repositories. The Flutter Gradle plugin registers these at
+    // the project level, and project repositories take precedence over
+    // settings-level ones, so the mirror must be added here too for artifacts
+    // such as aapt2 to resolve. `beforeProject` runs before the project is
+    // evaluated, which is early enough for its configurations to see the repo.
+    //
+    // Skipped where the build sets FAIL_ON_PROJECT_REPOS: adding a project-level
+    // repository there is an error, not a fallback.
+    gradle.beforeProject { project ->
+        def settings = project.gradle.settings
+        def mode = settings?.dependencyResolutionManagement?.repositoriesMode?.getOrNull()
+        if (mode != null && mode.toString().contains("FAIL_ON_PROJECT_REPOS")) {
+            return
+        }
+        addMirror(project.repositories)
+    }
+}

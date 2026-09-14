@@ -1,0 +1,2053 @@
+{
+ "generatedAt": "2026-09-12T22:10:55+00:00",
+ "sources": [
+  "کار.آی‌آر"
+ ],
+ "sourceUrls": {
+  "carir": "https://car.ir/prices",
+  "karnameh": "https://karnameh.com/car-price",
+  "bama": "https://bama.ir/car"
+ },
+ "rowCount": 427,
+ "cars": {
+  "GAC_GS3": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/gac",
+     "toman": 4700000000,
+     "modelLabel": "جی ای سی GS3 مدل 2023",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/gac",
+     "toman": 5000000000,
+     "modelLabel": "جی ای سی GS3 مدل 2024",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Skoda_Octavia": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/skoda",
+     "toman": 6950000000,
+     "modelLabel": "اشکودا اکتاویا مدل 2025",
+     "kind": "newCar"
+    }
+   ],
+   "isStale": false
+  },
+  "Skoda_Superb": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/skoda",
+     "toman": 6900000000,
+     "modelLabel": "اشکودا سوپرب مدل 2024",
+     "kind": "newCar"
+    }
+   ],
+   "isStale": false
+  },
+  "Skoda_Karoq": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/skoda",
+     "toman": 4750000000,
+     "modelLabel": "اشکودا کاروک مدل 2025",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/skoda",
+     "toman": 4800000000,
+     "modelLabel": "اشکودا کاروک مدل 2024",
+     "kind": "newCar"
+    }
+   ],
+   "isStale": false
+  },
+  "MG_GT": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/mg",
+     "toman": 5300000000,
+     "modelLabel": "ام جی GT جدید مدل 2024",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/mg",
+     "toman": 6200000000,
+     "modelLabel": "ام جی GT جدید مدل 2025",
+     "kind": "newCar"
+    }
+   ],
+   "isStale": false
+  },
+  "MVM_X22_Pro": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/mvm",
+     "toman": 1890000000,
+     "modelLabel": "ام وی ام X22 پرو مدل 1402",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/mvm",
+     "toman": 2600000000,
+     "modelLabel": "ام وی ام X22 پرو دنده ای مدل 1403",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/mvm",
+     "toman": 2700000000,
+     "modelLabel": "ام وی ام X22 پرو دنده ای مدل 1404",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "MVM_X33_Cross": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/mvm",
+     "toman": 2922000000,
+     "modelLabel": "ام وی ام X33 کراس اتوماتیک مدل 1405",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/mvm",
+     "toman": 3000000000,
+     "modelLabel": "ام وی ام X33 کراس دنده ای مدل 1403",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/mvm",
+     "toman": 3200000000,
+     "modelLabel": "ام وی ام X33 کراس دنده ای مدل 1404",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/mvm",
+     "toman": 3300000000,
+     "modelLabel": "ام وی ام X33 کراس اتوماتیک مدل 1403",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/mvm",
+     "toman": 3500000000,
+     "modelLabel": "ام وی ام X33 کراس اتوماتیک مدل 1404",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "MVM_X55_Pro": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/mvm",
+     "toman": 3850000000,
+     "modelLabel": "ام وی ام X55 پرو مدل 1403",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/mvm",
+     "toman": 4050000000,
+     "modelLabel": "ام وی ام X55 پرو مدل 1404",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/mvm",
+     "toman": 4250000000,
+     "modelLabel": "ام وی ام X55 پرو مدل 1405",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Xtrim_LX": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/xtrim",
+     "toman": 6013000000,
+     "modelLabel": "اکستریم LX مدل 1405",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/xtrim",
+     "toman": 6200000000,
+     "modelLabel": "اکستریم LX مدل 1403",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/xtrim",
+     "toman": 6500000000,
+     "modelLabel": "اکستریم LX مدل 1404",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Xtrim_TXL": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/xtrim",
+     "toman": 7594000000,
+     "modelLabel": "اکستریم TXL (اکسید) مدل 1405",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/xtrim",
+     "toman": 8800000000,
+     "modelLabel": "اکستریم TXL (اکسید) مدل 1403",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/xtrim",
+     "toman": 9300000000,
+     "modelLabel": "اکستریم TXL (اکسید) مدل 1404",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Xtrim_VX": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/xtrim",
+     "toman": 9238000000,
+     "modelLabel": "اکستریم VX مدل 1405",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/xtrim",
+     "toman": 10900000000,
+     "modelLabel": "اکستریم VX مدل 1403",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/xtrim",
+     "toman": 11700000000,
+     "modelLabel": "اکستریم VX مدل 1404",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Iran_Khodro_Arisan_2": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/iran-khodro",
+     "toman": 1572000000,
+     "modelLabel": "آریسان 2 مدل 1405",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/iran-khodro",
+     "toman": 1628000000,
+     "modelLabel": "آریسان 2 مدل 1405 با مولتی‌مدیا",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/iran-khodro",
+     "toman": 1710000000,
+     "modelLabel": "آریسان 2 مدل 1403",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/iran-khodro",
+     "toman": 1760000000,
+     "modelLabel": "آریسان 2 مدل 1404",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/iran-khodro",
+     "toman": 1800000000,
+     "modelLabel": "آریسان 2 مدل 1404 با مولتی‌مدیا",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Iran_Khodro_Tara": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/iran-khodro",
+     "toman": 2010000000,
+     "modelLabel": "تارا دنده ای مدل 1403",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/iran-khodro",
+     "toman": 2470000000,
+     "modelLabel": "ایران خودرو تارا اتوماتیک V4 مدل 1405",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/iran-khodro",
+     "toman": 2650000000,
+     "modelLabel": "تارا اتوماتیک مدل 1403",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/iran-khodro",
+     "toman": 2920000000,
+     "modelLabel": "ایران خودرو تارا اتوماتیک V4 مدل 1403",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/iran-khodro",
+     "toman": 3100000000,
+     "modelLabel": "ایران خودرو تارا اتوماتیک V4 مدل 1404",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Iran_Khodro_Dena_Plus": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/iran-khodro",
+     "toman": 1357000000,
+     "modelLabel": "دنا پلاس مدل 1405",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/iran-khodro",
+     "toman": 1530000000,
+     "modelLabel": "دنا پلاس مدل 1403",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/iran-khodro",
+     "toman": 1740000000,
+     "modelLabel": "دنا پلاس توربو دنده ای مدل 1403",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/iran-khodro",
+     "toman": 1830000000,
+     "modelLabel": "دنا پلاس توربو اتوماتیک مدل 1403",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/iran-khodro",
+     "toman": 2285000000,
+     "modelLabel": "دنا پلاس مدل 1404",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Iran_Khodro_Runna_Plus": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/iran-khodro",
+     "toman": 1024000000,
+     "modelLabel": "رانا پلاس مدل 1404",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/iran-khodro",
+     "toman": 1220000000,
+     "modelLabel": "رانا پلاس سقف شیشه ای (پانوراما) مدل 1402",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/iran-khodro",
+     "toman": 1255000000,
+     "modelLabel": "رانا پلاس سقف شیشه ای (پانوراما) مدل 1402 با ESP",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/iran-khodro",
+     "toman": 1700000000,
+     "modelLabel": "رانا پلاس مدل 1403",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Iran_Khodro_Reera": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/iran-khodro",
+     "toman": 2276000000,
+     "modelLabel": "ری را ایران خودرو مدل 1405",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/iran-khodro",
+     "toman": 2420000000,
+     "modelLabel": "ری را ایران خودرو مدل 1403",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/iran-khodro",
+     "toman": 4220000000,
+     "modelLabel": "ری را ایران خودرو مدل 1404",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Iran_Khodro_Soren_Plus": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/iran-khodro",
+     "toman": 1800000000,
+     "modelLabel": "سورن پلاس مدل 1405 مخزن 75 لیتری",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/iran-khodro",
+     "toman": 1816000000,
+     "modelLabel": "سورن پلاس مدل 1405 مخزن 100 لیتری",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/iran-khodro",
+     "toman": 2025000000,
+     "modelLabel": "سورن پلاس مدل 1403 بدون رینگ، شامل مولتی مدیا",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/iran-khodro",
+     "toman": 2040000000,
+     "modelLabel": "سورن پلاس مدل 1403 با رینگ و مولتی مدیا",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/iran-khodro",
+     "toman": 2095000000,
+     "modelLabel": "سورن پلاس مدل 1404 رینگ فولادی",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "BAIC_X55": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/baic-motor",
+     "toman": 5500000000,
+     "modelLabel": "بایک X55 مدل 2024 تک رنگ",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/baic-motor",
+     "toman": 5600000000,
+     "modelLabel": "بایک X55 مدل 2024 دو رنگ",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Bahman_Inroads": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/dong-feng",
+     "toman": 1650000000,
+     "modelLabel": "بهمن موتور اینرودز دنده ای مدل 1403",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/dong-feng",
+     "toman": 1950000000,
+     "modelLabel": "بهمن موتور اینرودز دنده ای مدل 1404",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/dong-feng",
+     "toman": 2637000000,
+     "modelLabel": "بهمن موتور اینرودز دنده ای مدل 1405",
+     "kind": "newCar"
+    }
+   ],
+   "isStale": false
+  },
+  "Bahman_Respect_2": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/bahman",
+     "toman": 3827000000,
+     "modelLabel": "بهمن موتور رسپکت 2 مدل 1405 فیس جدید",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/bahman",
+     "toman": 4050000000,
+     "modelLabel": "بهمن موتور رسپکت 2 مدل 1403",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/bahman",
+     "toman": 4200000000,
+     "modelLabel": "بهمن موتور رسپکت 2 مدل 1404",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/bahman",
+     "toman": 4300000000,
+     "modelLabel": "بهمن موتور رسپکت 2 مدل 1404 فیس جدید",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Bahman_Fidelity_Elite": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/bahman",
+     "toman": 5077400000,
+     "modelLabel": "بهمن موتور فیدلیتی الیت مدل 1405",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/bahman",
+     "toman": 5610000000,
+     "modelLabel": "بهمن موتور فیدلیتی الیت مدل 1404",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/bahman",
+     "toman": 5730000000,
+     "modelLabel": "بهمن موتور فیدلیتی الیت مدل 1404",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Toyota_Highlander": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/toyota",
+     "toman": 18250000000,
+     "modelLabel": "تویوتا هایلندر هیبرید مدل 2024",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/toyota",
+     "toman": 20250000000,
+     "modelLabel": "تویوتا هایلندر هیبرید مدل 2025",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Toyota_Corolla": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/toyota",
+     "toman": 2431000000,
+     "modelLabel": "تویوتا کرولا کراس هیبریدی مدل 2024",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/toyota",
+     "toman": 3800000000,
+     "modelLabel": "تویوتا کرولا 1200 مدل 2023",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/toyota",
+     "toman": 4180000000,
+     "modelLabel": "تویوتا کرولا 1200 مدل 2024",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/toyota",
+     "toman": 4720000000,
+     "modelLabel": "تویوتا کرولا کراس هیبریدی مدل 2023",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/toyota",
+     "toman": 6900000000,
+     "modelLabel": "تویوتا کرولا 1200 مدل 2025",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Toyota_Corolla_Cross": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/toyota",
+     "toman": 2431000000,
+     "modelLabel": "تویوتا کرولا کراس هیبریدی مدل 2024",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/toyota",
+     "toman": 4720000000,
+     "modelLabel": "تویوتا کرولا کراس هیبریدی مدل 2023",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Toyota_Yaris": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/toyota",
+     "toman": 3250000000,
+     "modelLabel": "تویوتا یاریس صندوق دار مدل 2024",
+     "kind": "newCar"
+    }
+   ],
+   "isStale": false
+  },
+  "Jetta_VS5": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/jetta",
+     "toman": 3500000000,
+     "modelLabel": "جتا VS5 مدل 2023",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/jetta",
+     "toman": 5800000000,
+     "modelLabel": "جتا VS5 مدل 2024",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Jetta_VS7": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/jetta",
+     "toman": 3800000000,
+     "modelLabel": "جتا VS7 مدل 2023",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/jetta",
+     "toman": 6200000000,
+     "modelLabel": "جتا VS7 مدل 2024",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "JAC_S3": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/kermanmotor-kmc",
+     "toman": 2920000000,
+     "modelLabel": "جک S3 مدل 1403",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/kermanmotor-kmc",
+     "toman": 3070000000,
+     "modelLabel": "جک S3 مدل 1404",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "JAC_S5": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/kermanmotor-kmc",
+     "toman": 2910000000,
+     "modelLabel": "جک S5 جدید مدل 1402",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/kermanmotor-kmc",
+     "toman": 3920000000,
+     "modelLabel": "جک S5 جدید مدل 1403",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Geely_Azkarra": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/geely",
+     "toman": 5470000000,
+     "modelLabel": "جیلی آزکارا مدل 2023",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/geely",
+     "toman": 5970000000,
+     "modelLabel": "جیلی آزکارا مدل 2024",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Dayun_Y5": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/dayun",
+     "toman": 4300000000,
+     "modelLabel": "دایون Y5 مدل 1402",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Dayun_Y7": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/dayun",
+     "toman": 4550000000,
+     "modelLabel": "دایون Y7 مدل 1402",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/dayun",
+     "toman": 4850000000,
+     "modelLabel": "دایون Y7 مدل 1403",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/dayun",
+     "toman": 5150000000,
+     "modelLabel": "دایون Y7 مدل 1404",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Renault_Arkana": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/renault",
+     "toman": 3490000000,
+     "modelLabel": "رنو آرکانا مدل 1404",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/renault",
+     "toman": 6500000000,
+     "modelLabel": "رنو آرکانا مدل 1403",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Zamyad_Karoon": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/saipa",
+     "toman": 1190000000,
+     "modelLabel": "زامیاد کارون مدل 1403",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Saipa_Atlas": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/saipa",
+     "toman": 840000000,
+     "modelLabel": "سایپا اطلس مدل 1404",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/saipa",
+     "toman": 890000000,
+     "modelLabel": "سایپا اطلس مدل 1404",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/saipa",
+     "toman": 1500000000,
+     "modelLabel": "سایپا اطلس مدل 1403",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/saipa",
+     "toman": 1505000000,
+     "modelLabel": "سایپا اطلس مدل 1405",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/saipa",
+     "toman": 1615000000,
+     "modelLabel": "سایپا اطلس مدل 1405",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Saipa_Tiba": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/saipa",
+     "toman": 740000000,
+     "modelLabel": "تیبا SX مدل 1401",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/saipa",
+     "toman": 765000000,
+     "modelLabel": "تیبا 2 EX مدل 1401",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Saipa_Saina_S": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/saipa",
+     "toman": 723000000,
+     "modelLabel": "ساینا S مدل 1404",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/saipa",
+     "toman": 1240000000,
+     "modelLabel": "ساینا S مدل 1403",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/saipa",
+     "toman": 1370000000,
+     "modelLabel": "ساینا S مدل 1403",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/saipa",
+     "toman": 1420000000,
+     "modelLabel": "ساینا S مدل 1405",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/saipa",
+     "toman": 1670000000,
+     "modelLabel": "ساینا اتوماتیک مدل 1403",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Saipa_Sahand": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/saipa",
+     "toman": 838000000,
+     "modelLabel": "سایپا سهند S مدل 1404",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/saipa",
+     "toman": 1435000000,
+     "modelLabel": "سایپا سهند S مدل 1403",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/saipa",
+     "toman": 1515000000,
+     "modelLabel": "سایپا سهند S مدل 1405",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Saipa_Shahin": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/saipa",
+     "toman": 1145000000,
+     "modelLabel": "شاهین دنده ای مدل 1404",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/saipa",
+     "toman": 1267000000,
+     "modelLabel": "شاهین اتوماتیک مدل 1404",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/saipa",
+     "toman": 2060000000,
+     "modelLabel": "شاهین دنده ای مدل 1403",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/saipa",
+     "toman": 2280000000,
+     "modelLabel": "شاهین اتوماتیک مدل 1403",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/saipa",
+     "toman": 2310000000,
+     "modelLabel": "شاهین دنده ای مدل 1405",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Saipa_Shahin_Plus": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/saipa",
+     "toman": 1145000000,
+     "modelLabel": "شاهین دنده ای مدل 1404",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/saipa",
+     "toman": 1267000000,
+     "modelLabel": "شاهین اتوماتیک مدل 1404",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/saipa",
+     "toman": 2060000000,
+     "modelLabel": "شاهین دنده ای مدل 1403",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/saipa",
+     "toman": 2280000000,
+     "modelLabel": "شاهین اتوماتیک مدل 1403",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/saipa",
+     "toman": 2310000000,
+     "modelLabel": "شاهین دنده ای مدل 1405",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Saipa_Quick": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/saipa",
+     "toman": 730000000,
+     "modelLabel": "کوییک S مدل 1404",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/saipa",
+     "toman": 825000000,
+     "modelLabel": "کوییک دنده ای مدل 1402",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/saipa",
+     "toman": 835000000,
+     "modelLabel": "کوییک R مدل 1402",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/saipa",
+     "toman": 1060000000,
+     "modelLabel": "سایپا کوییک R پلاس اتوماتیک مدل 1402",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/saipa",
+     "toman": 1070000000,
+     "modelLabel": "کوییک پلاس اتوماتیک مدل 1402",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Suzuki_Grand_Vitara": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/suzuki",
+     "toman": 2340000000,
+     "modelLabel": "سوزوکی گرند ویتارا جدید مدل 2025 تک دیفرانسیل",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/suzuki",
+     "toman": 2700000000,
+     "modelLabel": "سوزوکی گرند ویتارا جدید مدل 2025 دو دیفرانسیل",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/suzuki",
+     "toman": 5800000000,
+     "modelLabel": "سوزوکی گرند ویتارا جدید مدل 2024 تک دیفرانسیل",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/suzuki",
+     "toman": 6300000000,
+     "modelLabel": "سوزوکی گرند ویتارا جدید مدل 2024 دو دیفرانسیل",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/suzuki",
+     "toman": 7000000000,
+     "modelLabel": "سوزوکی گرند ویتارا جدید مدل 2026",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Farda_SX5": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/farda",
+     "toman": 3300000000,
+     "modelLabel": "فردا SX5 مدل 1403",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/farda",
+     "toman": 3500000000,
+     "modelLabel": "فردا SX5 مدل 1404",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Farda_T5": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/farda",
+     "toman": 4400000000,
+     "modelLabel": "فردا T5 مدل 1403",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/farda",
+     "toman": 4700000000,
+     "modelLabel": "فردا T5 مدل 1404",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Volkswagen_ID4": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/volkswagen",
+     "toman": 4590000000,
+     "modelLabel": "فولکس واگن ID.4 Pure مدل 2024",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/volkswagen",
+     "toman": 4595000000,
+     "modelLabel": "فولکس واگن ID.4 Pure مدل 2025",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/volkswagen",
+     "toman": 6790000000,
+     "modelLabel": "فولکس واگن ID.4 پرو مدل 2025",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/volkswagen",
+     "toman": 8700000000,
+     "modelLabel": "فولکس واگن ID.4 Pure مدل 2024",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/volkswagen",
+     "toman": 10400000000,
+     "modelLabel": "فولکس واگن ID.4 پرو مدل 2024",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Volkswagen_Tiguan": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/volkswagen",
+     "toman": 6500000000,
+     "modelLabel": "فولکس واگن تیگوان 2000 توربو مدل 2018",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Fownix_FX": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/mvm",
+     "toman": 4940000000,
+     "modelLabel": "فونیکس FX پریمیوم مدل 1405 تک دیفرانسیل",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/mvm",
+     "toman": 5350000000,
+     "modelLabel": "فونیکس FX پریمیوم مدل 1404 تک دیفرانسیل",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/mvm",
+     "toman": 5400000000,
+     "modelLabel": "فونیکس FX پریمیوم مدل 1403",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/mvm",
+     "toman": 5450000000,
+     "modelLabel": "فونیکس FX پریمیوم مدل 1403 دو دیفرانسیل",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/mvm",
+     "toman": 5700000000,
+     "modelLabel": "فونیکس FX پریمیوم مدل 1404",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Fownix_Arrizo_8": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/mvm",
+     "toman": 6024500000,
+     "modelLabel": "فونیکس آریزو 8 مدل 1405",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/mvm",
+     "toman": 6950000000,
+     "modelLabel": "فونیکس آریزو 8 مدل 1403",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/mvm",
+     "toman": 7150000000,
+     "modelLabel": "فونیکس آریزو 8 مدل 1404",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Lamari_Eama": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/lamari",
+     "toman": 3272000000,
+     "modelLabel": "ماشین لاماری ایما مدل 1404",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/lamari",
+     "toman": 3650000000,
+     "modelLabel": "ماشین لاماری ایما مدل 1405",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/lamari",
+     "toman": 5900000000,
+     "modelLabel": "ماشین لاماری ایما مدل 1403",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Lucano_L7": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/max-motor",
+     "toman": 6210000000,
+     "modelLabel": "لوکانو L7 مدل 1405",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/max-motor",
+     "toman": 7300000000,
+     "modelLabel": "لوکانو L7 مدل 1404",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Lucano_L8": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/max-motor",
+     "toman": 8410000000,
+     "modelLabel": "لوکانو L8 مدل 1405",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/max-motor",
+     "toman": 9800000000,
+     "modelLabel": "لوکانو L8 مدل 1404",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Mitsubishi_Outlander": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/mitsubishi",
+     "toman": 10000000000,
+     "modelLabel": "میتسوبیشی اوتلندر 2023 مدل 2023 L line",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/mitsubishi",
+     "toman": 10500000000,
+     "modelLabel": "میتسوبیشی اوتلندر 2023 مدل 2023 M line",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/mitsubishi",
+     "toman": 11800000000,
+     "modelLabel": "میتسوبیشی اوتلندر 2023 مدل 2023 H line",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/mitsubishi",
+     "toman": 12300000000,
+     "modelLabel": "میتسوبیشی اوتلندر 2023 مدل 2023 P line",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/mitsubishi",
+     "toman": 12800000000,
+     "modelLabel": "میتسوبیشی اوتلندر 2023 مدل 2023",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Mitsubishi_Eclipse_Cross": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/mitsubishi",
+     "toman": 5692000000,
+     "modelLabel": "میتسوبیشی اکلیپس کراس مدل 2025",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/mitsubishi",
+     "toman": 8590000000,
+     "modelLabel": "میتسوبیشی اکلیپس کراس مدل 2026",
+     "kind": "newCar"
+    }
+   ],
+   "isStale": false
+  },
+  "Nissan_Altima": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/nissan",
+     "toman": 6680000000,
+     "modelLabel": "نیسان آلتیما نامی خودرو مدل 2025",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/nissan",
+     "toman": 9050000000,
+     "modelLabel": "نیسان آلتیما نامی خودرو مدل 2024",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Nissan_XTrail": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/nissan",
+     "toman": 13000000000,
+     "modelLabel": "نیسان ایکس تریل 2023 مدل 2024",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/nissan",
+     "toman": 13500000000,
+     "modelLabel": "نیسان ایکس تریل 2023 مدل 2025",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Nissan_Sylphy": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/nissan",
+     "toman": 7900000000,
+     "modelLabel": "نیسان سیلفی مکس ادیشن مدل 2023",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/nissan",
+     "toman": 8300000000,
+     "modelLabel": "نیسان سیلفی مکس ادیشن مدل 2024",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Nissan_Qashqai": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/nissan",
+     "toman": 7550000000,
+     "modelLabel": "نیسان قشقایی 2023 مدل 2024",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Haval_H6_HEV": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/haval",
+     "toman": 2503000000,
+     "modelLabel": "هاوال H6 (شوال 6)(HEV) مدل 2025",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/haval",
+     "toman": 6900000000,
+     "modelLabel": "هاوال H6 (شوال 6)(HEV) مدل 2024",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Haima_7X": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/iran-khodro",
+     "toman": 3774000000,
+     "modelLabel": "هایما 7x مدل 1404",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/iran-khodro",
+     "toman": 4850000000,
+     "modelLabel": "هایما 7x مدل 1403",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/iran-khodro",
+     "toman": 5330000000,
+     "modelLabel": "هایما 7x مدل 1405",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Haima_8S": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/iran-khodro",
+     "toman": 3435000000,
+     "modelLabel": "هایما 8S مدل 1405",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/iran-khodro",
+     "toman": 5450000000,
+     "modelLabel": "هایما 8S مدل 1403",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/iran-khodro",
+     "toman": 5700000000,
+     "modelLabel": "هایما 8S مدل 1404",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Haima_S5": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/iran-khodro",
+     "toman": 1962000000,
+     "modelLabel": "هایما S5 پرو مدل 1404",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/iran-khodro",
+     "toman": 2450000000,
+     "modelLabel": "هایما S5 پلاس مدل 1404",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/iran-khodro",
+     "toman": 4050000000,
+     "modelLabel": "هایما S5 پلاس مدل 1403",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Haima_S7": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/iran-khodro",
+     "toman": 3065000000,
+     "modelLabel": "هایما S7 پلاس مدل 1404",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/iran-khodro",
+     "toman": 5360000000,
+     "modelLabel": "هایما s7 توربوشارژ مدل 1403",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/iran-khodro",
+     "toman": 5510000000,
+     "modelLabel": "هایما s7 توربوشارژ مدل 1404",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/iran-khodro",
+     "toman": 5660000000,
+     "modelLabel": "هایما S7 پلاس مدل 1405",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Honda_HR_V": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/honda",
+     "toman": 8500000000,
+     "modelLabel": "هوندا HR-V هیبریدی مدل 2024",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/honda",
+     "toman": 9100000000,
+     "modelLabel": "هوندا HR-V هیبریدی مدل 2025",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Honda_ZR_V": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/honda",
+     "toman": 11000000000,
+     "modelLabel": "هوندا ZR-V هیبریدی مدل 2025",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Hongqi_E_QM5": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/hongqi",
+     "toman": 5800000000,
+     "modelLabel": "هونگچی E-QM5 مدل 2024",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Hongqi_H5": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/hongqi",
+     "toman": 4195000000,
+     "modelLabel": "هونگچی H5 مدل 2025",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/hongqi",
+     "toman": 7500000000,
+     "modelLabel": "هونگچی H5 مدل 2024",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Hyundai_Accent": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/kermanmotor-kmc",
+     "toman": 3600000000,
+     "modelLabel": "هیوندای اکسنت ۲۰۲۳ مدل 2023",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Hyundai_Tucson": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/hyundai",
+     "toman": 6450000000,
+     "modelLabel": "هیوندای توسان TL 2.0 مدل 2023",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Hyundai_Kona": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/kermanmotor-kmc",
+     "toman": 4592000000,
+     "modelLabel": "هیوندای کونا مدل 2025",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/kermanmotor-kmc",
+     "toman": 8500000000,
+     "modelLabel": "هیوندای کونا مدل 2024",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Peugeot_Pars": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/peugeot",
+     "toman": 1355000000,
+     "modelLabel": "پژو پارس سال مدل 1403",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/peugeot",
+     "toman": 1395000000,
+     "modelLabel": "پژو پارس ELX سفارشی XU7P مدل 1402 ساده : ترمز عقب کاسه ای، رینگ فولادی",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/peugeot",
+     "toman": 1445000000,
+     "modelLabel": "پژو پارس ELX سفارشی XU7P مدل 1403 سفارشی ELX : دسته راهنمای طرح جدید، سنسور نور و باران، جلو آمپر دیجیتال",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/peugeot",
+     "toman": 1545000000,
+     "modelLabel": "پژو پارس LX TU5 مدل 1403",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Changan_CS35_Plus": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/saipa",
+     "toman": 4690000000,
+     "modelLabel": "چانگان CS35 پلاس مدل 2023",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/saipa",
+     "toman": 4700000000,
+     "modelLabel": "چانگان CS35 پلاس مدل 2023",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/saipa",
+     "toman": 4990000000,
+     "modelLabel": "چانگان CS35 پلاس مدل 2024",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Changan_CS55_Plus": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/saipa",
+     "toman": 5621000000,
+     "modelLabel": "چانگان CS55 پلاس مدل 2025",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/saipa",
+     "toman": 6200000000,
+     "modelLabel": "چانگان CS55 پلاس مدل 2023",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/saipa",
+     "toman": 6500000000,
+     "modelLabel": "چانگان CS55 پلاس مدل 2024",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Chery_Arrizo_5_Sport": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/mvm",
+     "toman": 2950000000,
+     "modelLabel": "ام وی ام آریزو 5 برقی مدل 2024",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Kia_K5": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/kia",
+     "toman": 6280000000,
+     "modelLabel": "کیا K5 لو آپشن مدل 2023",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/kia",
+     "toman": 7250000000,
+     "modelLabel": "کیا K5 لو آپشن مدل 2025",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/kia",
+     "toman": 7760500000,
+     "modelLabel": "کیا K5 توربو مدل 2025",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/kia",
+     "toman": 9050000000,
+     "modelLabel": "کیا K5 توربو مدل 2024",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Kia_Sportage": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/kia",
+     "toman": 5790000000,
+     "modelLabel": "کیا اسپورتیج 2024 کوشا مدل 2024",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/kia",
+     "toman": 8220000000,
+     "modelLabel": "کیا اسپورتیج 2024 کوشا مدل 2025",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/kia",
+     "toman": 8700000000,
+     "modelLabel": "کیا اسپورتیج 2024 کوشا مدل 2024 نیمه فول فاقد صندلی برقی و سقف پانا",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/kia",
+     "toman": 9000000000,
+     "modelLabel": "کیا اسپورتیج 2024 کوشا مدل 2024 فول با صندلی برقی و سقف پانا",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/kia",
+     "toman": 9100000000,
+     "modelLabel": "کیا اسپورتیج 2024 کوشا مدل 2025 نیمه فول : سقف فلز",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "Kia_Seltos": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/kia",
+     "toman": 4150000000,
+     "modelLabel": "کیا سلتوس مدل 2023",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/kia",
+     "toman": 6600000000,
+     "modelLabel": "کیا سلتوس توربو مدل 2024",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "KMC_A5": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/swm",
+     "toman": 1950000000,
+     "modelLabel": "کی ام سی A5 مدل 1404",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/swm",
+     "toman": 4150000000,
+     "modelLabel": "کی ام سی A5 مدل 1403",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "KMC_EJ7": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/kermanmotor-kmc",
+     "toman": 3900000000,
+     "modelLabel": "کی ام سی Ej7 مدل 2024",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/kermanmotor-kmc",
+     "toman": 4100000000,
+     "modelLabel": "کی ام سی Ej7 مدل 2024",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "KMC_SR3": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/kermanmotor-kmc",
+     "toman": 2611000000,
+     "modelLabel": "کی ام سی SR3 مدل 1405",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/kermanmotor-kmc",
+     "toman": 3750000000,
+     "modelLabel": "کی ام سی SR3 مدل 1404",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "KMC_T8": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/kermanmotor-kmc",
+     "toman": 4970000000,
+     "modelLabel": "کی ام سی T8 مدل 1403",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/kermanmotor-kmc",
+     "toman": 5270000000,
+     "modelLabel": "کی ام سی T8 مدل 1404",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/kermanmotor-kmc",
+     "toman": 5800000000,
+     "modelLabel": "کی ام سی T8 مدل 1405",
+     "kind": "newCar"
+    }
+   ],
+   "isStale": false
+  },
+  "KMC_T9": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/kermanmotor-kmc",
+     "toman": 6500000000,
+     "modelLabel": "کی ام سی T9 مدل 1405",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/kermanmotor-kmc",
+     "toman": 7000000000,
+     "modelLabel": "کی ام سی T9 مدل 1403",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/kermanmotor-kmc",
+     "toman": 7400000000,
+     "modelLabel": "کی ام سی T9 مدل 1404",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "KMC_X5": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/kermanmotor-kmc",
+     "toman": 3410000000,
+     "modelLabel": "کی ام سی X5 مدل 1405",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/kermanmotor-kmc",
+     "toman": 4800000000,
+     "modelLabel": "کی ام سی X5 مدل 1403",
+     "kind": "used"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/kermanmotor-kmc",
+     "toman": 5000000000,
+     "modelLabel": "کی ام سی X5 مدل 1404",
+     "kind": "used"
+    }
+   ],
+   "isStale": false
+  },
+  "KMC_Eagle": {
+   "quotes": [
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/kermanmotor-kmc",
+     "toman": 1768000000,
+     "modelLabel": "کی ام سی ایگل اتوماتیک مدل 1405",
+     "kind": "newCar"
+    },
+    {
+     "sourceName": "کار.آی‌آر",
+     "sourceUrl": "https://car.ir/prices/kermanmotor-kmc",
+     "toman": 2600000000,
+     "modelLabel": "کی ام سی ایگل اتوماتیک مدل 1404",
+     "kind": "newCar"
+    }
+   ],
+   "isStale": false
+  }
+ }
+}

@@ -1,0 +1,191 @@
+import 'package:flutter/foundation.dart';
+
+import '../models/car.dart';
+import '../models/origin.dart';
+
+/// The chip filters shown under the header, in display order.
+///
+/// Order mirrors the reference design: the "newest" chip first, then the
+/// popular body shapes, then the fuel type.
+enum CatalogFilter {
+  newest('جدیدترین‌ها'),
+  electric('برقی'),
+  suv('شاسی‌بلند'),
+  sedan('سدان'),
+  crossover('کراس‌اوور');
+
+  const CatalogFilter(this.label);
+
+  final String label;
+}
+
+/// How the visible list is sorted.
+enum CatalogSort {
+  name('نام'),
+  brand('برند');
+
+  const CatalogSort(this.label);
+
+  final String label;
+}
+
+/// Holds the catalog plus the currently active filter / search / sort.
+///
+/// Kept as a [ChangeNotifier] rather than pulling in a state-management
+/// package: there is exactly one screen of state and the derivations are
+/// cheap (197 records), so the extra dependency would not earn its keep.
+class CatalogController extends ChangeNotifier {
+  CatalogController(this.repository) {
+    _apply();
+  }
+
+  final CarRepository repository;
+
+  CatalogFilter? _filter;
+  CatalogSort _sort = CatalogSort.name;
+  String _query = '';
+  String? _brand;
+  CarOrigin? _origin;
+
+  /// Visible cars after filter + search + sort.
+  List<Car> get visible => _visible;
+  List<Car> _visible = const [];
+
+  CatalogFilter? get filter => _filter;
+  CatalogSort get sort => _sort;
+  String get query => _query;
+
+  /// Selected brand, or null for all brands.
+  String? get brand => _brand;
+
+  /// Iranian / foreign restriction, or null for both.
+  CarOrigin? get origin => _origin;
+
+  /// Origin tally across the whole catalog, for the tab badges.
+  Map<CarOrigin, int> get originCounts => _originCounts;
+  late final Map<CarOrigin, int> _originCounts = _countOrigins();
+
+  Map<CarOrigin, int> _countOrigins() {
+    final counts = <CarOrigin, int>{};
+    for (final car in repository.cars) {
+      final origin = CarOrigin.of(car);
+      counts[origin] = (counts[origin] ?? 0) + 1;
+    }
+    return counts;
+  }
+
+  /// Total models in the catalog, regardless of filtering.
+  int get totalCount => repository.cars.length;
+
+  /// True when a filter, brand, origin or query is narrowing the list.
+  bool get isFiltered =>
+      _filter != null ||
+      _brand != null ||
+      _origin != null ||
+      _query.trim().isNotEmpty;
+
+  /// The headline shown above the grid — mirrors "همه خودروها" in the design,
+  /// but reflects the active filter so the user always knows what they see.
+  String get headline {
+    if (_query.trim().isNotEmpty) return 'نتایج جست‌وجو';
+    if (_brand != null) return _brand!;
+    if (_filter != null) return _filter!.label;
+    return _origin?.label ?? 'همه خودروها';
+  }
+
+  void selectBrand(String? brand) {
+    _brand = brand;
+    _apply();
+  }
+
+  /// Sets the Iranian/foreign restriction. Passing the active value clears it,
+  /// matching the chip behaviour; passing null always returns to "all".
+  void selectOrigin(CarOrigin? next) {
+    _origin = (_origin == next) ? null : next;
+    _apply();
+  }
+
+  void selectFilter(CatalogFilter? next) {
+    // Tapping the active chip clears it, which is the behaviour users expect
+    // from a single-select chip row.
+    _filter = (_filter == next) ? null : next;
+    _apply();
+  }
+
+  void setSort(CatalogSort next) {
+    _sort = next;
+    _apply();
+  }
+
+  void search(String value) {
+    _query = value;
+    _apply();
+  }
+
+  void clearAll() {
+    _filter = null;
+    _brand = null;
+    _origin = null;
+    _query = '';
+    _apply();
+  }
+
+  void _apply() {
+    var result = repository.cars;
+
+    final activeOrigin = _origin;
+    if (activeOrigin != null) {
+      result = result
+          .where((c) => CarOrigin.of(c) == activeOrigin)
+          .toList(growable: false);
+    }
+
+    final activeBrand = _brand;
+    if (activeBrand != null) {
+      result = result.where((c) => c.brand == activeBrand).toList(growable: false);
+    }
+
+    final active = _filter;
+    if (active != null) {
+      result = switch (active) {
+        // The catalog has no release-date field, so "newest" is approximated by
+        // the models whose market status marks them as recent listings. This is
+        // the only recency signal the source data carries.
+        CatalogFilter.newest =>
+          result.where((c) => _isRecent(c)).toList(growable: false),
+        CatalogFilter.electric =>
+          result.where((c) => c.fuel == Fuel.electric).toList(growable: false),
+        CatalogFilter.suv =>
+          result.where((c) => c.body == BodyType.suv).toList(growable: false),
+        CatalogFilter.sedan =>
+          result.where((c) => c.body == BodyType.sedan).toList(growable: false),
+        CatalogFilter.crossover => result
+            .where((c) => c.body == BodyType.crossover)
+            .toList(growable: false),
+      };
+    }
+
+    result = CarRepository.search(result, _query);
+
+    final sorted = [...result];
+    switch (_sort) {
+      case CatalogSort.name:
+        sorted.sort((a, b) => a.name.compareTo(b.name));
+      case CatalogSort.brand:
+        sorted.sort((a, b) {
+          final byBrand = a.brand.compareTo(b.brand);
+          return byBrand != 0 ? byBrand : a.name.compareTo(b.name);
+        });
+    }
+
+    _visible = List.unmodifiable(sorted);
+    notifyListeners();
+  }
+
+  /// Heuristic: the source marks newly-listed models with phrases mentioning
+  /// "جدید" (new) or "در حال عرضه" (currently being offered).
+  static bool _isRecent(Car car) {
+    final s = car.statusRaw;
+    return s.contains('جدید') || s.contains('در حال عرضه');
+  }
+}

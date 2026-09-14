@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Matches AppColors.background so the launch window does not
+         flash a different colour before Flutter renders. -->
+    <color name="khodro_background">#FF0B0B0D</color>
+</resources>

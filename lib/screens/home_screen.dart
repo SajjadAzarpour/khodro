@@ -1,0 +1,327 @@
+import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
+
+import '../models/car.dart';
+import '../models/origin.dart';
+import '../state/catalog_controller.dart';
+import '../theme/app_theme.dart';
+import '../widgets/brand_picker_sheet.dart';
+import '../widgets/car_detail_sheet.dart';
+import '../widgets/car_grid.dart';
+import '../widgets/filter_chip_bar.dart';
+
+/// The catalog home screen: title, origin tabs, filter chips, staggered grid.
+class HomeScreen extends StatefulWidget {
+  const HomeScreen({
+    super.key,
+    required this.repository,
+  });
+
+  final CarRepository repository;
+
+  @override
+  State<HomeScreen> createState() => _HomeScreenState();
+}
+
+class _HomeScreenState extends State<HomeScreen> {
+  late final CatalogController _controller = CatalogController(widget.repository);
+  final TextEditingController _searchController = TextEditingController();
+  final FocusNode _searchFocus = FocusNode();
+
+  bool _searchOpen = false;
+
+  @override
+  void initState() {
+    super.initState();
+    // Keep the chip row in sync when the search field closes.
+    _searchFocus.addListener(() {
+      if (!_searchFocus.hasFocus && _searchOpen && _searchController.text.isEmpty) {
+        setState(() => _searchOpen = false);
+      }
+    });
+  }
+
+  @override
+  void dispose() {
+    _controller.dispose();
+    _searchController.dispose();
+    _searchFocus.dispose();
+    super.dispose();
+  }
+
+  void _toggleSearch() {
+    setState(() => _searchOpen = !_searchOpen);
+    if (_searchOpen) {
+      _searchFocus.requestFocus();
+    } else {
+      _searchController.clear();
+      _controller.search('');
+      _searchFocus.unfocus();
+    }
+  }
+
+  void _openDetail(Car car) {
+    HapticFeedback.selectionClick();
+    CarDetailSheet.show(context, car);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return AnnotatedRegion<SystemUiOverlayStyle>(
+      value: const SystemUiOverlayStyle(
+        statusBarColor: Colors.transparent,
+        statusBarIconBrightness: Brightness.light,
+        statusBarBrightness: Brightness.dark,
+        systemNavigationBarColor: AppColors.background,
+        systemNavigationBarIconBrightness: Brightness.light,
+      ),
+      child: Scaffold(
+        backgroundColor: AppColors.background,
+        body: SafeArea(
+          bottom: false,
+          child: AnimatedBuilder(
+            animation: _controller,
+            builder: (context, _) {
+              return Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  _Header(
+                    controller: _controller,
+                    onOpenBrands: () => BrandPickerSheet.show(
+                      context,
+                      repository: widget.repository,
+                      selected: _controller.brand,
+                      onSelect: _controller.selectBrand,
+                    ),
+                    onClear: () {
+                      _searchController.clear();
+                      _controller.clearAll();
+                    },
+                  ),
+                  const SizedBox(height: 12),
+                  _OriginTabs(controller: _controller),
+                  const SizedBox(height: 12),
+                  FilterChipBar(
+                    controller: _controller,
+                    searchOpen: _searchOpen,
+                    searchController: _searchController,
+                    focusNode: _searchFocus,
+                    onToggleSearch: _toggleSearch,
+                    onQueryChanged: _controller.search,
+                  ),
+                  const SizedBox(height: 14),
+                  Expanded(
+                    child: CarMasonryGrid(
+                      cars: _controller.visible,
+                      onTap: _openDetail,
+                    ),
+                  ),
+                ],
+              );
+            },
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// Segmented control splitting the catalog into Iranian and foreign cars.
+///
+/// This is the top-level browse axis and is mutually exclusive with itself but
+/// composes with the chips below, so "خارجی + شاسی‌بلند" works as expected.
+class _OriginTabs extends StatelessWidget {
+  const _OriginTabs({required this.controller});
+
+  final CatalogController controller;
+
+  @override
+  Widget build(BuildContext context) {
+    final counts = controller.originCounts;
+
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 14),
+      child: Container(
+        height: 42,
+        padding: const EdgeInsets.all(3),
+        decoration: BoxDecoration(
+          color: AppColors.chip,
+          borderRadius: BorderRadius.circular(13),
+        ),
+        child: Row(
+          children: [
+            for (final origin in [null, ...CarOrigin.values])
+              Expanded(
+                child: _OriginTab(
+                  label: origin?.label ?? 'همه',
+                  count: origin == null
+                      ? controller.totalCount
+                      : (counts[origin] ?? 0),
+                  selected: controller.origin == origin,
+                  onTap: () => controller.selectOrigin(origin),
+                ),
+              ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+class _OriginTab extends StatelessWidget {
+  const _OriginTab({
+    required this.label,
+    required this.count,
+    required this.selected,
+    required this.onTap,
+  });
+
+  final String label;
+  final int count;
+  final bool selected;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    return GestureDetector(
+      onTap: onTap,
+      behavior: HitTestBehavior.opaque,
+      child: AnimatedContainer(
+        duration: const Duration(milliseconds: 170),
+        curve: Curves.easeOut,
+        decoration: BoxDecoration(
+          color: selected ? AppColors.accent : Colors.transparent,
+          borderRadius: BorderRadius.circular(10),
+          border: Border.all(
+            color: selected ? AppColors.accentBorder : Colors.transparent,
+            width: 1,
+          ),
+        ),
+        child: Center(
+          child: Row(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Text(
+                label,
+                style: AppText.chip.copyWith(
+                  fontSize: 12.5,
+                  color: selected ? Colors.white : AppColors.textMuted,
+                  fontWeight: selected ? FontWeight.w700 : FontWeight.w600,
+                ),
+              ),
+              const SizedBox(width: 5),
+              Text(
+                '$count',
+                style: AppText.label.copyWith(
+                  fontSize: 10,
+                  color: selected
+                      ? Colors.white.withValues(alpha: 0.72)
+                      : AppColors.textFaint,
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// Title row: big headline on the right, actions on the left.
+class _Header extends StatelessWidget {
+  const _Header({
+    required this.controller,
+    required this.onOpenBrands,
+    required this.onClear,
+  });
+
+  final CatalogController controller;
+  final VoidCallback onOpenBrands;
+  final VoidCallback onClear;
+
+  @override
+  Widget build(BuildContext context) {
+    final count = controller.visible.length;
+    final showing = controller.isFiltered;
+
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(18, 10, 18, 0),
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(controller.headline, style: AppText.h1),
+                const SizedBox(height: 5),
+                Text(
+                  showing
+                      ? '$count خودرو از ${controller.totalCount} مدل'
+                      : '$count مدل خودرو',
+                  style: AppText.meta,
+                ),
+              ],
+            ),
+          ),
+          Padding(
+            padding: const EdgeInsets.only(top: 6),
+            child: Row(
+              children: [
+                _HeaderButton(
+                  icon: Icons.tune_rounded,
+                  onTap: onOpenBrands,
+                ),
+                if (showing) ...[
+                  const SizedBox(width: 8),
+                  TextButton(
+                    onPressed: onClear,
+                    style: TextButton.styleFrom(
+                      padding: const EdgeInsets.symmetric(horizontal: 12),
+                      minimumSize: const Size(0, 36),
+                      backgroundColor: AppColors.chip,
+                      shape: RoundedRectangleBorder(
+                        borderRadius: BorderRadius.circular(11),
+                      ),
+                    ),
+                    child: Text(
+                      'پاک کردن',
+                      style: AppText.meta.copyWith(
+                        color: AppColors.text,
+                        fontWeight: FontWeight.w600,
+                      ),
+                    ),
+                  ),
+                ],
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _HeaderButton extends StatelessWidget {
+  const _HeaderButton({required this.icon, required this.onTap});
+
+  final IconData icon;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    return GestureDetector(
+      onTap: onTap,
+      behavior: HitTestBehavior.opaque,
+      child: Container(
+        width: 42,
+        height: 36,
+        decoration: BoxDecoration(
+          color: AppColors.chip,
+          borderRadius: BorderRadius.circular(11),
+        ),
+        child: Icon(icon, size: 18, color: AppColors.textMuted),
+      ),
+    );
+  }
+}
