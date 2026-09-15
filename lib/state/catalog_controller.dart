@@ -1,5 +1,6 @@
 import 'package:flutter/foundation.dart';
 
+import '../models/brand_fa.dart';
 import '../models/car.dart';
 import '../models/origin.dart';
 
@@ -88,7 +89,7 @@ class CatalogController extends ChangeNotifier {
   /// but reflects the active filter so the user always knows what they see.
   String get headline {
     if (_query.trim().isNotEmpty) return 'نتایج جست‌وجو';
-    if (_brand != null) return _brand!;
+    if (_brand != null) return brandFa(_brand!);
     if (_filter != null) return _filter!.label;
     return _origin?.label ?? 'همه خودروها';
   }

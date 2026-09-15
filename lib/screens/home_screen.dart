@@ -9,6 +9,7 @@ import '../widgets/brand_picker_sheet.dart';
 import '../widgets/car_detail_sheet.dart';
 import '../widgets/car_grid.dart';
 import '../widgets/filter_chip_bar.dart';
+import '../widgets/motion.dart';
 
 /// The catalog home screen: title, origin tabs, filter chips, staggered grid.
 class HomeScreen extends StatefulWidget {
@@ -75,50 +76,57 @@ class _HomeScreenState extends State<HomeScreen> {
         systemNavigationBarColor: AppColors.background,
         systemNavigationBarIconBrightness: Brightness.light,
       ),
-      child: Scaffold(
-        backgroundColor: AppColors.background,
-        body: SafeArea(
-          bottom: false,
-          child: AnimatedBuilder(
-            animation: _controller,
-            builder: (context, _) {
-              return Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  _Header(
-                    controller: _controller,
-                    onOpenBrands: () => BrandPickerSheet.show(
-                      context,
-                      repository: widget.repository,
-                      selected: _controller.brand,
-                      onSelect: _controller.selectBrand,
+      child: GestureDetector(
+        // Tap outside the search field closes the keyboard and collapses it —
+        // the standard behavior users expect from this pattern.
+        onTap: () => FocusScope.of(context).unfocus(),
+        behavior: HitTestBehavior.translucent,
+        child: Scaffold(
+          backgroundColor: AppColors.background,
+          body: SafeArea(
+            bottom: false,
+            child: AnimatedBuilder(
+              animation: _controller,
+              builder: (context, _) {
+                return Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    _Header(
+                      controller: _controller,
+                      onOpenBrands: () => BrandPickerSheet.show(
+                        context,
+                        repository: widget.repository,
+                        selected: _controller.brand,
+                        onSelect: _controller.selectBrand,
+                      ),
+                      onClear: () {
+                        HapticFeedback.selectionClick();
+                        _searchController.clear();
+                        _controller.clearAll();
+                      },
                     ),
-                    onClear: () {
-                      _searchController.clear();
-                      _controller.clearAll();
-                    },
-                  ),
-                  const SizedBox(height: 12),
-                  _OriginTabs(controller: _controller),
-                  const SizedBox(height: 12),
-                  FilterChipBar(
-                    controller: _controller,
-                    searchOpen: _searchOpen,
-                    searchController: _searchController,
-                    focusNode: _searchFocus,
-                    onToggleSearch: _toggleSearch,
-                    onQueryChanged: _controller.search,
-                  ),
-                  const SizedBox(height: 14),
-                  Expanded(
-                    child: CarMasonryGrid(
-                      cars: _controller.visible,
-                      onTap: _openDetail,
+                    const SizedBox(height: 12),
+                    _OriginTabs(controller: _controller),
+                    const SizedBox(height: 12),
+                    FilterChipBar(
+                      controller: _controller,
+                      searchOpen: _searchOpen,
+                      searchController: _searchController,
+                      focusNode: _searchFocus,
+                      onToggleSearch: _toggleSearch,
+                      onQueryChanged: _controller.search,
                     ),
-                  ),
-                ],
-              );
-            },
+                    const SizedBox(height: 14),
+                    Expanded(
+                      child: CarMasonryGrid(
+                        cars: _controller.visible,
+                        onTap: _openDetail,
+                      ),
+                    ),
+                  ],
+                );
+              },
+            ),
           ),
         ),
       ),
@@ -183,43 +191,49 @@ class _OriginTab extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return GestureDetector(
-      onTap: onTap,
-      behavior: HitTestBehavior.opaque,
-      child: AnimatedContainer(
-        duration: const Duration(milliseconds: 170),
-        curve: Curves.easeOut,
-        decoration: BoxDecoration(
-          color: selected ? AppColors.accent : Colors.transparent,
-          borderRadius: BorderRadius.circular(10),
-          border: Border.all(
-            color: selected ? AppColors.accentBorder : Colors.transparent,
-            width: 1,
+    return PressableScale(
+      pressedScale: 0.94,
+      child: GestureDetector(
+        onTap: () {
+          HapticFeedback.selectionClick();
+          onTap();
+        },
+        behavior: HitTestBehavior.opaque,
+        child: AnimatedContainer(
+          duration: const Duration(milliseconds: 200),
+          curve: Curves.easeOutCubic,
+          decoration: BoxDecoration(
+            color: selected ? AppColors.accent : Colors.transparent,
+            borderRadius: BorderRadius.circular(10),
+            border: Border.all(
+              color: selected ? AppColors.accentBorder : Colors.transparent,
+              width: 1,
+            ),
           ),
-        ),
-        child: Center(
-          child: Row(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              Text(
-                label,
-                style: AppText.chip.copyWith(
-                  fontSize: 12.5,
-                  color: selected ? Colors.white : AppColors.textMuted,
-                  fontWeight: selected ? FontWeight.w700 : FontWeight.w600,
+          child: Center(
+            child: Row(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Text(
+                  label,
+                  style: AppText.chip.copyWith(
+                    fontSize: 12.5,
+                    color: selected ? Colors.white : AppColors.textMuted,
+                    fontWeight: selected ? FontWeight.w700 : FontWeight.w600,
+                  ),
                 ),
-              ),
-              const SizedBox(width: 5),
-              Text(
-                '$count',
-                style: AppText.label.copyWith(
-                  fontSize: 10,
-                  color: selected
-                      ? Colors.white.withValues(alpha: 0.72)
-                      : AppColors.textFaint,
+                const SizedBox(width: 5),
+                Text(
+                  '$count',
+                  style: AppText.label.copyWith(
+                    fontSize: 10,
+                    color: selected
+                        ? Colors.white.withValues(alpha: 0.72)
+                        : AppColors.textFaint,
+                  ),
                 ),
-              ),
-            ],
+              ],
+            ),
           ),
         ),
       ),
@@ -253,13 +267,42 @@ class _Header extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(controller.headline, style: AppText.h1),
+                // The headline swaps as a soft fade-up when the active tab or
+                // filter changes, instead of snapping between titles.
+                AnimatedSwitcher(
+                  duration: const Duration(milliseconds: 220),
+                  switchInCurve: Curves.easeOutCubic,
+                  switchOutCurve: Curves.easeIn,
+                  transitionBuilder: (child, anim) => FadeTransition(
+                    opacity: anim,
+                    child: SlideTransition(
+                      position: Tween<Offset>(
+                        begin: const Offset(0, 0.15),
+                        end: Offset.zero,
+                      ).animate(anim),
+                      child: child,
+                    ),
+                  ),
+                  child: Text(
+                    controller.headline,
+                    key: ValueKey(controller.headline),
+                    style: AppText.h1,
+                  ),
+                ),
                 const SizedBox(height: 5),
-                Text(
-                  showing
-                      ? '$count خودرو از ${controller.totalCount} مدل'
-                      : '$count مدل خودرو',
-                  style: AppText.meta,
+                AnimatedSwitcher(
+                  duration: const Duration(milliseconds: 220),
+                  transitionBuilder: (child, anim) => FadeTransition(
+                    opacity: anim,
+                    child: child,
+                  ),
+                  child: Text(
+                    showing
+                        ? '$count خودرو از ${controller.totalCount} مدل'
+                        : '$count مدل خودرو',
+                    key: ValueKey('$showing-$count-${controller.totalCount}'),
+                    style: AppText.meta,
+                  ),
                 ),
               ],
             ),
@@ -268,27 +311,34 @@ class _Header extends StatelessWidget {
             padding: const EdgeInsets.only(top: 6),
             child: Row(
               children: [
-                _HeaderButton(
-                  icon: Icons.tune_rounded,
-                  onTap: onOpenBrands,
+                PressableScale(
+                  pressedScale: 0.9,
+                  child: _HeaderButton(
+                    icon: Icons.tune_rounded,
+                    onTap: onOpenBrands,
+                  ),
                 ),
                 if (showing) ...[
                   const SizedBox(width: 8),
-                  TextButton(
-                    onPressed: onClear,
-                    style: TextButton.styleFrom(
-                      padding: const EdgeInsets.symmetric(horizontal: 12),
-                      minimumSize: const Size(0, 36),
-                      backgroundColor: AppColors.chip,
-                      shape: RoundedRectangleBorder(
-                        borderRadius: BorderRadius.circular(11),
+                  EntranceFadeSlide(
+                    slide: 0.2,
+                    duration: const Duration(milliseconds: 200),
+                    child: TextButton(
+                      onPressed: onClear,
+                      style: TextButton.styleFrom(
+                        padding: const EdgeInsets.symmetric(horizontal: 12),
+                        minimumSize: const Size(0, 36),
+                        backgroundColor: AppColors.chip,
+                        shape: RoundedRectangleBorder(
+                          borderRadius: BorderRadius.circular(11),
+                        ),
                       ),
-                    ),
-                    child: Text(
-                      'پاک کردن',
-                      style: AppText.meta.copyWith(
-                        color: AppColors.text,
-                        fontWeight: FontWeight.w600,
+                      child: Text(
+                        'پاک کردن',
+                        style: AppText.meta.copyWith(
+                          color: AppColors.text,
+                          fontWeight: FontWeight.w600,
+                        ),
                       ),
                     ),
                   ),
@@ -310,17 +360,23 @@ class _HeaderButton extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return GestureDetector(
-      onTap: onTap,
-      behavior: HitTestBehavior.opaque,
-      child: Container(
-        width: 42,
-        height: 36,
-        decoration: BoxDecoration(
-          color: AppColors.chip,
-          borderRadius: BorderRadius.circular(11),
+    return PressableScale(
+      pressedScale: 0.88,
+      child: GestureDetector(
+        onTap: () {
+          HapticFeedback.selectionClick();
+          onTap();
+        },
+        behavior: HitTestBehavior.opaque,
+        child: Container(
+          width: 42,
+          height: 36,
+          decoration: BoxDecoration(
+            color: AppColors.chip,
+            borderRadius: BorderRadius.circular(11),
+          ),
+          child: Icon(icon, size: 18, color: AppColors.textMuted),
         ),
-        child: Icon(icon, size: 18, color: AppColors.textMuted),
       ),
     );
   }

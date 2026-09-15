@@ -182,6 +182,22 @@ void main() {
       expect(brands.map((b) => b.name).toList(), isSorted);
     });
 
+    test('brandsFa keeps the Latin key but exposes a Persian label', () {
+      final repo = CarRepository.forTesting(_parseFixture());
+      final byKey = {for (final b in repo.brandsFa()) b.name: b};
+
+      expect(byKey['Toyota']!.label, 'تویوتا');
+      expect(byKey['BYD']!.label, 'بی‌وای‌دی');
+      expect(byKey['Tank']!.label, 'تانک');
+      expect(byKey['Iran Khodro']!.label, 'ایران‌خودرو');
+      // Raw brand strings keep their Persian prose, with Latin brand tokens
+      // translated — "Tank؛ گروه Great Wall Motor" -> "تانک؛ گروه گریت‌وال".
+      expect(
+        repo.cars.firstWhere((c) => c.id == 'Tank_300').brandRawFaName,
+        'تانک؛ گروه گریت‌وال',
+      );
+    });
+
     test('byBrand returns only that brand', () {
       final repo = CarRepository.forTesting(_parseFixture());
       expect(repo.byBrand('BYD').single.id, 'BYD_Song_Plus');
@@ -248,7 +264,8 @@ void main() {
     test('brand selection narrows the list and shows in the headline', () {
       final c = build()..selectBrand('Toyota');
       expect(c.visible.single.id, 'Toyota_Corolla');
-      expect(c.headline, 'Toyota');
+      // The headline is the Persian display form, not the Latin key.
+      expect(c.headline, 'تویوتا');
       expect(c.isFiltered, isTrue);
     });
 
@@ -567,6 +584,31 @@ void main() {
       final r = build([quote(1300000000, kind: 'unknown')]);
       expect(r.startingFrom, 1300000000);
       expect(r.startingFromLabel, 'کف قیمت بازار');
+    });
+
+    test('newCarRange and usedRange split the market by price kind', () {
+      final r = build([
+        quote(2500000000, kind: 'newCar'),
+        quote(3100000000, kind: 'newCar'),
+        quote(900000000, kind: 'used'),
+        quote(1400000000, kind: 'used'),
+        quote(700000000, kind: 'installment'),
+      ]);
+      expect(r.newCarRange, (2500000000, 3100000000));
+      expect(r.usedRange, (900000000, 1400000000));
+      expect(r.installmentCount, 1);
+    });
+
+    test('bands are null when that price kind has no quote', () {
+      final r = build([quote(1500000000, kind: 'used')]);
+      expect(r.newCarRange, isNull);
+      expect(r.usedRange, isNotNull);
+      expect(r.installmentCount, 0);
+    });
+
+    test('a single quote forms a one-point band', () {
+      final r = build([quote(2000000000, kind: 'newCar')]);
+      expect(r.newCarRange, (2000000000, 2000000000));
     });
   });
 

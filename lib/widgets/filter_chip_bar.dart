@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 
 import '../state/catalog_controller.dart';
 import '../theme/app_theme.dart';
+import 'motion.dart';
 
 /// Horizontally scrolling filter chips with the search affordance at the
 /// leading (right) edge, matching the reference design.
@@ -100,26 +102,32 @@ class _Chip extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Center(
-      child: GestureDetector(
-        onTap: onTap,
-        behavior: HitTestBehavior.opaque,
-        child: AnimatedContainer(
-          duration: const Duration(milliseconds: 170),
-          curve: Curves.easeOut,
-          padding: const EdgeInsets.symmetric(horizontal: 17, vertical: 9),
-          decoration: BoxDecoration(
-            color: selected ? AppColors.accent : AppColors.chip,
-            borderRadius: BorderRadius.circular(13),
-            border: Border.all(
-              color: selected ? AppColors.accentBorder : Colors.transparent,
-              width: 1.2,
+      child: PressableScale(
+        pressedScale: 0.92,
+        child: GestureDetector(
+          onTap: () {
+            HapticFeedback.selectionClick();
+            onTap();
+          },
+          behavior: HitTestBehavior.opaque,
+          child: AnimatedContainer(
+            duration: const Duration(milliseconds: 200),
+            curve: Curves.easeOutCubic,
+            padding: const EdgeInsets.symmetric(horizontal: 17, vertical: 9),
+            decoration: BoxDecoration(
+              color: selected ? AppColors.accent : AppColors.chip,
+              borderRadius: BorderRadius.circular(13),
+              border: Border.all(
+                color: selected ? AppColors.accentBorder : Colors.transparent,
+                width: 1.2,
+              ),
             ),
-          ),
-          child: Text(
-            label,
-            style: AppText.chip.copyWith(
-              color: selected ? Colors.white : AppColors.textMuted,
-              fontWeight: selected ? FontWeight.w700 : FontWeight.w600,
+            child: Text(
+              label,
+              style: AppText.chip.copyWith(
+                color: selected ? Colors.white : AppColors.textMuted,
+                fontWeight: selected ? FontWeight.w700 : FontWeight.w600,
+              ),
             ),
           ),
         ),
@@ -136,20 +144,26 @@ class _SearchButton extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Center(
-      child: GestureDetector(
-        onTap: onTap,
-        behavior: HitTestBehavior.opaque,
-        child: Container(
-          width: 42,
-          height: 40,
-          decoration: BoxDecoration(
-            color: AppColors.chip,
-            borderRadius: BorderRadius.circular(13),
-          ),
-          child: const Icon(
-            Icons.search_rounded,
-            size: 20,
-            color: AppColors.textMuted,
+      child: PressableScale(
+        pressedScale: 0.88,
+        child: GestureDetector(
+          onTap: () {
+            HapticFeedback.selectionClick();
+            onTap();
+          },
+          behavior: HitTestBehavior.opaque,
+          child: Container(
+            width: 42,
+            height: 40,
+            decoration: BoxDecoration(
+              color: AppColors.chip,
+              borderRadius: BorderRadius.circular(13),
+            ),
+            child: const Icon(
+              Icons.search_rounded,
+              size: 20,
+              color: AppColors.textMuted,
+            ),
           ),
         ),
       ),

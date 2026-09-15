@@ -80,6 +80,9 @@ KEY_MAP = {
     "برند سازنده": "brand_raw",
     "کلاس بدنه": "body_raw",
     "وضعیت در بازار ایران": "status_raw",
+    # 66 source files use this shorter spelling; without it the status line is
+    # silently dropped, which breaks market/origin classification downstream.
+    "وضعیت در ایران": "status_raw",
     "وضعیت": "status_raw",
     "توضیح": "description",
     "یادداشت": "note",

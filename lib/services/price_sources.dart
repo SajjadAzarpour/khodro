@@ -184,13 +184,15 @@ Object? dig(Object? node, List<Object> path) {
 
 /// True when [value] is a plausible car price in تومان.
 ///
-/// The range is wide but bounded: Iranian cars run from tens of millions of
-/// تومان for a used Pride to tens of billions for an imported luxury model.
-/// Anything outside this is a trim code, an odometer reading or a phone number
-/// that happened to be scraped as a number.
+/// The range is wide but bounded: even the cheapest used domestic car is well
+/// above 50 میلیون تومان in the current market (the bundled feed's minimum is
+/// ~723M), and imported luxury models run into the tens of billions. Anything
+/// outside this is a trim code, an odometer reading, a model-year digit or a
+/// phone number that happened to be scraped as a number — the 20M floor once
+/// let a `پژو 207` artifact valued at exactly 20,000,000 through.
 bool plausibleToman(int? value) {
   if (value == null) return false;
-  return value >= 20_000_000 && value <= 60_000_000_000;
+  return value >= 50_000_000 && value <= 60_000_000_000;
 }
 
 /// IRR -> تومان. Iranian listing sites publish ريال in their schema.org data.

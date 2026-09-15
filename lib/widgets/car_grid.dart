@@ -2,6 +2,11 @@ import 'package:flutter/material.dart';
 
 import '../models/car.dart';
 import '../theme/app_theme.dart';
+import 'motion.dart';
+
+/// Hero tag for one car's photo, shared by the card and the detail sheet so
+/// tapping a card flies the image into the sheet instead of a hard cut.
+String carHeroTag(Car car) => 'car-hero-${car.id}';
 
 /// A single car card: full-bleed photo, dark scrim at the bottom, name over it.
 ///
@@ -19,16 +24,17 @@ class CarCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Material(
-      color: AppColors.card,
-      borderRadius: BorderRadius.circular(18),
-      clipBehavior: Clip.antiAlias,
-      child: InkWell(
-        onTap: onTap,
-        child: Stack(
-          fit: StackFit.expand,
-          children: [
-            _CardImage(car: car),
+    return PressableScale(
+      child: Material(
+        color: AppColors.card,
+        borderRadius: BorderRadius.circular(18),
+        clipBehavior: Clip.antiAlias,
+        child: InkWell(
+          onTap: onTap,
+          child: Stack(
+            fit: StackFit.expand,
+            children: [
+              _CardImage(car: car),
 
             // Bottom scrim so white text stays legible over bright bodywork.
             const Positioned.fill(
@@ -57,34 +63,35 @@ class CarCard extends StatelessWidget {
                 child: _FuelBadge(fuel: car.fuel),
               ),
 
-            Positioned(
-              left: 12,
-              right: 12,
-              bottom: 11,
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  Text(
-                    car.name,
-                    style: AppText.cardTitle,
-                    maxLines: 2,
-                    overflow: TextOverflow.ellipsis,
-                  ),
-                  const SizedBox(height: 3),
-                  Text(
-                    car.bodyRaw,
-                    style: AppText.meta.copyWith(
-                      fontSize: 11.5,
-                      color: const Color(0xFFB9B9C2),
+              Positioned(
+                left: 12,
+                right: 12,
+                bottom: 11,
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Text(
+                      car.name,
+                      style: AppText.cardTitle,
+                      maxLines: 2,
+                      overflow: TextOverflow.ellipsis,
                     ),
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
-                  ),
-                ],
+                    const SizedBox(height: 3),
+                    Text(
+                      car.bodyRaw,
+                      style: AppText.meta.copyWith(
+                        fontSize: 11.5,
+                        color: const Color(0xFFB9B9C2),
+                      ),
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                    ),
+                  ],
+                ),
               ),
-            ),
-          ],
+            ],
+          ),
         ),
       ),
     );
@@ -100,16 +107,24 @@ class _CardImage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final path = car.image;
-    if (path == null) return _Placeholder(name: car.name, brand: car.brand);
+    final photo = path == null
+        ? _Placeholder(name: car.name, brand: car.brandFaName)
+        : Image.asset(
+            path,
+            fit: BoxFit.cover,
+            // The photos are square; cover-cropping into tall cards can clip the
+            // roofline, so bias the crop slightly upward toward the car body.
+            alignment: const Alignment(0, -0.1),
+            filterQuality: FilterQuality.medium,
+            errorBuilder: (_, __, ___) => _Placeholder(name: car.name, brand: car.brandFaName),
+          );
 
-    return Image.asset(
-      path,
-      fit: BoxFit.cover,
-      // The photos are square; cover-cropping into tall cards can clip the
-      // roofline, so bias the crop slightly upward toward the car body.
-      alignment: const Alignment(0, -0.1),
-      filterQuality: FilterQuality.medium,
-      errorBuilder: (_, __, ___) => _Placeholder(name: car.name, brand: car.brand),
+    return Hero(
+      tag: carHeroTag(car),
+      // Keep the crop consistent mid-flight: without this the card's -0.1
+      // alignment would jump to the sheet's default while the hero animates.
+      flightShuttleBuilder: (_, __, ___, ____, _____) => photo,
+      child: photo,
     );
   }
 }
@@ -406,12 +421,22 @@ class _MasonryColumn extends StatelessWidget {
       mainAxisSize: MainAxisSize.min,
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        for (final index in indices)
+        for (var k = 0; k < indices.length; k++)
           Padding(
             padding: EdgeInsets.only(bottom: spacing),
             child: SizedBox(
-              height: layout.heightFor(index),
-              child: CarCard(car: cars[index], onTap: () => onTap(cars[index])),
+              height: layout.heightFor(indices[k]),
+              // Stagger the reveal within each column: a card animates only
+              // on mount (keyed by car id, so re-filtered survivors don't
+              // replay it). Cards already on screen are untouched.
+              child: EntranceFadeSlide(
+                key: ValueKey(cars[indices[k]].id),
+                delay: Duration(milliseconds: 55 * k.clamp(0, 6)),
+                child: CarCard(
+                  car: cars[indices[k]],
+                  onTap: () => onTap(cars[indices[k]]),
+                ),
+              ),
             ),
           ),
       ],
@@ -518,23 +543,38 @@ class _EmptyState extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    // Entrance: the icon pops in with a slight overshoot and the caption
+    // fades up, so "no results" reads as a state, not a dead screen.
     return Center(
       child: Padding(
         padding: const EdgeInsets.only(bottom: 80),
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            Icon(
-              Icons.search_off_rounded,
-              size: 46,
-              color: Colors.white.withValues(alpha: 0.20),
-            ),
-            const SizedBox(height: 14),
-            Text(
-              'خودرویی با این مشخصات پیدا نشد',
-              style: AppText.meta.copyWith(fontSize: 14, color: AppColors.textMuted),
-            ),
-          ],
+        child: EntranceFadeSlide(
+          duration: const Duration(milliseconds: 350),
+          child: TweenAnimationBuilder(
+            tween: Tween<double>(begin: 0.6, end: 1),
+            duration: const Duration(milliseconds: 500),
+            curve: Curves.easeOutBack,
+            builder: (context, scale, _) {
+              return Transform.scale(
+                scale: scale,
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  children: const [
+                    Icon(
+                      Icons.search_off_rounded,
+                      size: 46,
+                      color: Colors.white24,
+                    ),
+                    SizedBox(height: 14),
+                    Text(
+                      'خودرویی با این مشخصات پیدا نشد',
+                      style: AppText.meta,
+                    ),
+                  ],
+                ),
+              );
+            },
+          ),
         ),
       ),
     );

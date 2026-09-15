@@ -41,7 +41,7 @@ class BrandPickerSheet extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final brands = repository.brands();
+    final brands = repository.brandsFa();
 
     return DraggableScrollableSheet(
       initialChildSize: 0.7,
@@ -107,7 +107,7 @@ class BrandPickerSheet extends StatelessWidget {
 
                     final brand = brands[index - 1];
                     return _BrandRow(
-                      label: brand.name,
+                      label: brand.label,
                       count: brand.count,
                       active: brand.name == selected,
                       onTap: () {

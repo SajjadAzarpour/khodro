@@ -178,9 +178,11 @@ class _CarPriceSectionState extends State<CarPriceSection> {
     final startFrom = report.startingFrom;
     // Only link-out rows (no figure at all): nothing to headline.
     if (startFrom == null) return _buildEmpty();
-    final lowest = report.lowest ?? startFrom;
-    final highest = report.highest ?? startFrom;
-    final spread = highest - lowest;
+    final newRange = report.newCarRange;
+    final usedRange = report.usedRange;
+    final spread = report.lowest != null && report.highest != null
+        ? report.highest! - report.lowest!
+        : 0;
 
     // Group every quote under the site that published it, so the section
     // reads as "دیوار found these, باما found these" rather than a flat,
@@ -229,24 +231,44 @@ class _CarPriceSectionState extends State<CarPriceSection> {
                 style: AppText.label.copyWith(fontSize: 11, height: 1.4),
               ),
               const SizedBox(height: 11),
+              // The headline band alone can mislead — "شروع از" might be a
+              // used-ad average while the cheapest new trim costs twice that,
+              // so break the market out by price kind whenever both exist.
+              if (newRange != null || usedRange != null)
+                _KindBand(
+                  label: 'خودرو نو',
+                  color: const Color(0xFF34C759),
+                  range: newRange,
+                ),
+              if (newRange != null && usedRange != null) const SizedBox(height: 6),
+              if (usedRange != null)
+                _KindBand(
+                  label: 'کارکرده',
+                  color: const Color(0xFF30B0C7),
+                  range: usedRange,
+                ),
+              const SizedBox(height: 9),
               Row(
                 children: [
-                  _Stat(label: 'کمترین', value: PriceFormat.compact(lowest)),
-                  _StatDivider(),
-                  _Stat(label: 'بیشترین', value: PriceFormat.compact(highest)),
-                  _StatDivider(),
                   _Stat(
-                    label: 'سایت',
+                    label: 'پوشش داده',
                     value: '${PriceFormat.group(priced.length)} آگهی از '
                         '${PriceFormat.group(bySource.length)} سایت',
                   ),
+                  _StatDivider(),
+                  _Stat(
+                    label: 'قسطی',
+                    value: report.installmentCount == 0
+                        ? '—'
+                        : '${PriceFormat.group(report.installmentCount)} آگهی پیش‌پرداخت',
+                  ),
                 ],
               ),
-              if (spread > 0) ...[
+              if (spread > 0 && report.median != null) ...[
                 const SizedBox(height: 9),
                 Text(
                   'میانه بازار: ${PriceFormat.compact(report.median!)}'
-                  '  ·  اختلاف قیمت: ${PriceFormat.compact(spread)}',
+                  '  ·  اختلاف کف تا سقف: ${PriceFormat.compact(spread)}',
                   style: AppText.label.copyWith(fontSize: 11),
                 ),
               ],
@@ -423,6 +445,67 @@ class _PriceSkeleton extends StatelessWidget {
           ),
           const SizedBox(height: 7),
         ],
+      ],
+    );
+  }
+}
+
+/// One row of the headline price breakdown: the price kind, its market band,
+/// and a colored rail matching the per-quote kind tags further down.
+class _KindBand extends StatelessWidget {
+  const _KindBand({
+    required this.label,
+    required this.color,
+    required this.range,
+  });
+
+  final String label;
+  final Color color;
+
+  /// Null when this price kind has no quote in the market at all.
+  final (int, int)? range;
+
+  @override
+  Widget build(BuildContext context) {
+    final r = range;
+    final value = r == null
+        ? 'آگهی قیمت‌دار ندارد'
+        : r.$1 == r.$2
+            ? PriceFormat.compact(r.$1)
+            : '${PriceFormat.compact(r.$1)} تا ${PriceFormat.compact(r.$2)}';
+
+    return Row(
+      children: [
+        Container(
+          width: 8,
+          height: 8,
+          decoration: BoxDecoration(
+            color: color.withValues(alpha: r == null ? 0.3 : 1),
+            shape: BoxShape.circle,
+          ),
+        ),
+        const SizedBox(width: 8),
+        Text(
+          label,
+          style: AppText.meta.copyWith(
+            fontSize: 12,
+            color: AppColors.textMuted,
+          ),
+        ),
+        const SizedBox(width: 10),
+        Expanded(
+          child: Text(
+            value,
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
+            textAlign: TextAlign.end,
+            style: AppText.meta.copyWith(
+              fontSize: 12,
+              color: r == null ? AppColors.textFaint : AppColors.text,
+              fontWeight: FontWeight.w600,
+            ),
+          ),
+        ),
       ],
     );
   }

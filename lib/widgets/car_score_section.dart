@@ -7,27 +7,51 @@ import '../models/car_score.dart';
 import '../theme/app_theme.dart';
 
 /// The car's "report card": a five-axis radar (قدرت / اقتصاد / آفرود /
-/// خانوادگی / شهری) beside a numeric score list, in the style of a gaming
-/// stats screen but tuned to the app's dark palette.
+/// خانوادگی / شهری) beside a per-axis grade list.
 ///
-/// Scores are deterministic model-level values derived from the catalog
-/// (see [CarScore]) — the same car always draws the same shape.
-class CarScoreSection extends StatelessWidget {
+/// Honesty rules from the product direction: no raw numbers that would look
+/// like measured test results — each axis shows one of four levels plus the
+/// one-line reason behind it, and axes backed only by the body-class estimate
+/// are explicitly tagged "برآورد" instead of pretending to be data.
+class CarScoreSection extends StatefulWidget {
   const CarScoreSection({super.key, required this.car});
 
   final Car car;
 
+  @override
+  State<CarScoreSection> createState() => _CarScoreSectionState();
+}
+
+class _CarScoreSectionState extends State<CarScoreSection>
+    with SingleTickerProviderStateMixin {
   static const Color _gold = Color(0xFFD2A24C);
   static const Color _goldDim = Color(0xFF8A6B33);
 
+  /// Drives the one-shot radar draw-in when the section first appears.
+  late final AnimationController _draw = AnimationController(
+    vsync: this,
+    duration: const Duration(milliseconds: 650),
+  )..forward();
+
+  @override
+  void dispose() {
+    _draw.dispose();
+    super.dispose();
+  }
+
   @override
   Widget build(BuildContext context) {
-    final score = CarScore.of(car);
+    final score = CarScore.of(widget.car);
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         const _SectionLabel('کارنامه'),
+        const SizedBox(height: 4),
+        Text(
+          'ارزیابی کیفی از همین داده‌های کاتالوگ است، نه نتیجه آزمون عددی.',
+          style: AppText.label.copyWith(fontSize: 10.5),
+        ),
         const SizedBox(height: 10),
         Container(
           padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 14),
@@ -46,11 +70,18 @@ class CarScoreSection extends StatelessWidget {
                   constraints: const BoxConstraints(maxHeight: 230),
                   child: AspectRatio(
                     aspectRatio: 1.12,
-                    child: CustomPaint(
-                      painter: _RadarPainter(
-                        axes: score.axes,
-                        line: _gold,
-                        dim: _goldDim,
+                    child: AnimatedBuilder(
+                      animation: _draw,
+                      builder: (context, _) => CustomPaint(
+                        painter: _RadarPainter(
+                          axes: score.axes,
+                          line: _gold,
+                          dim: _goldDim,
+                          // easeOutBack would overshoot past 1 and make the
+                          // polygon pop outside the web; easeOutCubic keeps
+                          // the draw-in inside the pentagon.
+                          progress: Curves.easeOutCubic.transform(_draw.value),
+                        ),
                       ),
                     ),
                   ),
@@ -58,44 +89,13 @@ class CarScoreSection extends StatelessWidget {
               ),
               const SizedBox(width: 6),
               SizedBox(
-                width: 132,
+                width: 150,
                 child: Column(
                   mainAxisSize: MainAxisSize.min,
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     for (final axis in score.axes)
-                      Padding(
-                        padding: const EdgeInsets.symmetric(vertical: 5.5),
-                        child: Row(
-                          children: [
-                            SizedBox(
-                              width: 30,
-                              child: Text(
-                                '${axis.score}',
-                                textAlign: TextAlign.start,
-                                style: AppText.label.copyWith(
-                                  fontSize: 13,
-                                  fontWeight: FontWeight.w800,
-                                  color: _gold,
-                                  fontFeatures: const [
-                                    FontFeature.tabularFigures(),
-                                  ],
-                                ),
-                              ),
-                            ),
-                            const SizedBox(width: 8),
-                            Expanded(
-                              child: Text(
-                                axis.label,
-                                style: AppText.label.copyWith(
-                                  fontSize: 11.5,
-                                  color: AppColors.textMuted,
-                                ),
-                              ),
-                            ),
-                          ],
-                        ),
-                      ),
+                      _AxisRow(axis: axis),
                   ],
                 ),
               ),
@@ -107,16 +107,88 @@ class CarScoreSection extends StatelessWidget {
   }
 }
 
+/// One grade row: axis name, its level (colored by sign), and — on the line
+/// below — the short reason, with a "برآورد" marker when the catalog text
+/// itself doesn't back the rating.
+class _AxisRow extends StatelessWidget {
+  const _AxisRow({required this.axis});
+
+  final ScoreAxis axis;
+
+  static Color levelColor(ScoreLevel level) => switch (level) {
+        ScoreLevel.weak => const Color(0xFFB33A45),
+        ScoreLevel.fair => AppColors.textMuted,
+        ScoreLevel.good => const Color(0xFF8FBF6A),
+        ScoreLevel.excellent => const Color(0xFFD2A24C),
+      };
+
+  @override
+  Widget build(BuildContext context) {
+    return Padding(
+      padding: const EdgeInsets.symmetric(vertical: 5.5),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: [
+              Expanded(
+                child: Text(
+                  axis.label,
+                  style: AppText.label.copyWith(
+                    fontSize: 11.5,
+                    color: AppColors.textMuted,
+                  ),
+                ),
+              ),
+              Text(
+                axis.level.label,
+                style: AppText.label.copyWith(
+                  fontSize: 11.5,
+                  fontWeight: FontWeight.w700,
+                  color: levelColor(axis.level),
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 2),
+          Text(
+            axis.estimated
+                ? 'برآورد — ${axis.reason}'
+                : axis.reason,
+            maxLines: 2,
+            overflow: TextOverflow.ellipsis,
+            style: AppText.label.copyWith(
+              fontSize: 9.5,
+              height: 1.45,
+              color: axis.estimated
+                  ? AppColors.textFaint
+                  : AppColors.textMuted,
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
 /// Paints the pentagon web, the filled score polygon and the axis labels.
 ///
 /// Axis 0 sits at the top and the rest follow clockwise, matching the order
 /// of [CarScore.axisLabels].
 class _RadarPainter extends CustomPainter {
-  _RadarPainter({required this.axes, required this.line, required this.dim});
+  _RadarPainter({
+    required this.axes,
+    required this.line,
+    required this.dim,
+    this.progress = 1,
+  });
 
   final List<ScoreAxis> axes;
   final Color line;
   final Color dim;
+
+  /// 0..1 draw-in factor: the polygon grows from the center outward.
+  final double progress;
 
   @override
   void paint(Canvas canvas, Size size) {
@@ -151,18 +223,21 @@ class _RadarPainter extends CustomPainter {
     }
 
     // Score polygon: soft fill first, then the bright edge and vertex dots.
+    // The draw-in animation scales every vertex radius from the center, so
+    // the shape inflates from a point into its final form.
     final poly = Path();
     for (var i = 0; i < n; i++) {
-      final r = radius * axes[i].score / 100;
+      final r = radius * axes[i].score / 100 * progress;
       final p = vertex(i, r);
       i == 0 ? poly.moveTo(p.dx, p.dy) : poly.lineTo(p.dx, p.dy);
     }
     poly.close();
+    final vertexAlpha = progress.clamp(0.0, 1.0);
     canvas.drawPath(
       poly,
       Paint()
         ..style = PaintingStyle.fill
-        ..color = line.withValues(alpha: 0.22),
+        ..color = line.withValues(alpha: 0.22 * vertexAlpha),
     );
     canvas.drawPath(
       poly,
@@ -172,7 +247,7 @@ class _RadarPainter extends CustomPainter {
         ..color = line,
     );
     for (var i = 0; i < n; i++) {
-      final r = radius * axes[i].score / 100;
+      final r = radius * axes[i].score / 100 * progress;
       canvas.drawCircle(vertex(i, r), 2.6, Paint()..color = line);
     }
 
@@ -220,7 +295,7 @@ class _RadarPainter extends CustomPainter {
 
   @override
   bool shouldRepaint(_RadarPainter old) =>
-      old.axes != axes || old.line != line;
+      old.axes != axes || old.line != line || old.progress != progress;
 }
 
 /// Small section headline used inside the sheet; kept local so the sheet's

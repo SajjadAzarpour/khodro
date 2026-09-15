@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import 'models/car.dart';
 import 'screens/home_screen.dart';
 import 'theme/app_theme.dart';
+import 'widgets/motion.dart';
 
 void main() {
   runApp(const KhodroApp());
@@ -58,19 +59,71 @@ class _BootState extends State<_Boot> {
           return const Scaffold(
             backgroundColor: AppColors.background,
             body: Center(
-              child: SizedBox(
-                width: 26,
-                height: 26,
-                child: CircularProgressIndicator(
-                  strokeWidth: 2.2,
-                  color: AppColors.accentBorder,
-                ),
-              ),
+              child: _BootPulse(),
             ),
           );
         }
-        return HomeScreen(repository: data);
+        // Fade the catalog in over the dark background instead of a hard cut
+        // when the load resolves.
+        return EntranceFadeSlide(
+          duration: const Duration(milliseconds: 450),
+          slide: 0.02,
+          child: HomeScreen(repository: data),
+        );
       },
+    );
+  }
+}
+
+/// One-shot pulse behind the boot spinner, so the loader breathes rather
+/// than just spinning.
+class _BootPulse extends StatefulWidget {
+  const _BootPulse();
+
+  @override
+  State<_BootPulse> createState() => _BootPulseState();
+}
+
+class _BootPulseState extends State<_BootPulse>
+    with SingleTickerProviderStateMixin {
+  late final AnimationController _pulse = AnimationController(
+    vsync: this,
+    duration: const Duration(milliseconds: 900),
+  )..repeat(reverse: true);
+
+  @override
+  void dispose() {
+    _pulse.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        FadeTransition(
+          opacity: Tween<double>(begin: 0.35, end: 1).animate(_pulse),
+          child: const Text(
+            'خودرو',
+            style: TextStyle(
+              fontFamily: AppText.family,
+              fontSize: 26,
+              fontWeight: FontWeight.w800,
+              color: AppColors.text,
+            ),
+          ),
+        ),
+        const SizedBox(height: 18),
+        SizedBox(
+          width: 26,
+          height: 26,
+          child: CircularProgressIndicator(
+            strokeWidth: 2.2,
+            color: AppColors.accentBorder,
+          ),
+        ),
+      ],
     );
   }
 }

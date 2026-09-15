@@ -2,6 +2,8 @@ import 'dart:convert';
 
 import 'package:flutter/services.dart' show AssetBundle, rootBundle;
 
+import 'brand_fa.dart';
+
 /// How a model reaches the Iranian market.
 enum Market {
   domestic('داخلی', 'ساخت یا مونتاژ داخل'),
@@ -76,6 +78,18 @@ class Car {
 
   /// Canonical brand used for grouping, e.g. "Iran Khodro".
   final String brand;
+
+  /// Brand for display, in Persian ("Iran Khodro" -> "ایران‌خودرو"). The
+  /// grouping key [brand] stays Latin; see models/brand_fa.dart.
+  String get brandFaName => brandFa(brand);
+
+  /// Brand provenance text for display, in Persian: the raw source string
+  /// with any Latin brand tokens translated ("KMC؛ کرمان‌موتور" ->
+  /// "کی‌ام‌سی؛ کرمان‌موتور").
+  String get brandRawFaName {
+    final raw = brandRaw.isNotEmpty ? brandRaw : brand;
+    return brandFaRaw(raw);
+  }
 
   /// Original brand text from the source file.
   final String brandRaw;
@@ -166,6 +180,14 @@ class CarRepository {
     return groups;
   }
 
+  /// Brands ordered by model count, for display in Persian. [name] stays the
+  /// canonical Latin key for selection; [label] is the translated form.
+  List<BrandGroup> brandsFa() {
+    return [
+      for (final g in brands()) BrandGroup(name: g.name, count: g.count, label: brandFa(g.name)),
+    ];
+  }
+
   /// All models of one brand.
   List<Car> byBrand(String brand) =>
       cars.where((c) => c.brand == brand).toList(growable: false);
@@ -190,9 +212,15 @@ class CarRepository {
 }
 
 /// A brand plus how many models it covers.
+///
+/// [name] is the canonical Latin key used for selection/filtering; [label] is
+/// what the UI shows. They are identical unless the picker asked for the
+/// Persian variant — see [CarRepository.brandsFa].
 class BrandGroup {
-  const BrandGroup({required this.name, required this.count});
+  const BrandGroup({required this.name, required this.count, String? label})
+      : label = label ?? name;
 
   final String name;
+  final String label;
   final int count;
 }

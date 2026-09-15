@@ -148,8 +148,34 @@ class PriceReport {
   List<PriceQuote> _ofKind(PriceKind kind) =>
       quotes.where((q) => q.toman > 0 && q.kind == kind).toList(growable: false);
 
+  /// The صفر/نو price band, or null when no new-car quote exists. Kept
+  /// separate from [usedRange] because averaging the two would be misleading
+  /// — a Pride ad and a dealer sticker are not the same market.
+  /// Fields are (lowest, highest) in تومان.
+  (int, int)? get newCarRange {
+    final qs = _ofKind(PriceKind.newCar);
+    if (qs.isEmpty) return null;
+    return (_min(qs), _max(qs));
+  }
+
+  /// The کارکرده price band, (lowest, highest) in تومان, or null when the
+  /// market has no used quote.
+  (int, int)? get usedRange {
+    final qs = _ofKind(PriceKind.used);
+    if (qs.isEmpty) return null;
+    return (_min(qs), _max(qs));
+  }
+
+  /// Number of installment (down-payment) ads, shown as their own line so a
+  /// پیش‌پرداخت figure can never be read as a car price.
+  int get installmentCount =>
+      quotes.where((q) => q.toman > 0 && q.kind == PriceKind.installment).length;
+
   static int _min(List<PriceQuote> qs) =>
       qs.map((q) => q.toman).reduce((a, b) => a < b ? a : b);
+
+  static int _max(List<PriceQuote> qs) =>
+      qs.map((q) => q.toman).reduce((a, b) => a > b ? a : b);
 
   static int _avg(List<PriceQuote> qs) =>
       (qs.map((q) => q.toman).reduce((a, b) => a + b) / qs.length).round();

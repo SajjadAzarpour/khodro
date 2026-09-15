@@ -7,8 +7,10 @@ import '../services/article_crawler.dart';
 import '../services/price_crawler.dart';
 import '../theme/app_theme.dart';
 import 'car_gallery_section.dart';
+import 'car_grid.dart';
 import 'car_price_section.dart';
 import 'car_score_section.dart';
+import 'car_verdict_section.dart';
 import 'car_video_section.dart';
 
 /// Detail view shown when a card is tapped.
@@ -76,13 +78,18 @@ class CarDetailSheet extends StatelessWidget {
                   delegate: SliverChildListDelegate([
                     _MetaRow(car: car),
                     const SizedBox(height: 22),
-                    const _SectionLabel('مشخصات'),
-                    const SizedBox(height: 8),
-                    _SpecTable(car: car),
+                    // The page opens with its conclusion — buy summary,
+                    // suitable-for, pros/cons — and the facts follow below,
+                    // per the product direction.
+                    CarVerdictSection(car: car),
+                    const SizedBox(height: 22),
+                    CarPriceSection(car: car, crawler: crawler),
                     const SizedBox(height: 22),
                     CarScoreSection(car: car),
                     const SizedBox(height: 22),
-                    CarPriceSection(car: car, crawler: crawler),
+                    const _SectionLabel('مشخصات'),
+                    const SizedBox(height: 8),
+                    _SpecTable(car: car),
                     const SizedBox(height: 22),
                     // Collapses to nothing when the search found no clips,
                     // leaving the two fixed gaps as plain specs→price spacing.
@@ -134,13 +141,20 @@ class _Hero extends StatelessWidget {
           children: [
             SizedBox(
               height: heroHeight,
-              child: car.image != null
-                  ? Image.asset(
-                      car.image!,
-                      fit: BoxFit.cover,
-                      filterQuality: FilterQuality.medium,
-                    )
-                  : const ColoredBox(color: AppColors.card),
+              child: Hero(
+                // Flies in from the tapped card; see carHeroTag in car_grid.
+                // The same -0.1 bias as the card image, so the crop doesn't
+                // shift while the hero is in flight or on pop back.
+                tag: carHeroTag(car),
+                child: car.image != null
+                    ? Image.asset(
+                        car.image!,
+                        fit: BoxFit.cover,
+                        alignment: const Alignment(0, -0.1),
+                        filterQuality: FilterQuality.medium,
+                      )
+                    : const ColoredBox(color: AppColors.card),
+              ),
             ),
             // Fade the photo into the sheet background.
             const Positioned.fill(
@@ -186,7 +200,7 @@ class _Hero extends StatelessWidget {
               Text(car.name, style: AppText.h1.copyWith(fontSize: 25)),
               const SizedBox(height: 5),
               Text(
-                car.brandRaw.isNotEmpty ? car.brandRaw : car.brand,
+                car.brandRawFaName,
                 style: AppText.meta.copyWith(fontSize: 13),
               ),
             ],
@@ -259,7 +273,7 @@ class _SpecTable extends StatelessWidget {
     final origin = CarOrigin.of(car);
 
     final rows = <(String, String)>[
-      ('برند / سازنده', car.brandRaw.isNotEmpty ? car.brandRaw : car.brand),
+      ('برند / سازنده', car.brandRawFaName),
       ('کلاس بدنه', car.bodyRaw.isNotEmpty ? car.bodyRaw : car.body.label),
       ('خاستگاه', origin.label),
       ('نوع سوخت', car.fuel.label),

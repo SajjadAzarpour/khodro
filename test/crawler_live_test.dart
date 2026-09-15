@@ -14,6 +14,7 @@ import 'package:flutter_test/flutter_test.dart';
 
 import 'package:khodro/models/car.dart';
 import 'package:khodro/services/price_crawler.dart';
+import 'package:khodro/services/price_sources.dart';
 
 Car _car(String id, String name, String brand, String brandRaw) => Car(
       id: id,
@@ -65,11 +66,13 @@ void main() {
       }
 
       // The crawler must never exceed the cap, and any quote it returns must
-      // be a plausible تومان figure with a link the user can open.
+      // be a plausible تومان figure with a link the user can open. Assert via
+      // the same `plausibleToman` the crawler filters with, so the test can
+      // never drift from the filter's inclusive bounds.
       expect(result.report.count, lessThanOrEqualTo(16));
       for (final q in result.report.quotes) {
-        expect(q.toman, greaterThan(20000000));
-        expect(q.toman, lessThan(60000000000));
+        expect(plausibleToman(q.toman), isTrue,
+            reason: 'implausible quote ${q.toman} from ${q.sourceName}');
         expect(q.sourceUrl, startsWith('http'));
       }
     }, timeout: const Timeout(Duration(minutes: 2)));

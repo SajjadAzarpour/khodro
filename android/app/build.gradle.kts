@@ -1,3 +1,5 @@
+import java.util.Properties
+
 plugins {
     id("com.android.application")
     id("kotlin-android")
@@ -34,11 +36,34 @@ android {
         versionName = flutter.versionName
     }
 
+    signingConfigs {
+        // Release signing keys live in the project root (khodro-release-keystore.jks
+        // + khodro-key.properties); both are git-ignored, so debug builds and CI
+        // fall back to debug signing when the properties file is absent.
+        create("release") {
+            // Flutter's Gradle root is the android/ dir; the keystore and its
+            // credentials live one level up, in the project root.
+            val flutterRoot = rootProject.projectDir.parentFile
+            val propsFile = File(flutterRoot, "khodro-key.properties")
+            if (propsFile.exists()) {
+                val props = Properties()
+                propsFile.inputStream().use { stream -> props.load(stream) }
+                storeFile = File(flutterRoot, props.getProperty("store-file"))
+                storePassword = props.getProperty("store-password")
+                keyAlias = props.getProperty("key-alias")
+                keyPassword = props.getProperty("key-password")
+            }
+        }
+    }
+
     buildTypes {
         release {
-            // TODO: Add your own signing config for the release build.
-            // Signing with the debug keys for now, so `flutter run --release` works.
-            signingConfig = signingConfigs.getByName("debug")
+            val propsFile = File(rootProject.projectDir.parentFile, "khodro-key.properties")
+            signingConfig = if (propsFile.exists()) {
+                signingConfigs.getByName("release")
+            } else {
+                signingConfigs.getByName("debug")
+            }
         }
     }
 }

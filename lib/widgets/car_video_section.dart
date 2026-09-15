@@ -7,7 +7,7 @@ import '../models/video.dart';
 import '../services/video_crawler.dart';
 import '../theme/app_theme.dart';
 
-/// The "تحلیل ویدیویی" block in the detail sheet.
+/// The "ویدیوها" block in the detail sheet.
 ///
 /// Searches Iranian video sites (Aparat) for Persian review/analysis videos
 /// of the model and lists them with poster, title, channel and duration.
@@ -82,7 +82,7 @@ class _CarVideoSectionState extends State<CarVideoSection> {
               ),
             ),
             const SizedBox(width: 8),
-            Text('تحلیل ویدیویی', style: AppText.h2.copyWith(fontSize: 15)),
+            Text('ویدیوها', style: AppText.h2.copyWith(fontSize: 15)),
             const SizedBox(width: 7),
             Text(
               'آپارات',

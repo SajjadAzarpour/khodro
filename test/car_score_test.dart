@@ -27,10 +27,22 @@ Car _car({
       'image': null,
     });
 
-int scoreOf(CarScore s, String axis) =>
-    s.axes.firstWhere((a) => a.label == axis).score;
+int scoreOf(CarScore s, String axis) => s.axis(axis).score;
 
 void main() {
+  group('ScoreLevel', () {
+    test('bands map 0–100 onto the four grades', () {
+      expect(ScoreLevel.of(15), ScoreLevel.weak);
+      expect(ScoreLevel.of(39), ScoreLevel.weak);
+      expect(ScoreLevel.of(45), ScoreLevel.fair);
+      expect(ScoreLevel.of(59), ScoreLevel.fair);
+      expect(ScoreLevel.of(65), ScoreLevel.good);
+      expect(ScoreLevel.of(74), ScoreLevel.good);
+      expect(ScoreLevel.of(80), ScoreLevel.excellent);
+      expect(ScoreLevel.of(95), ScoreLevel.excellent);
+    });
+  });
+
   group('CarScore', () {
     test('always yields the five axes in radar order', () {
       final s = CarScore.of(_car());
@@ -78,10 +90,52 @@ void main() {
       expect(scoreOf(CarScore.of(hatch), 'شهری'),
           greaterThan(scoreOf(CarScore.of(pickup), 'شهری')));
     });
+
+    group('evidence', () {
+      test('every axis carries a non-empty reason', () {
+        for (final a in CarScore.of(_car()).axes) {
+          expect(a.reason.trim(), isNotEmpty);
+        }
+      });
+
+      test('a keyword hit makes its axis data-backed', () {
+        final s = CarScore.of(
+            _car(body: BodyType.hatchback, description: 'خیلی کم‌مصرف و بهینه'));
+        expect(s.axis('اقتصاد').estimated, isFalse);
+        expect(s.axis('اقتصاد').reason, contains('کم‌مصرف'));
+      });
+
+      test('fuel type counts as evidence, body class alone does not', () {
+        final ev = CarScore.of(_car(fuel: Fuel.electric));
+        expect(ev.axis('اقتصاد').estimated, isFalse);
+        // قدرت of a plain petrol domestic sedan has no direct signal.
+        final plain = CarScore.of(_car());
+        expect(plain.axis('قدرت').estimated, isTrue);
+        expect(plain.axis('قدرت').reason, contains('بر اساس کلاس'));
+      });
+
+      test('evidenced axes are strongest-first and exclude estimates', () {
+        final s = CarScore.of(_car(
+          body: BodyType.suv,
+          description: 'مناسب آفرود؛ مصرف هم بالا',
+        ));
+        final e = s.evidenced;
+        expect(e.every((a) => !a.estimated), isTrue);
+        for (var i = 1; i < e.length; i++) {
+          expect(e[i - 1].score, greaterThanOrEqualTo(e[i].score));
+        }
+      });
+
+      test('weakest axis is the lowest score', () {
+        final s = CarScore.of(_car(body: BodyType.suv));
+        expect(s.weakest.score,
+            s.axes.map((a) => a.score).reduce((a, b) => a < b ? a : b));
+      });
+    });
   });
 
   group('CarScoreSection widget', () {
-    testWidgets('renders radar and all five score rows', (tester) async {
+    testWidgets('renders radar, levels and no raw numbers', (tester) async {
       await tester.pumpWidget(MaterialApp(
         home: Scaffold(
           body: SingleChildScrollView(
@@ -92,10 +146,49 @@ void main() {
       expect(find.text('کارنامه'), findsOneWidget);
       for (final label in CarScore.axisLabels) {
         // The radar labels are canvas-painted, so the only widget texts are
-        // the score-list rows.
+        // the grade-list rows.
         expect(find.text(label), findsOneWidget);
       }
+      // The honesty rule: the list shows qualitative grades, never the
+      // underlying 0–100 score as text.
+      final s = CarScore.of(_car(body: BodyType.crossover));
+      for (final a in s.axes) {
+        expect(find.text('${a.score}'), findsNothing);
+        expect(find.text(a.level.label), findsWidgets);
+      }
       expect(find.byType(CustomPaint), findsWidgets);
+    });
+
+    testWidgets('estimated axes are marked as برآورد', (tester) async {
+      await tester.pumpWidget(MaterialApp(
+        home: Scaffold(
+          body: SingleChildScrollView(
+            child: CarScoreSection(car: _car()),
+          ),
+        ),
+      ));
+      final s = CarScore.of(_car());
+      final estimated = s.axes.where((a) => a.estimated).length;
+      expect(estimated, greaterThan(0));
+      // Each estimated row prefixes its reason with the marker.
+      for (final a in s.axes.where((a) => a.estimated)) {
+        expect(
+          find.textContaining('برآورد', findRichText: true),
+          findsWidgets,
+          reason: 'estimated axis ${a.label} should be tagged',
+        );
+      }
+    });
+
+    testWidgets('shows the qualitative disclaimer', (tester) async {
+      await tester.pumpWidget(MaterialApp(
+        home: Scaffold(
+          body: SingleChildScrollView(
+            child: CarScoreSection(car: _car()),
+          ),
+        ),
+      ));
+      expect(find.textContaining('نتیجه آزمون عددی'), findsOneWidget);
     });
 
     testWidgets('fits landscape width without overflow', (tester) async {
@@ -107,7 +200,9 @@ void main() {
           body: Center(
             child: SizedBox(
               width: 780,
-              child: CarScoreSection(car: _car(body: BodyType.suv)),
+              child: SingleChildScrollView(
+                child: CarScoreSection(car: _car(body: BodyType.suv)),
+              ),
             ),
           ),
         ),
