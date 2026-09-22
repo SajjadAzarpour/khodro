@@ -92,7 +92,7 @@
     "brandRaw": "کرمان موتور/JAC",
     "body": "pickup",
     "bodyRaw": "پیکاپ دوکابین",
-    "market": "imported",
+    "market": "domestic",
     "statusRaw": "پیکاپ مونتاژی/عرضه‌شده در بازار ایران.",
     "fuel": "petrol",
     "description": "T6 برای کاربری باربری، سفر و مسیرهای خارج‌جاده‌ای طراحی شده است.",
@@ -358,6 +358,23 @@
     "image": "assets/images/cars/MG_5.jpg"
   },
   {
+    "id": "MVM_X22",
+    "name": "ام‌وی‌ام X22",
+    "brand": "MVM",
+    "brandRaw": "MVM؛ مدیران خودرو/چری",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور شهری کوچک بنزینی",
+    "market": "discontinued",
+    "statusRaw": "تولید و مونتاژ مدیران خودرو در ایران متوقف شده و X22 پرو جایگزین آن شده است.",
+    "fuel": "petrol",
+    "description": "X22 از کراس‌اوورهای شهری پرطرفدار مدیران خودرو بود و با ابعاد جمع‌وجور، هزینه نگهداری قابل‌قبول و عرضه گسترده در ایران شناخته می‌شود.",
+    "note": "نسخه‌های دنده‌ای و اتوماتیک و تیپ‌های مختلف از نظر امکانات تفاوت دارند.",
+    "sources": [
+      "https://car.ir/m171-mvm-x22"
+    ],
+    "image": "assets/images/cars/MVM_X22.jpg"
+  },
+  {
     "id": "MVM_X22_Pro",
     "name": "ام‌وی‌ام X22 پرو",
     "brand": "MVM",
@@ -376,6 +393,23 @@
     "image": "assets/images/cars/MVM_X22_Pro.jpg"
   },
   {
+    "id": "MVM_X33",
+    "name": "ام‌وی‌ام X33",
+    "brand": "MVM",
+    "brandRaw": "MVM؛ مدیران خودرو/چری",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور خانوادگی بنزینی",
+    "market": "discontinued",
+    "statusRaw": "تولید و مونتاژ مدیران خودرو در ایران متوقف شده و نسل‌های جدیدتر این خانواده عرضه شده‌اند.",
+    "fuel": "petrol",
+    "description": "X33 از نخستین کراس‌اوورهای پرتیراژ مدیران خودرو بود و نقش مهمی در شناساندن خودروهای این کلاس به بازار ایران داشت.",
+    "note": "نسل، فیس‌لیفت، موتور و گیربکس در نمونه‌های مختلف X33 یکسان نیست.",
+    "sources": [
+      "https://digimachinemag.com/review-of-mvm-x33-cross-and-a-look-at-the-generations-of-this-car-produced-in-the-country/"
+    ],
+    "image": "assets/images/cars/MVM_X33.jpg"
+  },
+  {
     "id": "MVM_X33_Cross",
     "name": "ام‌وی‌ام X33 کراس",
     "brand": "MVM",
@@ -392,6 +426,41 @@
       "https://car.ir/prices/mvm"
     ],
     "image": "assets/images/cars/MVM_X33_Cross.jpg"
+  },
+  {
+    "id": "MVM_X33S",
+    "name": "ام‌وی‌ام X33S",
+    "brand": "MVM",
+    "brandRaw": "MVM؛ مدیران خودرو/چری",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور خانوادگی بنزینی",
+    "market": "discontinued",
+    "statusRaw": "تولید و مونتاژ مدیران خودرو در ایران متوقف شده و نسل‌های جدیدتر این خانواده عرضه شده‌اند.",
+    "fuel": "petrol",
+    "description": "X33S نسخه فیس‌لیفت و به‌روزشده X33 بود که با ظاهر مدرن‌تر، امکانات بیشتر و حضور گسترده در بازار خانوادگی ایران شناخته شد.",
+    "note": "تیپ و سال تولید می‌تواند در موتور، گیربکس و امکانات رفاهی تفاوت ایجاد کند.",
+    "sources": [
+      "https://digimachinemag.com/review-of-mvm-x33-cross-and-a-look-at-the-generations-of-this-car-produced-in-the-country/"
+    ],
+    "image": "assets/images/cars/MVM_X33S.jpg"
+  },
+  {
+    "id": "MVM_X55",
+    "name": "ام‌وی‌ام X55",
+    "brand": "MVM",
+    "brandRaw": "MVM؛ مدیران خودرو، بر پایه محصولات چری",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت بنزینی",
+    "market": "discontinued",
+    "statusRaw": "تولید و عرضه داخلی مدیران خودرو متوقف شده و نسخه X55 Pro جایگزین آن شده است.",
+    "fuel": "petrol",
+    "description": "X55 معمولی نخستین نسل این کراس‌اوور ام‌وی‌ام در ایران بود و پیش از X55 Pro عرضه شد.",
+    "note": "تیپ‌های اکسلنت و اکسلنت اسپرت از نظر جزئیات ظاهری تفاوت دارند.",
+    "sources": [
+      "https://car.ir/766-mvm-x55-excellent-sport",
+      "https://car.ir/807-mvm-x55-pro"
+    ],
+    "image": "assets/images/cars/MVM_X55.jpg"
   },
   {
     "id": "MVM_X55_Pro",
@@ -900,6 +969,23 @@
     "image": "assets/images/cars/BAIC_BJ40.jpg"
   },
   {
+    "id": "BAIC_X25",
+    "name": "بایک X25",
+    "brand": "BAIC",
+    "brandRaw": "بایک/دیار خودرو",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور شهری کوچک بنزینی",
+    "market": "discontinued",
+    "statusRaw": "مونتاژ و عرضه محدود دیار خودرو در ایران متوقف شده و نمونه‌های کارکرده آن در بازار دیده می‌شوند.",
+    "fuel": "petrol",
+    "description": "بایک X25 کراس‌اوور کوچک و اقتصادی دیار خودرو بود که در تیپ‌های دنده‌ای و اتوماتیک عرضه شد.",
+    "note": "تعداد محدود عرضه و وضعیت تأمین قطعات، بررسی نمونه کارکرده را مهم می‌کند.",
+    "sources": [
+      "https://saten.ir/167325/%D9%85%D9%88%D9%86%D8%AA%D8%A7%DA%98-%DB%8C%DA%A9-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%DB%8C-%DA%86%DB%8C%D9%86%DB%8C-%D8%A8%D8%A7%DB%8C%DA%A9-x25-%D8%AF%D8%B1-%DA%AF%D9%84%D9%BE%D8%A7%DB%8C%DA%AF%D8%A7%D9%86/"
+    ],
+    "image": "assets/images/cars/BAIC_X25.jpg"
+  },
+  {
     "id": "BAIC_X55",
     "name": "بایک X55",
     "brand": "BAIC",
@@ -915,6 +1001,40 @@
       "https://car.ir/prices"
     ],
     "image": "assets/images/cars/BAIC_X55.jpg"
+  },
+  {
+    "id": "BAIC_Sabrina",
+    "name": "بایک سابرینا",
+    "brand": "BAIC",
+    "brandRaw": "بایک/دیار خودرو",
+    "body": "hatchback",
+    "bodyRaw": "هاچ‌بک شهری بنزینی",
+    "market": "discontinued",
+    "statusRaw": "مونتاژ و عرضه محدود دیار خودرو در ایران متوقف شده و نمونه‌های کارکرده آن در بازار حضور دارند.",
+    "fuel": "petrol",
+    "description": "سابرینا هاچ‌بک کوچک بایک بود که در دوره فعالیت دیار خودرو در ایران عرضه و با ابعاد شهری شناخته شد.",
+    "note": "تولید محدود و سن بالای خودرو باعث می‌شود وضعیت فنی و قطعات اهمیت زیادی داشته باشد.",
+    "sources": [
+      "https://saten.ir/167325/%D9%85%D9%88%D9%86%D8%AA%D8%A7%DA%98-%DB%8C%DA%A9-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%DB%8C-%DA%86%DB%8C%D9%86%DB%8C-%D8%A8%D8%A7%DB%8C%DA%A9-x25-%D8%AF%D8%B1-%DA%AF%D9%84%D9%BE%D8%A7%DB%8C%DA%AF%D8%A7%D9%86/"
+    ],
+    "image": "assets/images/cars/BAIC_Sabrina.jpg"
+  },
+  {
+    "id": "BAIC_Senova",
+    "name": "بایک سنوا",
+    "brand": "BAIC",
+    "brandRaw": "بایک/دیار خودرو",
+    "body": "sedan",
+    "bodyRaw": "سدان متوسط بنزینی",
+    "market": "imported",
+    "statusRaw": "واردات و عرضه محدود توسط دیار خودرو در ایران انجام شد و اکنون در بازار کارکرده دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "سنوا سدان متوسط بایک بود که به‌صورت محدود از مسیر دیار خودرو در بازار ایران عرضه شد و تولید داخلی پایدار نداشت.",
+    "note": "این مدل از نظر تولید و خدمات پس از فروش، پوشش بسیار محدودتری از خودروهای پرتعداد بازار دارد.",
+    "sources": [
+      "https://www.diarauto.ir/"
+    ],
+    "image": "assets/images/cars/BAIC_Senova.jpg"
   },
   {
     "id": "Pars_Khodro_Brilliance_H220",
@@ -1008,7 +1128,7 @@
     "brandRaw": "Besturn/گروه بهمن",
     "body": "sedan",
     "bodyRaw": "سدان کامپکت",
-    "market": "imported",
+    "market": "domestic",
     "statusRaw": "مونتاژ/عرضه محدود و اکنون عمدتاً در بازار کارکرده.",
     "fuel": "petrol",
     "description": "B30 یک سدان خانوادگی اقتصادی از محصولات قدیمی‌تر گروه بهمن بود.",
@@ -1176,6 +1296,23 @@
     "image": "assets/images/cars/Bahman_Respect_2.jpg"
   },
   {
+    "id": "Bahman_Respect",
+    "name": "بهمن ریسپکت",
+    "brand": "Bahman",
+    "brandRaw": "گروه بهمن",
+    "body": "sedan",
+    "bodyRaw": "سدان متوسط بنزینی",
+    "market": "discontinued",
+    "statusRaw": "تولید و عرضه گروه بهمن در ایران متوقف شده و نسخه ریسپکت ۲ جایگزین آن شده است.",
+    "fuel": "petrol",
+    "description": "ریسپکت نخستین سدان مدرن گروه بهمن در این خانواده بود و با موتور توربو، کابین جادار و تجهیزات رفاهی مناسب عرضه شد.",
+    "note": "ریسپکت و ریسپکت ۲ از نظر طراحی، پیشرانه و امکانات تفاوت دارند.",
+    "sources": [
+      "https://car.ir/bahman"
+    ],
+    "image": "assets/images/cars/Bahman_Respect.jpg"
+  },
+  {
     "id": "Bahman_Fidelity_Elite",
     "name": "بهمن فیدلیتی الیت",
     "brand": "Bahman",
@@ -1246,6 +1383,42 @@
     "image": "assets/images/cars/Bahman_Capra_U.jpg"
   },
   {
+    "id": "Borgward_BX5",
+    "name": "بورگوارد BX5",
+    "brand": "Borgward",
+    "brandRaw": "Borgward؛ کیان موتور وارنا",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت بنزینی",
+    "market": "discontinued",
+    "statusRaw": "واردات و عرضه محدود توسط کیان موتور وارنا متوقف شده و نمونه‌های کارکرده در بازار دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "BX5 یکی از دو کراس‌اوور بورگوارد بود که در ایران به‌صورت رسمی معرفی و عرضه شد.",
+    "note": "این خودرو وارداتی بود و با خودروهای تولید داخل تفاوت دارد.",
+    "sources": [
+      "https://www.1car.ir/ns-12506",
+      "https://ilia.co/"
+    ],
+    "image": "assets/images/cars/Borgward_BX5.jpg"
+  },
+  {
+    "id": "Borgward_BX7",
+    "name": "بورگوارد BX7",
+    "brand": "Borgward",
+    "brandRaw": "Borgward؛ کیان موتور وارنا",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند متوسط بنزینی",
+    "market": "discontinued",
+    "statusRaw": "واردات و عرضه محدود توسط کیان موتور وارنا متوقف شده و نمونه‌های کارکرده در بازار وجود دارد.",
+    "fuel": "petrol",
+    "description": "BX7 شاسی‌بلند بزرگ‌تر بورگوارد با کابین چندنفره و تجهیزات رفاهی بالاتر بود.",
+    "note": "بورگوارد BX7 در ایران به‌صورت وارداتی عرضه شد و تولید داخلی پایدار نداشت.",
+    "sources": [
+      "https://www.1car.ir/ns-12506",
+      "https://ilia.co/"
+    ],
+    "image": "assets/images/cars/Borgward_BX7.jpg"
+  },
+  {
     "id": "Beijing_X7",
     "name": "بیجینگ X7",
     "brand": "Beijing؛ برند گروه BAIC",
@@ -1261,6 +1434,58 @@
       "https://car.ir/prices"
     ],
     "image": "assets/images/cars/Beijing_X7.jpg"
+  },
+  {
+    "id": "Bisu_T3",
+    "name": "بیسو T3",
+    "brand": "Bisu",
+    "brandRaw": "بیسو/سیف خودرو",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور شهری بنزینی",
+    "market": "discontinued",
+    "statusRaw": "مونتاژ و عرضه محدود سیف خودرو در ایران متوقف شده و در بازار کارکرده حضور دارد.",
+    "fuel": "petrol",
+    "description": "بیسو T3 کراس‌اوور کوچک سیف خودرو بود که با موتور توربو و امکانات شهری در تیراژ محدود عرضه شد.",
+    "note": "توقف عرضه و محدودیت قطعات باعث می‌شود سابقه نگهداری نمونه‌های موجود مهم باشد.",
+    "sources": [
+      "https://www.seifkhodro.com/"
+    ],
+    "image": "assets/images/cars/Bisu_T3.jpg"
+  },
+  {
+    "id": "Bisu_T5",
+    "name": "بیسو T5",
+    "brand": "Bisu",
+    "brandRaw": "بیسو/سیف خودرو",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور خانوادگی بنزینی",
+    "market": "discontinued",
+    "statusRaw": "مونتاژ و عرضه محدود سیف خودرو در ایران متوقف شده و در بازار کارکرده حضور دارد.",
+    "fuel": "petrol",
+    "description": "بیسو T5 کراس‌اوور بزرگ‌تر این خانواده بود که با کابین جادار و تجهیزات بیشتر در ایران عرضه شد.",
+    "note": "تیپ، موتور توربو و وضعیت خدمات پس از فروش بین نمونه‌ها تفاوت ایجاد می‌کند.",
+    "sources": [
+      "https://www.seifkhodro.com/"
+    ],
+    "image": "assets/images/cars/Bisu_T5.jpg"
+  },
+  {
+    "id": "Buick_Iran",
+    "name": "بیوک ایران",
+    "brand": "Buick",
+    "brandRaw": "Buick؛ جنرال موتورز ایران/پارس‌خودرو",
+    "body": "sedan",
+    "bodyRaw": "سدان لوکس کلاسیک بنزینی",
+    "market": "discontinued",
+    "statusRaw": "تولید و مونتاژ تاریخی پارس‌خودرو متوقف شده و نمونه‌های قدیمی آن در بازار کلاسیک دیده می‌شوند.",
+    "fuel": "petrol",
+    "description": "بیوک ایران نام بازار ایران برای یکی از سدان‌های تولیدشده در دوره جنرال موتورز ایران بود.",
+    "note": "نمونه‌های مختلف از نظر اتاق و موتور تفاوت دارند.",
+    "sources": [
+      "https://www.sarpoosh.com/car-news/car-terms/pars-khodro-company970323.html",
+      "https://en.wikipedia.org/wiki/Pars_Khodro"
+    ],
+    "image": "assets/images/cars/Buick_Iran.jpg"
   },
   {
     "id": "BMW_3_Series",
@@ -1450,6 +1675,25 @@
     "image": "assets/images/cars/Renault_Tondar_Pickup.jpg"
   },
   {
+    "id": "Toyota_CHR",
+    "name": "تویوتا C-HR",
+    "brand": "Toyota",
+    "brandRaw": "Toyota؛ وارداتی",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت بنزینی",
+    "market": "imported",
+    "statusRaw": "وارداتی و حاضر در بازار ایران؛ نسل‌های بنزینی و هیبریدی آن در دوره‌های مختلف عرضه شده‌اند.",
+    "fuel": "petrol",
+    "description": "C-HR کراس‌اووری جمع‌وجور با طراحی کوپه‌مانند و حضور شناخته‌شده در بازار وارداتی ایران است.",
+    "note": "نسخه‌های توربو، هیبریدی و پلاگین‌هیبریدی از نظر قوای محرکه و تجهیزات یکسان نیستند.",
+    "sources": [
+      "https://car.ir/toyota",
+      "https://car.ir/661-toyota-c-hr-hybrid",
+      "https://car.ir/1092-toyota-c-hr-phev"
+    ],
+    "image": "assets/images/cars/Toyota_CHR.jpg"
+  },
+  {
     "id": "Toyota_RAV4",
     "name": "تویوتا RAV4",
     "brand": "Toyota",
@@ -1465,6 +1709,24 @@
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
     "image": "assets/images/cars/Toyota_RAV4.jpg"
+  },
+  {
+    "id": "Toyota_Arion",
+    "name": "تویوتا آریون",
+    "brand": "Toyota",
+    "brandRaw": "Toyota؛ وارداتی",
+    "body": "sedan",
+    "bodyRaw": "سدان بزرگ بنزینی",
+    "market": "discontinued",
+    "statusRaw": "وارداتی قدیمی و حاضر در بازار کارکرده؛ عرضه آن متوقف شده است.",
+    "fuel": "petrol",
+    "description": "آریون سدان قدرتمند و بزرگ تویوتا بود که در تعداد محدود وارد ایران شد و به موتور V6 و سواری نرم شناخته می‌شود.",
+    "note": "نسل و تیپ خودرو روی حجم موتور، امکانات و قیمت نمونه‌های موجود اثر دارد.",
+    "sources": [
+      "https://car.ir/toyota",
+      "https://car.ir/prices/toyota"
+    ],
+    "image": "assets/images/cars/Toyota_Arion.jpg"
   },
   {
     "id": "Toyota_Fortuner",
@@ -1567,6 +1829,24 @@
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
     "image": "assets/images/cars/Toyota_Hilux.jpg"
+  },
+  {
+    "id": "Toyota_Prius",
+    "name": "تویوتا پریوس",
+    "brand": "Toyota",
+    "brandRaw": "Toyota؛ وارداتی",
+    "body": "hatchback",
+    "bodyRaw": "هاچ‌بک لیفت‌بک هیبریدی",
+    "market": "imported",
+    "statusRaw": "وارداتی و حاضر در بازار ایران؛ نمونه‌های کارکرده آن در بازار خودروهای کم‌مصرف شناخته‌شده‌اند.",
+    "fuel": "hybrid",
+    "description": "پریوس یکی از شناخته‌شده‌ترین خودروهای هیبریدی تویوتا است و به مصرف سوخت پایین و دوام سامانه بنزینی-برقی شهرت دارد.",
+    "note": "نسل، باتری و سطح تجهیزات نمونه‌های واردشده روی هزینه نگهداری و ارزش خودرو اثر می‌گذارد.",
+    "sources": [
+      "https://car.ir/toyota",
+      "https://car.ir/prices/toyota"
+    ],
+    "image": "assets/images/cars/Toyota_Prius.jpg"
   },
   {
     "id": "Toyota_Corolla",
@@ -1782,7 +2062,7 @@
     "brandRaw": "JAC",
     "body": "crossover",
     "bodyRaw": "کراس‌اوور کامپکت",
-    "market": "imported",
+    "market": "domestic",
     "statusRaw": "از خودروهای شناخته‌شده مونتاژی بازار ایران است.",
     "fuel": "petrol",
     "description": "S5 یک کراس‌اوور خانوادگی با سابقه حضور طولانی در ایران و فضای مناسب برای استفاده شهری و سفر است.",
@@ -1791,6 +2071,24 @@
       "https://car.ir/prices"
     ],
     "image": "assets/images/cars/JAC_S5.jpg"
+  },
+  {
+    "id": "Geely_GC6",
+    "name": "جیلی GC6",
+    "brand": "Geely",
+    "brandRaw": "Geely؛ خودروسازان بم/کرمان موتور",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت بنزینی",
+    "market": "discontinued",
+    "statusRaw": "تولید و عرضه توسط خودروسازان بم در ایران متوقف شده و نمونه‌های کارکرده در بازار حضور دارند.",
+    "fuel": "petrol",
+    "description": "GC6 سدان اقتصادی جیلی بود که در دو نسخه الیت و اکسلنت در بازار ایران عرضه شد.",
+    "note": "تجهیزات و ظاهر نسخه الیت و اکسلنت تفاوت‌هایی دارند.",
+    "sources": [
+      "https://car.ir/119-geely-gc6-automatic",
+      "https://car.ir/kermanmotor-kmc"
+    ],
+    "image": "assets/images/cars/Geely_GC6.jpg"
   },
   {
     "id": "Geely_Azkarra",
@@ -1816,7 +2114,7 @@
     "brandRaw": "Geely",
     "body": "sedan",
     "bodyRaw": "سدان کامپکت/متوسط",
-    "market": "imported",
+    "market": "both",
     "statusRaw": "از مدل‌های وارداتی یا مونتاژی شناخته‌شده بازار ایران است.",
     "fuel": "petrol",
     "description": "Emgrand یک سدان خانوادگی با فضای مناسب، هزینه استفاده متعادل و طراحی به‌روز در نسل‌های جدید است.",
@@ -1842,6 +2140,94 @@
       "https://car.ir/prices"
     ],
     "image": "assets/images/cars/Geely_Coolray.jpg"
+  },
+  {
+    "id": "Jinbei_Haise_H2L",
+    "name": "جینبی هایس H2L",
+    "brand": "Jinbei",
+    "brandRaw": "Jinbei؛ پارس‌خودرو",
+    "body": "van",
+    "bodyRaw": "ون تجاری بنزینی",
+    "market": "imported",
+    "statusRaw": "واردات و عرضه محدود توسط پارس‌خودرو برای کاربری مسافری و آمبولانس انجام شده است.",
+    "fuel": "petrol",
+    "description": "هایس H2L یک ون تجاری چینی از خانواده جینبی بود که در تعداد محدود وارد بازار ایران شد و بیشتر در کاربری‌های حمل‌ونقل عمومی و خدماتی دیده می‌شود.",
+    "note": "این مدل در دسته خودروهای تجاری قرار می‌گیرد و نسخه‌های کاربری آن ممکن است تجهیزات متفاوتی داشته باشند.",
+    "sources": [
+      "https://safesanat.ir/%D9%85%D8%B4%D8%AA%D8%B1%DB%8C%D8%A7%D9%86-%D9%85%D8%A7/",
+      "https://padidehkhodro.com/wp-content/uploads/2024/08/Owner-Sahand-1402-11-4.pdf"
+    ],
+    "image": "assets/images/cars/Jinbei_Haise_H2L.jpg"
+  },
+  {
+    "id": "Jeep_Ahoo",
+    "name": "جیپ آهو",
+    "brand": "Jeep",
+    "brandRaw": "Jeep؛ پارس‌خودرو",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند کلاسیک بنزینی",
+    "market": "discontinued",
+    "statusRaw": "تولید و مونتاژ تاریخی پارس‌خودرو متوقف شده و نمونه‌های کلاسیک آن در بازار کلکسیونی دیده می‌شوند.",
+    "fuel": "petrol",
+    "description": "آهو از خودروهای قدیمی پارس‌خودرو و یکی از محصولات شناخته‌شده دوره جیپ ایران بود.",
+    "note": "مشخصات نمونه‌ها با توجه به سال ساخت و موتور نصب‌شده متفاوت است.",
+    "sources": [
+      "https://www.sarpoosh.com/car-news/car-terms/pars-khodro-company970323.html"
+    ],
+    "image": "assets/images/cars/Jeep_Ahoo.jpg"
+  },
+  {
+    "id": "Jeep_Tosan",
+    "name": "جیپ توسن",
+    "brand": "Jeep",
+    "brandRaw": "Jeep؛ پارس‌خودرو",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند کلاسیک بنزینی",
+    "market": "discontinued",
+    "statusRaw": "تولید و مونتاژ تاریخی پارس‌خودرو متوقف شده و نمونه‌های توسن در بازار کلاسیک و آفرودی دیده می‌شوند.",
+    "fuel": "petrol",
+    "description": "توسن از خودروهای دو دیفرانسیل قدیمی پارس‌خودرو بود و نسخه‌های نظامی و کاربری متفاوتی از آن در دوره جنگ و سال‌های پس از آن استفاده شد.",
+    "note": "نسخه‌های توپ‌دار و فرماندهی در اصل گونه‌های کاربری توسن هستند و مشخصاتشان با نمونه‌های عادی یکسان نیست.",
+    "sources": [
+      "https://akharinkhodro.ir/history/parskhodro-history/",
+      "https://www.kianbattery.com/wp-content/uploads/2024/06/Sahand-Car-owners-manual1.pdf"
+    ],
+    "image": "assets/images/cars/Jeep_Tosan.jpg"
+  },
+  {
+    "id": "Jeep_Shahbaz",
+    "name": "جیپ شهباز",
+    "brand": "Jeep",
+    "brandRaw": "Jeep؛ پارس‌خودرو",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند کلاسیک بنزینی",
+    "market": "discontinued",
+    "statusRaw": "تولید و مونتاژ تاریخی پارس‌خودرو متوقف شده و نمونه‌های شهباز در بازار کلاسیک ایران دیده می‌شوند.",
+    "fuel": "petrol",
+    "description": "شهباز یکی از مدل‌های قدیمی جیپ ایران بود که در دوره فعالیت پارس‌خودرو برای استفاده شهری و بیابانی عرضه می‌شد.",
+    "note": "مشخصات خودرو بر اساس سال ساخت و نوع موتور می‌تواند متفاوت باشد.",
+    "sources": [
+      "https://www.sarpoosh.com/car-news/car-terms/pars-khodro-company970323.html",
+      "https://akharinkhodro.ir/history/parskhodro-history/"
+    ],
+    "image": "assets/images/cars/Jeep_Shahbaz.jpg"
+  },
+  {
+    "id": "Jeep_Sahra",
+    "name": "جیپ صحرا",
+    "brand": "Jeep",
+    "brandRaw": "Jeep؛ پارس‌خودرو",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند دو دیفرانسیل بنزینی",
+    "market": "discontinued",
+    "statusRaw": "تولید و مونتاژ پارس‌خودرو متوقف شده و نمونه‌های کارکرده و آفرودی در بازار وجود دارند.",
+    "fuel": "petrol",
+    "description": "صحرا از جیپ‌های مونتاژی قدیمی ایران بود که با موتور میتسوبیشی نیز عرضه شد.",
+    "note": "این رکورد مربوط به خانواده جیپ صحراست و با جیپ آهو یکسان نیست.",
+    "sources": [
+      "https://www.sarpoosh.com/car-news/car-terms/pars-khodro-company970323.html"
+    ],
+    "image": "assets/images/cars/Jeep_Sahra.jpg"
   },
   {
     "id": "Dongfeng_H30_Cross",
@@ -1963,6 +2349,76 @@
     "image": "assets/images/cars/Dayun_Y7.jpg"
   },
   {
+    "id": "Daewoo_Espero",
+    "name": "دوو اسپرو",
+    "brand": "Daewoo",
+    "brandRaw": "Daewoo؛ کرمان‌موتور",
+    "body": "sedan",
+    "bodyRaw": "سدان متوسط بنزینی",
+    "market": "discontinued",
+    "statusRaw": "وارداتی و عرضه‌شده توسط کرمان‌موتور در دهه‌های گذشته؛ عرضه آن متوقف شده و در بازار کارکرده حضور دارد.",
+    "fuel": "petrol",
+    "description": "اسپرو یکی از سدان‌های قدیمی و شناخته‌شده دوو در ایران بود و پیش از تمرکز کرمان‌موتور بر تولید محصولات دیگر، در بازار کشور عرضه شد.",
+    "note": "مشخصات نمونه‌های موجود با توجه به سال ساخت، پیشرانه و سطح تجهیزات متفاوت است.",
+    "sources": [
+      "https://akharinkhodro.ir/history/kermanmotor-history/",
+      "https://www.sarpoosh.com/car-news/car-terms/kermanmotor-company970323.html"
+    ],
+    "image": "assets/images/cars/Daewoo_Espero.jpg"
+  },
+  {
+    "id": "Daewoo_Racer",
+    "name": "دوو ریسر",
+    "brand": "Daewoo",
+    "brandRaw": "Daewoo؛ کرمان‌موتور",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت بنزینی",
+    "market": "discontinued",
+    "statusRaw": "وارداتی و عرضه‌شده توسط کرمان‌موتور در دوره فعالیت دوو؛ عرضه آن متوقف شده و نمونه‌های کارکرده در بازار دیده می‌شوند.",
+    "fuel": "petrol",
+    "description": "ریسر از نخستین محصولات دوو در بازار ایران بود و پیش از تولید گسترده‌تر محصولات این برند، به‌عنوان یک سدان کامپکت شناخته می‌شد.",
+    "note": "نمونه‌های موجود بر اساس سال ساخت و نوع موتور تفاوت دارند و برخی خودروها به‌صورت وارداتی عرضه شده‌اند.",
+    "sources": [
+      "https://akharinkhodro.ir/history/kermanmotor-history/",
+      "https://www.sarpoosh.com/car-news/car-terms/kermanmotor-company970323.html"
+    ],
+    "image": "assets/images/cars/Daewoo_Racer.jpg"
+  },
+  {
+    "id": "Daewoo_Cielo",
+    "name": "دوو سیلو",
+    "brand": "Daewoo",
+    "brandRaw": "دوو/کرمان‌موتور",
+    "body": "sedan",
+    "bodyRaw": "سدان کوچک بنزینی",
+    "market": "discontinued",
+    "statusRaw": "تولید و مونتاژ کرمان‌موتور در ایران متوقف شده و در بازار کارکرده دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "دوو سیلو از سدان‌های محبوب دهه‌های گذشته ایران بود و به هزینه نگهداری قابل‌قبول، سواری ساده و فراوانی نسبی قطعات شناخته می‌شود.",
+    "note": "سال تولید و سلامت فنی هر نمونه روی ارزش و تجربه رانندگی اثر زیادی دارد.",
+    "sources": [
+      "https://akharinkhodro.ir/history/kermanmotor-history/"
+    ],
+    "image": "assets/images/cars/Daewoo_Cielo.jpg"
+  },
+  {
+    "id": "Daewoo_Matiz",
+    "name": "دوو ماتیز",
+    "brand": "Daewoo",
+    "brandRaw": "دوو/کرمان‌موتور",
+    "body": "hatchback",
+    "bodyRaw": "هاچ‌بک شهری بنزینی",
+    "market": "discontinued",
+    "statusRaw": "تولید و مونتاژ کرمان‌موتور در ایران متوقف شده و در بازار کارکرده حضور دارد.",
+    "fuel": "petrol",
+    "description": "ماتیز هاچ‌بک کوچک شهری دوو بود که به ابعاد جمع‌وجور، مصرف مناسب و قابلیت استفاده آسان در شهرهای شلوغ شناخته می‌شد.",
+    "note": "نمونه‌های موجود معمولاً قدیمی‌اند و بررسی دقیق بدنه، موتور و قطعات مصرفی ضروری است.",
+    "sources": [
+      "https://akharinkhodro.ir/history/kermanmotor-history/"
+    ],
+    "image": "assets/images/cars/Daewoo_Matiz.jpg"
+  },
+  {
     "id": "Renault_PK",
     "name": "رنو PK",
     "brand": "Renault",
@@ -2031,6 +2487,23 @@
     "image": "assets/images/cars/Renault_Tondar_90.jpg"
   },
   {
+    "id": "Renault_Duster",
+    "name": "رنو داستر",
+    "brand": "Renault",
+    "brandRaw": "Renault؛ نگین خودرو/پارس‌خودرو",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور دو دیفرانسیل بنزینی",
+    "market": "discontinued",
+    "statusRaw": "واردات و عرضه رسمی در ایران متوقف شده و نمونه‌های کارکرده در بازار حضور دارند.",
+    "fuel": "petrol",
+    "description": "داستر کراس‌اووری ساده و کم‌هزینه با نسخه‌های تک‌دیفرانسیل و دو دیفرانسیل بود.",
+    "note": "مدل و تیپ خودرو روی نوع انتقال نیرو و سطح تجهیزات اثر می‌گذارد.",
+    "sources": [
+      "https://car.ir/renault"
+    ],
+    "image": "assets/images/cars/Renault_Duster.jpg"
+  },
+  {
     "id": "Renault_Sandero",
     "name": "رنو ساندرو",
     "brand": "Renault",
@@ -2047,6 +2520,23 @@
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
     "image": "assets/images/cars/Renault_Sandero.jpg"
+  },
+  {
+    "id": "Renault_Sepand",
+    "name": "رنو سپند",
+    "brand": "Renault",
+    "brandRaw": "رنو/پارس‌خودرو",
+    "body": "hatchback",
+    "bodyRaw": "هاچ‌بک شهری بنزینی",
+    "market": "discontinued",
+    "statusRaw": "تولید متوقف شده و از مدل‌های تاریخی تولید داخل پارس‌خودرو است.",
+    "fuel": "petrol",
+    "description": "سپند نام نسخه ایرانی رنو ۵ در سال‌های ابتدایی فعالیت پارس‌خودرو بود و یکی از هاچ‌بک‌های خاطره‌انگیز و مهم تاریخ خودروسازی ایران به‌شمار می‌رود.",
+    "note": "نمونه‌های قدیمی از نظر موتور، تزئینات و وضعیت فنی اختلاف زیادی دارند.",
+    "sources": [
+      "https://akharinkhodro.ir/history/parskhodro-history/"
+    ],
+    "image": "assets/images/cars/Renault_Sepand.jpg"
   },
   {
     "id": "Renault_Megane",
@@ -2115,6 +2605,41 @@
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
     "image": "assets/images/cars/Renault_Captur.jpg"
+  },
+  {
+    "id": "Renault_21",
+    "name": "رنو ۲۱",
+    "brand": "Renault",
+    "brandRaw": "Renault؛ سایپا",
+    "body": "sedan",
+    "bodyRaw": "سدان خانوادگی بنزینی",
+    "market": "discontinued",
+    "statusRaw": "تولید و مونتاژ سایپا در ایران متوقف شده و نمونه‌های کارکرده در بازار حضور دارند.",
+    "fuel": "petrol",
+    "description": "رنو ۲۱ از سدان‌های قدیمی و شناخته‌شده مونتاژی سایپا در دهه‌های گذشته بود.",
+    "note": "نسخه‌های مختلف با موتور و تجهیزات متفاوت در بازار ایران عرضه شدند.",
+    "sources": [
+      "https://car.ir/renault",
+      "https://en.wikipedia.org/wiki/Renault_Pars"
+    ],
+    "image": "assets/images/cars/Renault_21.jpg"
+  },
+  {
+    "id": "Rigan_Coupa_T210",
+    "name": "ریگان کوپا T210",
+    "brand": "Rigan",
+    "brandRaw": "ریگان/زوتی",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور خانوادگی بنزینی",
+    "market": "discontinued",
+    "statusRaw": "مونتاژ و عرضه ریگان خودرو در ایران متوقف شده و در بازار کارکرده حضور دارد.",
+    "fuel": "petrol",
+    "description": "کوپا T210 نسخه ایرانی زوتی T600 کوپه بود که با موتور توربو، طراحی کوپه و امکانات رفاهی زیاد عرضه شد.",
+    "note": "تأمین قطعات و سابقه سرویس در نمونه‌های کارکرده اهمیت ویژه‌ای دارد.",
+    "sources": [
+      "https://www.khodrobank.com/testdrive/9688/"
+    ],
+    "image": "assets/images/cars/Rigan_Coupa_T210.jpg"
   },
   {
     "id": "Zamyad_Z24",
@@ -2240,6 +2765,125 @@
     "image": "assets/images/cars/Zotye_DL5.jpg"
   },
   {
+    "id": "SsangYong_Actyon",
+    "name": "سانگ‌یانگ اکتیون",
+    "brand": "SsangYong",
+    "brandRaw": "SsangYong؛ رامک خودرو",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند کامپکت بنزینی",
+    "market": "discontinued",
+    "statusRaw": "واردات و عرضه توسط رامک خودرو متوقف شده و نمونه‌های کارکرده در بازار ایران حضور دارند.",
+    "fuel": "petrol",
+    "description": "اکتیون با طراحی متفاوت و قوای محرکه دو دیفرانسیل یکی از محصولات شناخته‌شده سانگ‌یانگ در ایران بود.",
+    "note": "نسخه SUV اکتیون با اکتیون اسپرت وانت تفاوت دارد.",
+    "sources": [
+      "https://car.ir/ssang-yong"
+    ],
+    "image": "assets/images/cars/SsangYong_Actyon.jpg"
+  },
+  {
+    "id": "SsangYong_Tivoli",
+    "name": "سانگ‌یانگ تیوولی",
+    "brand": "SsangYong",
+    "brandRaw": "SsangYong؛ رامک خودرو",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور شهری کامپکت بنزینی",
+    "market": "discontinued",
+    "statusRaw": "واردات و عرضه توسط رامک خودرو متوقف شده و نمونه‌های کارکرده آن در بازار ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "تیوولی کراس‌اوور شهری محبوب سانگ‌یانگ با ابعاد جمع‌وجور و مصرف مناسب‌تر از شاسی‌بلندهای بزرگ این برند بود.",
+    "note": "نسخه‌های فیس‌لیفت و XLV از نظر بدنه و تجهیزات متفاوت‌اند.",
+    "sources": [
+      "https://car.ir/ssang-yong"
+    ],
+    "image": "assets/images/cars/SsangYong_Tivoli.jpg"
+  },
+  {
+    "id": "SsangYong_Rexton",
+    "name": "سانگ‌یانگ رکستون",
+    "brand": "SsangYong",
+    "brandRaw": "SsangYong؛ رامک خودرو",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند بزرگ دو دیفرانسیل بنزینی",
+    "market": "discontinued",
+    "statusRaw": "واردات و عرضه نسل‌های مختلف در ایران متوقف شده و نمونه‌های کارکرده در بازار وجود دارد.",
+    "fuel": "petrol",
+    "description": "رکستون شاسی‌بلند بزرگ و توانمند سانگ‌یانگ است که با نام Rexton G4 نیز در ایران عرضه شد.",
+    "note": "سال ساخت و نسل خودرو روی موتور، گیربکس و سطح امکانات اثر می‌گذارد.",
+    "sources": [
+      "https://car.ir/ssang-yong"
+    ],
+    "image": "assets/images/cars/SsangYong_Rexton.jpg"
+  },
+  {
+    "id": "SsangYong_Musso",
+    "name": "سانگ‌یانگ موسو",
+    "brand": "SsangYong",
+    "brandRaw": "SsangYong؛ مرتب خودرو",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند دو دیفرانسیل بنزینی",
+    "market": "discontinued",
+    "statusRaw": "مونتاژ و عرضه توسط شرکت مرتب خودرو در ایران متوقف شده و نمونه‌های کارکرده در بازار حضور دارند.",
+    "fuel": "petrol",
+    "description": "موسو از نخستین شاسی‌بلندهای سانگ‌یانگ بود که در ایران به‌صورت مونتاژی شناخته شد.",
+    "note": "موتور، گیربکس و تجهیزات نسخه‌های مختلف موسو با یکدیگر تفاوت دارند.",
+    "sources": [
+      "https://car.ir/ssang-yong"
+    ],
+    "image": "assets/images/cars/SsangYong_Musso.jpg"
+  },
+  {
+    "id": "SsangYong_Chairman",
+    "name": "سانگ‌یانگ چیرمن",
+    "brand": "SsangYong",
+    "brandRaw": "SsangYong؛ مرتب خودرو",
+    "body": "sedan",
+    "bodyRaw": "سدان لوکس بنزینی",
+    "market": "discontinued",
+    "statusRaw": "عرضه و مونتاژ محدود توسط مرتب خودرو متوقف شده و نمونه‌های کارکرده در بازار دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "چیرمن سدان لوکس سانگ‌یانگ و یکی از محصولات خاص مونتاژشده در ایران بود.",
+    "note": "این مدل با خودروهای شاسی‌بلند سانگ‌یانگ تفاوت اساسی دارد.",
+    "sources": [
+      "https://car.ir/ssang-yong"
+    ],
+    "image": "assets/images/cars/SsangYong_Chairman.jpg"
+  },
+  {
+    "id": "SsangYong_Kyron",
+    "name": "سانگ‌یانگ کایرون",
+    "brand": "SsangYong",
+    "brandRaw": "SsangYong؛ رامک خودرو",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند متوسط بنزینی",
+    "market": "discontinued",
+    "statusRaw": "واردات و عرضه آن در ایران متوقف شده و نمونه‌های کارکرده در بازار موجود است.",
+    "fuel": "petrol",
+    "description": "کایرون شاسی‌بلند خانوادگی سانگ‌یانگ با قابلیت دو دیفرانسیل بود.",
+    "note": "نسخه‌های موتور و گیربکس آن در بازار ایران یکسان نیستند.",
+    "sources": [
+      "https://car.ir/ssang-yong"
+    ],
+    "image": "assets/images/cars/SsangYong_Kyron.jpg"
+  },
+  {
+    "id": "SsangYong_Korando",
+    "name": "سانگ‌یانگ کوراندو",
+    "brand": "SsangYong",
+    "brandRaw": "SsangYong؛ رامک خودرو",
+    "body": "suv",
+    "bodyRaw": "کراس‌اوور/شاسی‌بلند کامپکت بنزینی",
+    "market": "imported",
+    "statusRaw": "واردات و عرضه توسط رامک خودرو در دوره‌های مختلف انجام شد و نسخه‌های قدیمی اکنون کارکرده‌اند.",
+    "fuel": "petrol",
+    "description": "کوراندو یکی از نام‌های قدیمی و شناخته‌شده سانگ‌یانگ در بازار ایران است.",
+    "note": "نسل‌های ۲۳۰۰، ۳۲۰۰ و نسل‌های جدید کوراندو مشخصات متفاوتی دارند.",
+    "sources": [
+      "https://car.ir/ssang-yong"
+    ],
+    "image": "assets/images/cars/SsangYong_Korando.jpg"
+  },
+  {
     "id": "Saipa_P90_Cadila",
     "name": "سایپا P90 / کادیلا",
     "brand": "Saipa",
@@ -2359,6 +3003,23 @@
       "https://car.ir/prices/saipa"
     ],
     "image": "assets/images/cars/Saipa_Jyane_602.jpg"
+  },
+  {
+    "id": "Saipa_Saina",
+    "name": "سایپا ساینا",
+    "brand": "Saipa",
+    "brandRaw": "سایپا",
+    "body": "sedan",
+    "bodyRaw": "سدان کوچک اقتصادی بنزینی",
+    "market": "discontinued",
+    "statusRaw": "تولید نسخه پایه متوقف شده و خانواده ساینا با تیپ‌های به‌روزشده ادامه یافته است.",
+    "fuel": "petrol",
+    "description": "ساینا سدان اقتصادی سایپا و یکی از خودروهای پرتعداد بازار ایران است که با هزینه نگهداری پایین و فراوانی قطعات برای استفاده روزمره شهری عرضه شد.",
+    "note": "تیپ، سال تولید و نسخه‌های S، اتوماتیک یا دوگانه‌سوز روی مشخصات واقعی هر نمونه اثر می‌گذارد.",
+    "sources": [
+      "https://car.ir/prices/saipa"
+    ],
+    "image": "assets/images/cars/Saipa_Saina.jpg"
   },
   {
     "id": "Saipa_Saina_S",
@@ -2665,7 +3326,7 @@
     "brandRaw": "سیتروئن/سایپا",
     "body": "hatchback",
     "bodyRaw": "هاچ‌بک کامپکت",
-    "market": "imported",
+    "market": "domestic",
     "statusRaw": "مونتاژ و عرضه محدود در سایپا؛ اکنون بیشتر در بازار کارکرده است.",
     "fuel": "petrol",
     "description": "C3 یک هاچ‌بک شهری با طراحی متمایز، ابعاد جمع‌وجور و کابین مناسب استفاده روزمره بود.",
@@ -2710,6 +3371,42 @@
     "image": "assets/images/cars/Citroen_Xantia.jpg"
   },
   {
+    "id": "Chevrolet_Royale",
+    "name": "شورولت رویال",
+    "brand": "Chevrolet",
+    "brandRaw": "Chevrolet؛ جنرال موتورز ایران / پارس‌خودرو",
+    "body": "sedan",
+    "bodyRaw": "سدان کلاسیک بنزینی",
+    "market": "discontinued",
+    "statusRaw": "تولید تاریخی جنرال موتورز ایران و پارس‌خودرو متوقف شده و نمونه‌های آن در بازار کلاسیک و کارکرده دیده می‌شوند.",
+    "fuel": "petrol",
+    "description": "رویال از محصولات قدیمی شورولت در دوره فعالیت جنرال موتورز ایران بود و بخشی از تاریخ خودروهای آمریکایی تولیدشده در ایران را تشکیل می‌دهد.",
+    "note": "مشخصات و نام‌گذاری نمونه‌های قدیمی بر اساس سال تولید و وضعیت بازسازی ممکن است متفاوت باشد.",
+    "sources": [
+      "https://www.sarpoosh.com/car-news/car-terms/pars-khodro-company970323.html",
+      "https://www.kianbattery.com/wp-content/uploads/2024/06/Sahand-Car-owners-manual1.pdf"
+    ],
+    "image": "assets/images/cars/Chevrolet_Royale.jpg"
+  },
+  {
+    "id": "Chevrolet_Nova",
+    "name": "شورولت نوا",
+    "brand": "Chevrolet",
+    "brandRaw": "Chevrolet؛ جنرال موتورز ایران/پارس‌خودرو",
+    "body": "sedan",
+    "bodyRaw": "سدان کلاسیک بنزینی",
+    "market": "discontinued",
+    "statusRaw": "تولید و مونتاژ تاریخی پارس‌خودرو متوقف شده و نمونه‌های باقی‌مانده ارزش کلکسیونی دارند.",
+    "fuel": "petrol",
+    "description": "شورولت نوا از خودروهای آمریکایی معروف تولیدشده در کارخانه جنرال موتورز ایران بود.",
+    "note": "سال ساخت و پیشرانه روی مشخصات نمونه‌های موجود اثر زیادی دارد.",
+    "sources": [
+      "https://www.sarpoosh.com/car-news/car-terms/pars-khodro-company970323.html",
+      "https://en.wikipedia.org/wiki/Pars_Khodro"
+    ],
+    "image": "assets/images/cars/Chevrolet_Nova.jpg"
+  },
+  {
     "id": "Farda_SX5",
     "name": "فردا SX5",
     "brand": "Farda",
@@ -2734,7 +3431,7 @@
     "brandRaw": "فردا موتورز",
     "body": "crossover",
     "bodyRaw": "کراس‌اوور متوسط هفت‌نفره",
-    "market": "imported",
+    "market": "domestic",
     "statusRaw": "مونتاژ/عرضه محدود در بازار ایران.",
     "fuel": "petrol",
     "description": "SX6 یک کراس‌اوور خانوادگی با سه ردیف صندلی و تمرکز بر فضای کابین است.",
@@ -2883,6 +3580,23 @@
     "image": "assets/images/cars/Volkswagen_Passat.jpg"
   },
   {
+    "id": "Volkswagen_Gol",
+    "name": "فولکس‌واگن گل",
+    "brand": "Volkswagen",
+    "brandRaw": "فولکس واگن/کرمان‌خودرو",
+    "body": "hatchback",
+    "bodyRaw": "هاچ‌بک شهری بنزینی",
+    "market": "discontinued",
+    "statusRaw": "تولید و مونتاژ کرمان‌خودرو در ایران متوقف شده و در بازار کارکرده حضور دارد.",
+    "fuel": "petrol",
+    "description": "فولکس‌واگن گل هاچ‌بک جمع‌وجوری بود که با طراحی ساده، هندلینگ مناسب و کیفیت ساخت قابل‌قبول در بازار ایران عرضه شد.",
+    "note": "قطعات و وضعیت فنی نمونه‌های موجود با توجه به سن خودرو باید جداگانه بررسی شود.",
+    "sources": [
+      "https://www.kermanmotor.com/"
+    ],
+    "image": "assets/images/cars/Volkswagen_Gol.jpg"
+  },
+  {
     "id": "Fownix_F9",
     "name": "فونیکس F9",
     "brand": "Fownix",
@@ -3004,6 +3718,40 @@
       "https://car.ir/prices"
     ],
     "image": "assets/images/cars/Fiat_Tipo.jpg"
+  },
+  {
+    "id": "Fiat_Siena",
+    "name": "فیات سی‌ینا",
+    "brand": "Fiat",
+    "brandRaw": "فیات/تاپکو",
+    "body": "sedan",
+    "bodyRaw": "سدان کوچک بنزینی",
+    "market": "discontinued",
+    "statusRaw": "مونتاژ محدود پروژه فیات در ایران متوقف شده و در بازار کارکرده حضور دارد.",
+    "fuel": "petrol",
+    "description": "سی‌ینا سدان خانوادگی فیات بود که در پروژه تولید فیات در ایران با تیراژ محدود عرضه شد و امروزه نمونه‌های کمی از آن در بازار دیده می‌شود.",
+    "note": "سال تولید، نوع گیربکس و سابقه تأمین قطعات در نمونه‌های موجود اهمیت زیادی دارد.",
+    "sources": [
+      "https://www.media.stellantis.com/em-en/fiat/press/fiat-auto-and-pidf-announce-agreement-to-manufacture-fiat-cars-in-iran"
+    ],
+    "image": "assets/images/cars/Fiat_Siena.jpg"
+  },
+  {
+    "id": "Fiat_Palio",
+    "name": "فیات پالیو",
+    "brand": "Fiat",
+    "brandRaw": "فیات/تاپکو",
+    "body": "hatchback",
+    "bodyRaw": "هاچ‌بک شهری بنزینی",
+    "market": "discontinued",
+    "statusRaw": "پروژه تولید و مونتاژ محدود فیات در ایران به تولید پایدار نرسید و متوقف‌شده است.",
+    "fuel": "petrol",
+    "description": "پالیو هاچ‌بک اقتصادی فیات و عضو پروژه تولید خانواده پالیو در ایران بود؛ نمونه‌های آن در بازار ایران بسیار کم‌تعداد هستند.",
+    "note": "پالیو با سی‌ینا هم‌خانواده است اما بدنه و کاربرد هاچ‌بک دارد.",
+    "sources": [
+      "https://www.media.stellantis.com/em-en/fiat/press/fiat-auto-and-pidf-announce-agreement-to-manufacture-fiat-cars-in-iran"
+    ],
+    "image": "assets/images/cars/Fiat_Palio.jpg"
   },
   {
     "id": "Fiat_500",
@@ -3128,6 +3876,91 @@
     "image": "assets/images/cars/Lucano_L8.jpg"
   },
   {
+    "id": "Lifan_X50",
+    "name": "لیفان X50",
+    "brand": "Lifan",
+    "brandRaw": "لیفان/کرمان‌موتور",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور شهری بنزینی",
+    "market": "discontinued",
+    "statusRaw": "تولید و مونتاژ کرمان‌موتور در ایران متوقف شده و در بازار کارکرده حضور دارد.",
+    "fuel": "petrol",
+    "description": "X50 کراس‌اوور شهری کوچک لیفان بود که با ابعاد مناسب شهر، ظاهر جوان‌پسند و هزینه خرید پایین‌تر از بسیاری از رقبای خود عرضه شد.",
+    "note": "نسخه دنده‌ای و اتوماتیک از نظر پیشرانه و تجهیزات تفاوت دارند.",
+    "sources": [
+      "https://www.khodrobank.com/Cars/%D9%84%DB%8C%D9%81%D8%A7%D9%86"
+    ],
+    "image": "assets/images/cars/Lifan_X50.jpg"
+  },
+  {
+    "id": "Lifan_X60",
+    "name": "لیفان X60",
+    "brand": "Lifan",
+    "brandRaw": "لیفان/کرمان‌موتور",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور خانوادگی بنزینی",
+    "market": "discontinued",
+    "statusRaw": "تولید و مونتاژ کرمان‌موتور در ایران متوقف شده و در بازار کارکرده حضور دارد.",
+    "fuel": "petrol",
+    "description": "X60 یکی از کراس‌اوورهای شناخته‌شده لیفان در ایران بود و با کابین جادار، ارتفاع بیشتر از سطح زمین و قیمت رقابتی عرضه شد.",
+    "note": "تیپ، سال تولید و نوع گیربکس در تجربه رانندگی و بازار دست‌دوم مؤثر است.",
+    "sources": [
+      "https://www.khodrobank.com/Cars/%D9%84%DB%8C%D9%81%D8%A7%D9%86"
+    ],
+    "image": "assets/images/cars/Lifan_X60.jpg"
+  },
+  {
+    "id": "Lifan_520",
+    "name": "لیفان ۵۲۰",
+    "brand": "Lifan",
+    "brandRaw": "لیفان/کرمان‌موتور",
+    "body": "sedan",
+    "bodyRaw": "سدان کوچک بنزینی",
+    "market": "discontinued",
+    "statusRaw": "تولید و مونتاژ کرمان‌موتور در ایران متوقف شده و در بازار کارکرده حضور دارد.",
+    "fuel": "petrol",
+    "description": "لیفان ۵۲۰ از نخستین محصولات لیفان در ایران بود و به‌عنوان سدان اقتصادی خانوادگی با امکانات قابل‌قبول عرضه شد.",
+    "note": "سال تولید و نوع گیربکس روی مشخصات و هزینه نگهداری اثر می‌گذارد.",
+    "sources": [
+      "https://www.khodrobank.com/Cars/%D9%84%DB%8C%D9%81%D8%A7%D9%86"
+    ],
+    "image": "assets/images/cars/Lifan_520.jpg"
+  },
+  {
+    "id": "Lifan_620",
+    "name": "لیفان ۶۲۰",
+    "brand": "Lifan",
+    "brandRaw": "لیفان/کرمان‌موتور",
+    "body": "sedan",
+    "bodyRaw": "سدان متوسط بنزینی",
+    "market": "discontinued",
+    "statusRaw": "تولید و مونتاژ کرمان‌موتور در ایران متوقف شده و در بازار کارکرده حضور دارد.",
+    "fuel": "petrol",
+    "description": "لیفان ۶۲۰ سدان خانوادگی بزرگ‌تر از ۵۲۰ بود و با کابین جادارتر و تجهیزات بیشتر در بازار ایران شناخته شد.",
+    "note": "موتور ۱.۶ یا ۱.۸ لیتری و سال تولید، تفاوت‌های مهم نسخه‌های این خودرو هستند.",
+    "sources": [
+      "https://www.khodrobank.com/Cars/%D9%84%DB%8C%D9%81%D8%A7%D9%86"
+    ],
+    "image": "assets/images/cars/Lifan_620.jpg"
+  },
+  {
+    "id": "Lifan_820",
+    "name": "لیفان ۸۲۰",
+    "brand": "Lifan",
+    "brandRaw": "لیفان/کرمان‌موتور",
+    "body": "sedan",
+    "bodyRaw": "سدان بزرگ بنزینی",
+    "market": "discontinued",
+    "statusRaw": "تولید و مونتاژ کرمان‌موتور در ایران متوقف شده و در بازار کارکرده حضور دارد.",
+    "fuel": "petrol",
+    "description": "لیفان ۸۲۰ بزرگ‌ترین سدان لیفان در بازار ایران بود و با فضای کابین زیاد، موتور قدرتمندتر و امکانات بیشتر از مدل‌های کوچک‌تر شناخته می‌شود.",
+    "note": "هزینه نگهداری، سلامت گیربکس و سابقه سرویس در نمونه‌های کارکرده اهمیت زیادی دارد.",
+    "sources": [
+      "https://www.khodrobank.com/Cars/%D9%84%DB%8C%D9%81%D8%A7%D9%86"
+    ],
+    "image": "assets/images/cars/Lifan_820.jpg"
+  },
+  {
     "id": "Leapmotor_T03",
     "name": "لیپ‌موتور T03",
     "brand": "Leapmotor",
@@ -3219,7 +4052,7 @@
     "brandRaw": "مزدا",
     "body": "hatchback",
     "bodyRaw": "سدان یا هاچ‌بک کامپکت",
-    "market": "imported",
+    "market": "both",
     "statusRaw": "وارداتی، مونتاژی در دوره‌های گذشته و حاضر در بازار کارکرده",
     "fuel": "petrol",
     "description": "مزدا ۳ خودروی کامپکت با هندلینگ و طراحی اسپرت‌تر از بسیاری از سدان‌های خانوادگی است. نسل مونتاژی بهمن و نسخه‌های وارداتی جدید در موتور، بدنه و امکانات با هم تفاوت دارند.",
@@ -3263,6 +4096,23 @@
       "https://car.ir/bahman"
     ],
     "image": "assets/images/cars/Bahman_Mazda_626.jpg"
+  },
+  {
+    "id": "Mazda_929",
+    "name": "مزدا ۹۲۹",
+    "brand": "Mazda",
+    "brandRaw": "Mazda",
+    "body": "sedan",
+    "bodyRaw": "کوپه/سدان کلاسیک بنزینی",
+    "market": "discontinued",
+    "statusRaw": "عرضه قدیمی آن در ایران متوقف شده و نمونه‌های محدود باقی‌مانده در بازار کلاسیک دیده می‌شوند.",
+    "fuel": "petrol",
+    "description": "مزدا ۹۲۹ از مدل‌های قدیمی و شناخته‌شده مزدا در بازار ایران، پیش از گسترش تولید وانت‌های مزدا توسط بهمن بود.",
+    "note": "اتاق و موتور خودروهای موجود با توجه به سال تولید متفاوت است.",
+    "sources": [
+      "https://car.ir/mazda"
+    ],
+    "image": "assets/images/cars/Mazda_929.jpg"
   },
   {
     "id": "Maxus_Clout",
@@ -3367,6 +4217,41 @@
     "image": "assets/images/cars/Mitsubishi_Eclipse_Cross.jpg"
   },
   {
+    "id": "Mitsubishi_Lancer",
+    "name": "میتسوبیشی لنسر",
+    "brand": "Mitsubishi",
+    "brandRaw": "Mitsubishi؛ وارداتی",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت بنزینی",
+    "market": "discontinued",
+    "statusRaw": "وارداتی و حاضر در بازار کارکرده ایران؛ عرضه رسمی آن متوقف شده است.",
+    "fuel": "petrol",
+    "description": "لنسر از سدان‌های قدیمی و شناخته‌شده میتسوبیشی در ایران است و به دوام، هندلینگ و تنوع نسل‌ها شناخته می‌شود.",
+    "note": "نسل‌های مختلف لنسر از نظر موتور، گیربکس و امکانات تفاوت قابل‌توجهی دارند.",
+    "sources": [
+      "https://www.forsatnet.ir/images/pdf/13961009_all.pdf",
+      "https://www.digiato.com/car-news/mitsubishi-outlander-and-kia-sportage-are-most-popular-imported-cars"
+    ],
+    "image": "assets/images/cars/Mitsubishi_Lancer.jpg"
+  },
+  {
+    "id": "Mitsubishi_Pajero",
+    "name": "میتسوبیشی پاجرو",
+    "brand": "Bahman",
+    "brandRaw": "میتسوبیشی/بهمن",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند آفرودی بنزینی",
+    "market": "discontinued",
+    "statusRaw": "مونتاژ گروه بهمن در ایران متوقف شده و در بازار کارکرده حضور دارد.",
+    "fuel": "petrol",
+    "description": "پاجرو شاسی‌بلند آفرودی شناخته‌شده‌ای است که نمونه‌های مونتاژی آن در ایران به توانایی خارج جاده، دوام و کابین جادار شهرت دارند.",
+    "note": "نسل، موتور و سیستم انتقال نیرو تفاوت‌های مهم نمونه‌های وارداتی و مونتاژی هستند.",
+    "sources": [
+      "https://car.ir/400-mitsubishi-pajero-bahmanmotor"
+    ],
+    "image": "assets/images/cars/Mitsubishi_Pajero.jpg"
+  },
+  {
     "id": "Nissan_Altima",
     "name": "نیسان آلتیما",
     "brand": "Nissan",
@@ -3400,6 +4285,77 @@
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
     "image": "assets/images/cars/Nissan_XTrail.jpg"
+  },
+  {
+    "id": "Nissan_Teana",
+    "name": "نیسان تیانا",
+    "brand": "Nissan",
+    "brandRaw": "نیسان/پارس‌خودرو",
+    "body": "sedan",
+    "bodyRaw": "سدان متوسط بنزینی",
+    "market": "discontinued",
+    "statusRaw": "تولید و مونتاژ پارس‌خودرو در ایران متوقف شده و در بازار کارکرده وجود دارد.",
+    "fuel": "petrol",
+    "description": "تیانا سدان خانوادگی و نسبتاً لوکس نیسان بود که با کابین جادار، سواری نرم و موتور شش سیلندر در بازار ایران شناخته شد.",
+    "note": "تیپ، گیربکس و سال تولید روی امکانات و مشخصات هر نمونه اثر می‌گذارد.",
+    "sources": [
+      "https://akharinkhodro.ir/cars/nissan/nissan-teana/"
+    ],
+    "image": "assets/images/cars/Nissan_Teana.jpg"
+  },
+  {
+    "id": "Nissan_Juke",
+    "name": "نیسان جوک",
+    "brand": "Nissan",
+    "brandRaw": "Nissan؛ وارداتی",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور شهری بنزینی",
+    "market": "discontinued",
+    "statusRaw": "وارداتی و عرضه‌شده در بازار ایران؛ عرضه رسمی آن متوقف شده اما در بازار کارکرده حضور دارد.",
+    "fuel": "petrol",
+    "description": "جوک یکی از کراس‌اوورهای کوچک و شناخته‌شده نیسان بود که با طراحی متفاوت و نسخه‌های مختلف به بازار ایران وارد شد.",
+    "note": "نسخه‌های تنفس طبیعی و توربو، نوع گیربکس و تجهیزات بین خودروهای موجود تفاوت دارد.",
+    "sources": [
+      "https://car.ir/nissan",
+      "https://gadgetnews.net/551027/nissan-products-in-iran-car-market/"
+    ],
+    "image": "assets/images/cars/Nissan_Juke.jpg"
+  },
+  {
+    "id": "Nissan_Sunny",
+    "name": "نیسان سانی",
+    "brand": "Nissan",
+    "brandRaw": "Nissan؛ وارداتی",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت بنزینی",
+    "market": "imported",
+    "statusRaw": "وارداتی و حاضر در فهرست خودروهای بازار ایران؛ نسل‌های مختلف آن در دوره‌های متفاوت عرضه شده‌اند.",
+    "fuel": "petrol",
+    "description": "سانی سدان اقتصادی و کم‌مصرف نیسان است که در بازار ایران به‌عنوان یک خودروی خانوادگی جمع‌وجور شناخته می‌شود.",
+    "note": "سال مدل، کشور سازنده و تجهیزات نمونه‌های موجود ممکن است متفاوت باشد.",
+    "sources": [
+      "https://car.ir/nissan",
+      "https://car.ir/prices/nissan"
+    ],
+    "image": "assets/images/cars/Nissan_Sunny.jpg"
+  },
+  {
+    "id": "Nissan_Seranza",
+    "name": "نیسان سرانزا",
+    "brand": "Nissan",
+    "brandRaw": "Nissan؛ پارس‌خودرو",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند خانوادگی بنزینی",
+    "market": "discontinued",
+    "statusRaw": "مونتاژ و عرضه پارس‌خودرو در ایران متوقف شده و نمونه‌های محدود آن در بازار کارکرده دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "سرانزا نسخه استیشن/شاسی‌بلند بر پایه خانواده پیکاپ نیسان بود و با ردیف سوم صندلی عرضه شد.",
+    "note": "سرانزا با نیسان رونیز متفاوت است، هرچند در قوای فنی و بازار ایران اشتراک‌هایی داشتند.",
+    "sources": [
+      "https://akharinkhodro.ir/history/parskhodro-history/",
+      "https://parscampers.ir/product/%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%86%DB%8C%D8%B3%D8%A7%D9%86-seranza-%D8%AF%D9%86%D8%AF%D9%87-%D8%A7%DB%8C-%D8%B3%D8%A7%D9%84-2000/"
+    ],
+    "image": "assets/images/cars/Nissan_Seranza.jpg"
   },
   {
     "id": "Nissan_Sentra",
@@ -3454,6 +4410,41 @@
     "image": "assets/images/cars/Nissan_Qashqai.jpg"
   },
   {
+    "id": "Nissan_Maxima",
+    "name": "نیسان ماکسیما",
+    "brand": "Nissan",
+    "brandRaw": "نیسان/پارس‌خودرو",
+    "body": "sedan",
+    "bodyRaw": "سدان متوسط بنزینی",
+    "market": "discontinued",
+    "statusRaw": "تولید و مونتاژ پارس‌خودرو در ایران متوقف شده و در بازار کارکرده حضور دارد.",
+    "fuel": "petrol",
+    "description": "ماکسیما از شناخته‌شده‌ترین سدان‌های مونتاژی پارس‌خودرو در ایران بود و به موتور قدرتمند، سواری نرم و بازار کارکرده فعال شناخته می‌شود.",
+    "note": "نسخه‌های دنده‌ای و اتوماتیک و سال تولید از نظر مشخصات تفاوت دارند.",
+    "sources": [
+      "https://car.ir/nissan-maxima"
+    ],
+    "image": "assets/images/cars/Nissan_Maxima.jpg"
+  },
+  {
+    "id": "Nissan_Murano",
+    "name": "نیسان مورانو",
+    "brand": "Nissan",
+    "brandRaw": "Nissan؛ پارس‌خودرو",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور بزرگ بنزینی",
+    "market": "discontinued",
+    "statusRaw": "عرضه محدود وارداتی توسط پارس‌خودرو متوقف شده و نمونه‌های کارکرده در بازار وجود دارند.",
+    "fuel": "petrol",
+    "description": "مورانو کراس‌اوور قدرتمند نیسان بود که در تعداد محدود به بازار ایران رسید.",
+    "note": "نسخه‌های موجود در ایران عمدتاً از نسل دوم با موتور V6 هستند.",
+    "sources": [
+      "https://car.ir/nissan",
+      "https://www.mashin3.com/car/nissan/murano-2012"
+    ],
+    "image": "assets/images/cars/Nissan_Murano.jpg"
+  },
+  {
     "id": "Nissan_Patrol",
     "name": "نیسان پاترول",
     "brand": "Nissan",
@@ -3469,6 +4460,58 @@
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
     "image": "assets/images/cars/Nissan_Patrol.jpg"
+  },
+  {
+    "id": "Nissan_Pickup_D22",
+    "name": "نیسان پیکاپ دوکابین",
+    "brand": "Nissan",
+    "brandRaw": "نیسان/پارس‌خودرو",
+    "body": "pickup",
+    "bodyRaw": "پیکاپ دوکابین بنزینی",
+    "market": "discontinued",
+    "statusRaw": "تولید و مونتاژ پارس‌خودرو در ایران متوقف شده و مدل کارکرده آن در بازار حضور دارد.",
+    "fuel": "petrol",
+    "description": "نیسان پیکاپ دوکابین از پیکاپ‌های شناخته‌شده بازار ایران است و برای کار، مسیرهای خارج جاده و استفاده خانوادگی کاربرد داشته است.",
+    "note": "نوع انتقال نیرو، تیپ و سال تولید می‌تواند بین نمونه‌ها متفاوت باشد.",
+    "sources": [
+      "https://1car.ir/ns-15589"
+    ],
+    "image": "assets/images/cars/Nissan_Pickup_D22.jpg"
+  },
+  {
+    "id": "Nissan_Kicks",
+    "name": "نیسان کیکس",
+    "brand": "Nissan",
+    "brandRaw": "Nissan؛ وارداتی",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور شهری بنزینی",
+    "market": "imported",
+    "statusRaw": "وارداتی و حاضر در فهرست خودروهای بازار ایران؛ عرضه نسخه‌های جدید آن در دوره واردات اخیر نیز مطرح شده است.",
+    "fuel": "petrol",
+    "description": "کیکس کراس‌اوور شهری کوچک نیسان است که با ابعاد جمع‌وجور، مصرف مناسب و کاربرد خانوادگی شناخته می‌شود.",
+    "note": "نسخه بنزینی و e-Power از نظر قوای محرکه تفاوت دارند.",
+    "sources": [
+      "https://car.ir/prices/nissan",
+      "https://car.ir/nissan"
+    ],
+    "image": "assets/images/cars/Nissan_Kicks.jpg"
+  },
+  {
+    "id": "Hafei_Lobo_1100",
+    "name": "هافی لوبو ۱۱۰۰",
+    "brand": "Hafei",
+    "brandRaw": "Hafei؛ خودروسازان بم",
+    "body": "hatchback",
+    "bodyRaw": "هاچ‌بک کوچک بنزینی",
+    "market": "discontinued",
+    "statusRaw": "مونتاژ و عرضه محدود خودروسازان بم متوقف شده و نمونه‌های اندکی در بازار کارکرده وجود دارد.",
+    "fuel": "petrol",
+    "description": "لوبو یک هاچ‌بک کوچک شهری بود که در تیراژ محدود وارد چرخه تولید و عرضه ایران شد.",
+    "note": "به‌دلیل تیراژ پایین، قطعات و اطلاعات نسخه‌های آن محدودتر از مدل‌های رایج بازار است.",
+    "sources": [
+      "https://car.ir/kermanmotor-kmc"
+    ],
+    "image": "assets/images/cars/Hafei_Lobo_1100.jpg"
   },
   {
     "id": "Bahman_Haval_H2",
@@ -3696,6 +4739,129 @@
     "image": "assets/images/cars/Hongqi_H5.jpg"
   },
   {
+    "id": "Hyundai_H1",
+    "name": "هیوندای H1",
+    "brand": "Hyundai",
+    "brandRaw": "Hyundai؛ وارداتی",
+    "body": "van",
+    "bodyRaw": "ون خانوادگی و تجاری بنزینی",
+    "market": "discontinued",
+    "statusRaw": "وارداتی و حاضر در بازار کارکرده؛ عرضه آن متوقف شده است.",
+    "fuel": "petrol",
+    "description": "H1 ون جادار هیوندای برای جابه‌جایی خانواده، مسافر و کاربری‌های تجاری سبک در بازار ایران دیده می‌شود.",
+    "note": "نسخه مسافری و تجاری، تعداد صندلی و موتور خودروها ممکن است متفاوت باشد.",
+    "sources": [
+      "https://car.ir/hyundai",
+      "https://www.yadakkia.com/kinds-of-hyundai-cars-in-iran/"
+    ],
+    "image": "assets/images/cars/Hyundai_H1.jpg"
+  },
+  {
+    "id": "Hyundai_i10",
+    "name": "هیوندای i10",
+    "brand": "Hyundai",
+    "brandRaw": "هیوندای/کرمان‌موتور",
+    "body": "hatchback",
+    "bodyRaw": "هاچ‌بک شهری بنزینی",
+    "market": "discontinued",
+    "statusRaw": "مونتاژ محدود کرمان‌موتور در ایران متوقف شده و نمونه‌های آن در بازار کارکرده حضور دارند.",
+    "fuel": "petrol",
+    "description": "i10 هاچ‌بک کوچک شهری هیوندای بود که در دوره کوتاهی در سایت ارگ جدید کرمان‌موتور مونتاژ و عرضه شد.",
+    "note": "سال تولید و تیپ وارداتی یا مونتاژی روی مشخصات هر نمونه اثر می‌گذارد.",
+    "sources": [
+      "https://www.digiato.com/article/2017/01/03/%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D9%82%DB%8C%D9%85%D8%AA-%D9%87%DB%8C%D9%88%D9%86%D8%AF%D8%A7%DB%8C-i10-%D9%88-%D9%87%DB%8C%D9%88%D9%86%D8%AF%D8%A7%DB%8C-i20-%D9%85%D9%88%D9%86%D8%AA%D8%A7%DA%98%DB%8C"
+    ],
+    "image": "assets/images/cars/Hyundai_i10.jpg"
+  },
+  {
+    "id": "Hyundai_i20",
+    "name": "هیوندای i20",
+    "brand": "Hyundai",
+    "brandRaw": "هیوندای/کرمان‌موتور",
+    "body": "hatchback",
+    "bodyRaw": "هاچ‌بک شهری بنزینی",
+    "market": "discontinued",
+    "statusRaw": "مونتاژ کرمان‌موتور در ایران متوقف شده و در بازار کارکرده حضور دارد.",
+    "fuel": "petrol",
+    "description": "i20 هاچ‌بک شهری محبوب هیوندای بود که با گیربکس اتوماتیک و موتور ۱.۴ لیتری در کرمان‌موتور مونتاژ شد.",
+    "note": "نسخه مونتاژی نسل دوم با نمونه‌های وارداتی نسل‌های دیگر تفاوت دارد.",
+    "sources": [
+      "https://car.ir/156-hyundai-i20-kermanmotor"
+    ],
+    "image": "assets/images/cars/Hyundai_i20.jpg"
+  },
+  {
+    "id": "Hyundai_i30",
+    "name": "هیوندای i30",
+    "brand": "Hyundai",
+    "brandRaw": "Hyundai؛ وارداتی",
+    "body": "hatchback",
+    "bodyRaw": "هاچ‌بک کامپکت بنزینی",
+    "market": "discontinued",
+    "statusRaw": "وارداتی و حاضر در بازار کارکرده؛ عرضه آن متوقف شده است.",
+    "fuel": "petrol",
+    "description": "i30 هاچ‌بک خانوادگی و کامپکت هیوندای بود که با ابعاد شهری، کابین کاربردی و سواری مناسب در ایران شناخته شد.",
+    "note": "نسل و تیپ خودرو روی موتور، گیربکس و امکانات اثر دارد.",
+    "sources": [
+      "https://car.ir/hyundai",
+      "https://www.yadakkia.com/kinds-of-hyundai-cars-in-iran/"
+    ],
+    "image": "assets/images/cars/Hyundai_i30.jpg"
+  },
+  {
+    "id": "Hyundai_i40",
+    "name": "هیوندای i40",
+    "brand": "Hyundai",
+    "brandRaw": "Hyundai؛ وارداتی",
+    "body": "sedan",
+    "bodyRaw": "سدان متوسط بنزینی",
+    "market": "discontinued",
+    "statusRaw": "وارداتی و حاضر در بازار کارکرده؛ عرضه آن متوقف شده است.",
+    "fuel": "petrol",
+    "description": "i40 سدان متوسط هیوندای بود که در تعداد محدود وارد ایران شد و برای استفاده خانوادگی و سفرهای شهری مناسب بود.",
+    "note": "نسخه سدان و استیشن و سال ساخت خودروها ممکن است متفاوت باشد.",
+    "sources": [
+      "https://car.ir/hyundai",
+      "https://www.yadakkia.com/kinds-of-hyundai-cars-in-iran/"
+    ],
+    "image": "assets/images/cars/Hyundai_i40.jpg"
+  },
+  {
+    "id": "Hyundai_Azera",
+    "name": "هیوندای آزرا",
+    "brand": "Hyundai",
+    "brandRaw": "Hyundai؛ وارداتی",
+    "body": "sedan",
+    "bodyRaw": "سدان بزرگ بنزینی",
+    "market": "discontinued",
+    "statusRaw": "وارداتی و حاضر در بازار ایران؛ عرضه نسل‌های قدیمی متوقف شده و نمونه‌های کارکرده فراوان‌اند.",
+    "fuel": "petrol",
+    "description": "آزرا از سدان‌های بزرگ و محبوب هیوندای در ایران است و چند نسل آن در دوره‌های مختلف وارد بازار کشور شده است.",
+    "note": "نسل، موتور و سطح تجهیزات تأثیر زیادی بر قیمت و تجربه رانندگی نمونه‌های موجود دارد.",
+    "sources": [
+      "https://car.ir/news/32214-hyundai-azera-return",
+      "https://car.ir/hyundai"
+    ],
+    "image": "assets/images/cars/Hyundai_Azera.jpg"
+  },
+  {
+    "id": "Hyundai_Avante",
+    "name": "هیوندای آوانته",
+    "brand": "Hyundai",
+    "brandRaw": "هیوندای/کرمان‌خودرو",
+    "body": "sedan",
+    "bodyRaw": "سدان متوسط بنزینی",
+    "market": "discontinued",
+    "statusRaw": "تولید و مونتاژ کرمان‌خودرو در ایران متوقف شده و در بازار کارکرده حضور دارد.",
+    "fuel": "petrol",
+    "description": "آوانته نسخه‌ای از هیوندای الانترا بود که به‌عنوان سدان خانوادگی مونتاژی، به دوام فنی، سواری مناسب و بازار دست‌دوم فعال شناخته می‌شود.",
+    "note": "نسخه‌های دنده‌ای و اتوماتیک و سال تولید از نظر امکانات تفاوت دارند.",
+    "sources": [
+      "https://www.kermanmotor.com/"
+    ],
+    "image": "assets/images/cars/Hyundai_Avante.jpg"
+  },
+  {
     "id": "Hyundai_Ioniq_5",
     "name": "هیوندای آیونیک ۵",
     "brand": "Hyundai",
@@ -3766,6 +4932,41 @@
     "image": "assets/images/cars/Hyundai_Tucson.jpg"
   },
   {
+    "id": "Hyundai_Genesis",
+    "name": "هیوندای جنسیس",
+    "brand": "Hyundai",
+    "brandRaw": "Hyundai؛ وارداتی",
+    "body": "sedan",
+    "bodyRaw": "سدان لوکس بنزینی",
+    "market": "discontinued",
+    "statusRaw": "وارداتی قدیمی و حاضر در بازار کارکرده؛ عرضه آن متوقف شده است.",
+    "fuel": "petrol",
+    "description": "جنسیس سدان لوکس هیوندای بود که با موتورهای قدرتمند، کابین مجهز و سواری نرم در بازار ایران شناخته شد.",
+    "note": "نسل، موتور V6 یا V8 و سطح تجهیزات روی هزینه نگهداری و ارزش خودرو اثر دارد.",
+    "sources": [
+      "https://car.ir/hyundai"
+    ],
+    "image": "assets/images/cars/Hyundai_Genesis.jpg"
+  },
+  {
+    "id": "Hyundai_Genesis_Coupe",
+    "name": "هیوندای جنسیس کوپه",
+    "brand": "Hyundai",
+    "brandRaw": "Hyundai؛ وارداتی",
+    "body": "other",
+    "bodyRaw": "کوپه اسپرت بنزینی",
+    "market": "discontinued",
+    "statusRaw": "وارداتی قدیمی و حاضر در بازار کارکرده؛ عرضه آن متوقف شده است.",
+    "fuel": "petrol",
+    "description": "جنسیس کوپه کوپه اسپرت دیفرانسیل‌عقب هیوندای بود و در میان خودروهای اسپرت وارداتی ایران طرفداران زیادی پیدا کرد.",
+    "note": "نسخه‌های 2.0 توربو و 3.8 لیتری از نظر قدرت و تجهیزات متفاوت هستند.",
+    "sources": [
+      "https://car.ir/hyundai",
+      "https://z4car.com/price/hyundai/%D9%82%DB%8C%D9%85%D8%AA-%D9%87%DB%8C%D9%88%D9%86%D8%AF%D8%A7%DB%8C-%D8%AC%D9%86%D8%B3%DB%8C%D8%B3-%DA%A9%D9%88%D9%BE%D9%87-%D9%85%D8%AF%D9%84-%DB%B2%DB%B0%DB%B1%DB%B0-%DB%B2%DB%B0%DB%B1%DB%B2"
+    ],
+    "image": "assets/images/cars/Hyundai_Genesis_Coupe.jpg"
+  },
+  {
     "id": "Hyundai_Santa_Fe",
     "name": "هیوندای سانتافه",
     "brand": "Hyundai",
@@ -3800,6 +5001,59 @@
     "image": "assets/images/cars/Hyundai_Sonata.jpg"
   },
   {
+    "id": "Hyundai_Veracruz",
+    "name": "هیوندای وراکروز ix55",
+    "brand": "Hyundai",
+    "brandRaw": "Hyundai؛ وارداتی",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند بزرگ بنزینی",
+    "market": "discontinued",
+    "statusRaw": "وارداتی قدیمی و حاضر در بازار کارکرده؛ عرضه آن متوقف شده است.",
+    "fuel": "petrol",
+    "description": "وراکروز یا ix55 شاسی‌بلند بزرگ هیوندای با کابین سه‌ردیفه و موتور قدرتمند بود که در بازار ایران به‌صورت محدود عرضه شد.",
+    "note": "موتور V6، تعداد صندلی و سطح تجهیزات نمونه‌های موجود متفاوت است.",
+    "sources": [
+      "https://car.ir/hyundai",
+      "https://www.yadakkia.com/kinds-of-hyundai-cars-in-iran/"
+    ],
+    "image": "assets/images/cars/Hyundai_Veracruz.jpg"
+  },
+  {
+    "id": "Hyundai_Verna",
+    "name": "هیوندای ورنا",
+    "brand": "Hyundai",
+    "brandRaw": "هیوندای/کرمان‌خودرو",
+    "body": "sedan",
+    "bodyRaw": "سدان کوچک بنزینی",
+    "market": "discontinued",
+    "statusRaw": "تولید و مونتاژ کرمان‌خودرو در ایران متوقف شده و در بازار کارکرده حضور دارد.",
+    "fuel": "petrol",
+    "description": "ورنا سدان کوچک هیوندای بود که با استهلاک منطقی، مصرف سوخت قابل‌قبول و دسترسی نسبتاً خوب به قطعات در ایران شناخته شد.",
+    "note": "موتور، گیربکس و تیپ بدنه بین سال‌های تولید مختلف تفاوت دارد.",
+    "sources": [
+      "https://www.kermanmotor.com/"
+    ],
+    "image": "assets/images/cars/Hyundai_Verna.jpg"
+  },
+  {
+    "id": "Hyundai_Veloster",
+    "name": "هیوندای ولستر",
+    "brand": "Hyundai",
+    "brandRaw": "Hyundai؛ وارداتی",
+    "body": "hatchback",
+    "bodyRaw": "هاچ‌بک اسپرت بنزینی",
+    "market": "discontinued",
+    "statusRaw": "وارداتی قدیمی و حاضر در بازار کارکرده؛ عرضه آن متوقف شده است.",
+    "fuel": "petrol",
+    "description": "ولستر هاچ‌بکی اسپرت با طراحی نامتقارن درهای جانبی بود که به ظاهر متفاوت و شخصیت جوان‌پسند شناخته می‌شود.",
+    "note": "نسخه‌های معمولی و توربو از نظر قدرت و تجهیزات تفاوت دارند.",
+    "sources": [
+      "https://car.ir/hyundai",
+      "https://www.yadakkia.com/kinds-of-hyundai-cars-in-iran/"
+    ],
+    "image": "assets/images/cars/Hyundai_Veloster.jpg"
+  },
+  {
     "id": "Hyundai_Palisade",
     "name": "هیوندای پالیسید",
     "brand": "Hyundai",
@@ -3832,6 +5086,76 @@
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
     "image": "assets/images/cars/Hyundai_Kona.jpg"
+  },
+  {
+    "id": "Jeep_Simorgh",
+    "name": "وانت جیپ سیمرغ",
+    "brand": "Jeep",
+    "brandRaw": "Jeep؛ پارس‌خودرو",
+    "body": "pickup",
+    "bodyRaw": "وانت کلاسیک بنزینی",
+    "market": "discontinued",
+    "statusRaw": "تولید و مونتاژ تاریخی پارس‌خودرو متوقف شده و نمونه‌های آن در بازار کلاسیک و کارکرده وجود دارند.",
+    "fuel": "petrol",
+    "description": "سیمرغ از وانت‌های قدیمی دوره جیپ ایران و پارس‌خودرو بود و در تاریخ خودروهای تجاری سبک ایران جایگاه شناخته‌شده‌ای دارد.",
+    "note": "نمونه‌های موجود از نظر موتور، اتاق و قطعات بازسازی‌شده تفاوت زیادی دارند.",
+    "sources": [
+      "https://www.sarpoosh.com/car-news/car-terms/pars-khodro-company970323.html",
+      "https://akharinkhodro.ir/history/parskhodro-history/"
+    ],
+    "image": "assets/images/cars/Jeep_Simorgh.jpg"
+  },
+  {
+    "id": "Mazda_1000",
+    "name": "وانت مزدا ۱۰۰۰",
+    "brand": "Mazda",
+    "brandRaw": "Mazda؛ گروه بهمن",
+    "body": "pickup",
+    "bodyRaw": "وانت سبک تک‌کابین بنزینی",
+    "market": "discontinued",
+    "statusRaw": "تولید و مونتاژ گروه بهمن در ایران متوقف شده و نمونه‌های کارکرده و کاری آن هنوز دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "مزدا ۱۰۰۰ از وانت‌های قدیمی و بسیار شناخته‌شده تولیدشده توسط گروه بهمن بود.",
+    "note": "نسخه‌های مختلف از نظر ظرفیت بار و موتور تفاوت‌هایی داشتند.",
+    "sources": [
+      "https://car.ir/mazda",
+      "https://car.ir/bahman"
+    ],
+    "image": "assets/images/cars/Mazda_1000.jpg"
+  },
+  {
+    "id": "Mazda_Pickup_1600",
+    "name": "وانت مزدا ۱۶۰۰",
+    "brand": "Bahman",
+    "brandRaw": "مزدا/بهمن",
+    "body": "pickup",
+    "bodyRaw": "وانت تک‌کابین بنزینی",
+    "market": "discontinued",
+    "statusRaw": "تولید و مونتاژ گروه بهمن در ایران متوقف شده و نمونه‌های کارکرده و کاری آن در بازار دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "وانت مزدا ۱۶۰۰ از خودروهای کاری قدیمی و بسیار شناخته‌شده ایران است و به استحکام، تعمیرپذیری و استفاده گسترده در حمل‌ونقل شهری و روستایی شهرت دارد.",
+    "note": "کاربری و وضعیت شاسی و اتاق در ارزش‌گذاری نمونه‌های قدیمی اهمیت زیادی دارد.",
+    "sources": [
+      "https://www.bahman.ir/"
+    ],
+    "image": "assets/images/cars/Mazda_Pickup_1600.jpg"
+  },
+  {
+    "id": "Mazda_Pickup_2000",
+    "name": "وانت مزدا ۲۰۰۰",
+    "brand": "Bahman",
+    "brandRaw": "مزدا/گروه بهمن",
+    "body": "pickup",
+    "bodyRaw": "وانت تک‌کابین و دوکابین بنزینی",
+    "market": "discontinued",
+    "statusRaw": "تولید و مونتاژ گروه بهمن در ایران متوقف شده و نمونه‌های کاری و کارکرده آن در بازار دیده می‌شوند.",
+    "fuel": "petrol",
+    "description": "وانت مزدا ۲۰۰۰ یکی از شناخته‌شده‌ترین وانت‌های تولیدشده در ایران است و به استحکام، تعمیرپذیری و فراوانی قطعات شهرت دارد.",
+    "note": "نسخه تک‌کابین، دوکابین و کارا از نظر اتاق و پیشرانه تفاوت‌هایی دارند.",
+    "sources": [
+      "https://hpmirdamadi.blogfa.com/post/96"
+    ],
+    "image": "assets/images/cars/Mazda_Pickup_2000.jpg"
   },
   {
     "id": "Venucia_D60_Plus",
@@ -3919,6 +5243,60 @@
     "image": "assets/images/cars/Pars_Khodro_Roniz.jpg"
   },
   {
+    "id": "Proton_Gen2",
+    "name": "پروتون Gen.2",
+    "brand": "Proton",
+    "brandRaw": "Proton؛ زاگرس‌خودرو",
+    "body": "hatchback",
+    "bodyRaw": "هاچ‌بک خانوادگی بنزینی",
+    "market": "discontinued",
+    "statusRaw": "مونتاژ و عرضه زاگرس‌خودرو متوقف شده و نمونه‌های کارکرده آن در بازار ایران دیده می‌شوند.",
+    "fuel": "petrol",
+    "description": "Gen.2 یک هاچ‌بک خانوادگی با طراحی متفاوت بود که در دوره فعالیت زاگرس‌خودرو در ایران عرضه و مونتاژ شد.",
+    "note": "نام خودرو در آگهی‌ها به شکل Gen2 یا جِن‌۲ نیز نوشته می‌شود.",
+    "sources": [
+      "https://www.iranproton.com/proton?orderby=5",
+      "https://en.wikipedia.org/wiki/Zagross_Khodro"
+    ],
+    "image": "assets/images/cars/Proton_Gen2.jpg"
+  },
+  {
+    "id": "Proton_Impian",
+    "name": "پروتون ایمپیان",
+    "brand": "Proton",
+    "brandRaw": "Proton؛ زاگرس‌خودرو",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت بنزینی",
+    "market": "discontinued",
+    "statusRaw": "وارداتی و عرضه‌شده توسط زاگرس‌خودرو در بازار ایران؛ عرضه آن متوقف شده است.",
+    "fuel": "petrol",
+    "description": "ایمپیان یک سدان کامپکت وارداتی بود که در دوره فعالیت زاگرس‌خودرو به بازار ایران معرفی شد و در بازار کارکرده به‌صورت محدود دیده می‌شود.",
+    "note": "تعداد نمونه‌ها محدود است و مشخصات خودرو با توجه به سال ساخت تفاوت دارد.",
+    "sources": [
+      "https://car.ir/510-proton-impian-manual",
+      "https://www.iranproton.com/proton?orderby=5"
+    ],
+    "image": "assets/images/cars/Proton_Impian.jpg"
+  },
+  {
+    "id": "Proton_Wira",
+    "name": "پروتون ویرا",
+    "brand": "Proton",
+    "brandRaw": "Proton؛ زاگرس‌خودرو",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت بنزینی",
+    "market": "discontinued",
+    "statusRaw": "تولید و مونتاژ زاگرس‌خودرو متوقف شده و نمونه‌های ویرا در بازار کارکرده ایران حضور دارند.",
+    "fuel": "petrol",
+    "description": "پروتون ویرا یکی از شناخته‌شده‌ترین محصولات زاگرس‌خودرو بود و با ساختار یک سدان کامپکت اقتصادی وارد چرخه تولید داخل شد.",
+    "note": "سال تولید، نوع گیربکس و تجهیزات رفاهی بین نسخه‌های عرضه‌شده متفاوت است.",
+    "sources": [
+      "https://www.iranproton.com/proton?orderby=5",
+      "https://en.wikipedia.org/wiki/Zagross_Khodro"
+    ],
+    "image": "assets/images/cars/Proton_Wira.jpg"
+  },
+  {
     "id": "Peugeot_RD",
     "name": "پژو RD",
     "brand": "Iran Khodro",
@@ -3986,6 +5364,23 @@
       "https://car.ir/iran-khodro"
     ],
     "image": "assets/images/cars/Peugeot_2008.jpg"
+  },
+  {
+    "id": "Peugeot_205",
+    "name": "پژو ۲۰۵",
+    "brand": "Peugeot",
+    "brandRaw": "Peugeot؛ ایران‌خودرو",
+    "body": "hatchback",
+    "bodyRaw": "هاچ‌بک کوچک بنزینی",
+    "market": "discontinued",
+    "statusRaw": "تولید محدود و عرضه آن متوقف شده و نمونه‌های قدیمی در بازار کارکرده دیده می‌شوند.",
+    "fuel": "petrol",
+    "description": "پژو ۲۰۵ از مدل‌های قدیمی حضور پژو در ایران بود که پیش از تمرکز ایران‌خودرو بر خانواده ۴۰۵ و ۲۰۶ عرضه شد.",
+    "note": "تعداد نمونه‌های تولیدشده آن در ایران بسیار کمتر از پژو ۲۰۶ است.",
+    "sources": [
+      "https://ru.wikipedia.org/wiki/Iran_Khodro"
+    ],
+    "image": "assets/images/cars/Peugeot_205.jpg"
   },
   {
     "id": "Peugeot_206",
@@ -4058,6 +5453,24 @@
     "image": "assets/images/cars/Peugeot_301.jpg"
   },
   {
+    "id": "Peugeot_404",
+    "name": "پژو ۴۰۴",
+    "brand": "Peugeot",
+    "brandRaw": "Peugeot؛ وارداتی قدیمی",
+    "body": "sedan",
+    "bodyRaw": "سدان کلاسیک بنزینی",
+    "market": "discontinued",
+    "statusRaw": "وارداتی و حاضر در بازار تاریخی ایران؛ عرضه آن متوقف شده و نمونه‌های کلاسیک آن به‌صورت محدود باقی مانده‌اند.",
+    "fuel": "petrol",
+    "description": "پژو ۴۰۴ از نخستین مدل‌های شناخته‌شده پژو در بازار ایران بود و در میان خودروهای کلاسیک فرانسوی سابقه طولانی دارد.",
+    "note": "تعداد نمونه‌های سالم محدود است و خودروهای موجود ممکن است بازسازی یا تغییر فنی شده باشند.",
+    "sources": [
+      "https://car.ir/peugeot",
+      "https://www.sarpoosh.com/car-news/car-automobile/car-automobile980904241.html"
+    ],
+    "image": "assets/images/cars/Peugeot_404.jpg"
+  },
+  {
     "id": "Peugeot_405",
     "name": "پژو ۴۰۵",
     "brand": "Iran Khodro",
@@ -4093,6 +5506,24 @@
     "image": "assets/images/cars/Peugeot_407.jpg"
   },
   {
+    "id": "Peugeot_504",
+    "name": "پژو ۵۰۴",
+    "brand": "Peugeot",
+    "brandRaw": "Peugeot؛ وارداتی قدیمی",
+    "body": "sedan",
+    "bodyRaw": "سدان کلاسیک بنزینی",
+    "market": "discontinued",
+    "statusRaw": "وارداتی و حاضر در بازار تاریخی ایران؛ عرضه آن متوقف شده و نمونه‌های آن بیشتر در میان خودروهای کلاسیک دیده می‌شوند.",
+    "fuel": "petrol",
+    "description": "پژو ۵۰۴ یکی از مدل‌های باسابقه پژو در ایران بود و به دوام، استحکام و قابلیت استفاده در جاده‌های کشور شناخته می‌شد.",
+    "note": "مدل‌های سدان، استیشن و نمونه‌های بازسازی‌شده از نظر مشخصات تفاوت دارند.",
+    "sources": [
+      "https://car.ir/peugeot",
+      "https://www.sarpoosh.com/car-news/car-automobile/car-automobile980904241.html"
+    ],
+    "image": "assets/images/cars/Peugeot_504.jpg"
+  },
+  {
     "id": "Iran_Khodro_Peykan",
     "name": "پیکان",
     "brand": "Iran Khodro",
@@ -4108,6 +5539,23 @@
       "https://car.ir/iran-khodro"
     ],
     "image": "assets/images/cars/Iran_Khodro_Peykan.jpg"
+  },
+  {
+    "id": "Pars_Khodro_Rich",
+    "name": "پیکاپ ریچ",
+    "brand": "Dongfeng",
+    "brandRaw": "دانگ‌فنگ/پارس‌خودرو",
+    "body": "pickup",
+    "bodyRaw": "پیکاپ دوکابین بنزینی",
+    "market": "discontinued",
+    "statusRaw": "تولید و مونتاژ پارس‌خودرو در ایران متوقف شده و نمونه‌های کارکرده در بازار حضور دارند.",
+    "fuel": "petrol",
+    "description": "ریچ پیکاپ دوکابین دانگ‌فنگ بود که توسط پارس‌خودرو در بازار ایران عرضه شد و برای کار و استفاده خارج جاده شناخته می‌شود.",
+    "note": "وضعیت شاسی، انتقال نیرو و سابقه کارکرد در نمونه‌های کارکرده اهمیت زیادی دارد.",
+    "sources": [
+      "https://www.parskhodro.ir/"
+    ],
+    "image": "assets/images/cars/Pars_Khodro_Rich.jpg"
   },
   {
     "id": "Changan_Alsvin",
@@ -4150,7 +5598,7 @@
     "brandRaw": "چانگان/سایپا",
     "body": "crossover",
     "bodyRaw": "کراس‌اوور کامپکت",
-    "market": "imported",
+    "market": "domestic",
     "statusRaw": "عرضه و مونتاژ نسل قدیمی توسط سایپا؛ مدل کارکرده در بازار موجود است.",
     "fuel": "petrol",
     "description": "CS35 از نخستین کراس‌اوورهای چانگان در بازار ایران بود و برای شهر و خانواده طراحی شد.",
@@ -4246,6 +5694,23 @@
     "image": "assets/images/cars/Changan_Eado.jpg"
   },
   {
+    "id": "Chery_Arrizo_5",
+    "name": "چری آریزو ۵",
+    "brand": "Chery",
+    "brandRaw": "چری/مدیران خودرو",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت بنزینی",
+    "market": "discontinued",
+    "statusRaw": "تولید و مونتاژ مدیران خودرو در ایران متوقف شده و نسخه‌های فیس‌لیفت و اسپرت جایگزین آن شده‌اند.",
+    "fuel": "petrol",
+    "description": "آریزو ۵ سدان خانوادگی شناخته‌شده مدیران خودرو بود و به کابین مناسب، ظاهر جوان‌پسند و عرضه گسترده در بازار ایران شهرت داشت.",
+    "note": "آریزو ۵ معمولی، توربو و اسپرت از نظر موتور، گیربکس و تجهیزات تفاوت دارند.",
+    "sources": [
+      "https://shirazmvm.com/"
+    ],
+    "image": "assets/images/cars/Chery_Arrizo_5.jpg"
+  },
+  {
     "id": "Chery_Arrizo_5_Sport",
     "name": "چری آریزو ۵ اسپرت",
     "brand": "Chery",
@@ -4262,6 +5727,23 @@
       "https://car.ir/prices/mvm"
     ],
     "image": "assets/images/cars/Chery_Arrizo_5_Sport.jpg"
+  },
+  {
+    "id": "Chery_Arrizo_6",
+    "name": "چری آریزو ۶",
+    "brand": "Chery",
+    "brandRaw": "چری/مدیران خودرو",
+    "body": "sedan",
+    "bodyRaw": "سدان متوسط بنزینی",
+    "market": "discontinued",
+    "statusRaw": "تولید و مونتاژ مدیران خودرو در ایران متوقف شده و آریزو ۶ پرو جایگزین نسخه پایه شده است.",
+    "fuel": "petrol",
+    "description": "آریزو ۶ سدان بزرگ‌تر و مجهزتر چری در ایران بود و با فضای کابین مناسب و تجهیزات رفاهی بیشتر از آریزو ۵ عرضه شد.",
+    "note": "نسخه پایه و پرو از نظر طراحی، پیشرانه و تجهیزات یکسان نیستند.",
+    "sources": [
+      "https://shirazmvm.com/"
+    ],
+    "image": "assets/images/cars/Chery_Arrizo_6.jpg"
   },
   {
     "id": "Chery_Tiggo_4_Pro",
@@ -4304,7 +5786,7 @@
     "brandRaw": "مدیران خودرو/Chery",
     "body": "crossover",
     "bodyRaw": "کراس‌اوور کامپکت",
-    "market": "imported",
+    "market": "domestic",
     "statusRaw": "مونتاژ و عرضه در دوره‌های قبلی؛ نسخه‌های جدید با نام فونیکس ادامه یافتند.",
     "fuel": "petrol",
     "description": "Tiggo 7 کراس‌اوور خانوادگی با طراحی مدرن‌تر و امکانات بیشتر از تیگو ۵ بود.",
@@ -4367,13 +5849,49 @@
     "image": "assets/images/cars/Chery_Arrizo_6_Pro.jpg"
   },
   {
+    "id": "Chery_Tiggo_7_Pro",
+    "name": "چری/فونیکس تیگو ۷ پرو",
+    "brand": "Chery",
+    "brandRaw": "Chery؛ مدیران خودرو با برند فونیکس",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت بنزینی",
+    "market": "domestic",
+    "statusRaw": "عرضه داخلی با برند فونیکس انجام شد و نسخه‌های قبلی آن جای خود را به مدل‌های جدیدتر دادند.",
+    "fuel": "petrol",
+    "description": "تیگو ۷ پرو نسخه به‌روزشده تیگو ۷ و یکی از کراس‌اوورهای شناخته‌شده مونتاژی مدیران خودرو است.",
+    "note": "این رکورد مربوط به تیگو ۷ پرو معمولی است و با تیگو ۷ پرو مکس تفاوت دارد.",
+    "sources": [
+      "https://car.ir/prices/mvm",
+      "https://car.ir/iran-khodro"
+    ],
+    "image": "assets/images/cars/Chery_Tiggo_7_Pro.jpg"
+  },
+  {
+    "id": "Cadillac_Iran",
+    "name": "کادیلاک ایران",
+    "brand": "Cadillac",
+    "brandRaw": "Cadillac؛ جنرال موتورز ایران/پارس‌خودرو",
+    "body": "sedan",
+    "bodyRaw": "سدان لوکس کلاسیک بنزینی",
+    "market": "discontinued",
+    "statusRaw": "تولید و مونتاژ تاریخی پارس‌خودرو متوقف شده و نمونه‌های محدود آن در بازار کلکسیونی باقی مانده‌اند.",
+    "fuel": "petrol",
+    "description": "کادیلاک ایران از خاص‌ترین خودروهای تولیدشده در دوره جنرال موتورز ایران بود.",
+    "note": "قطعات و مشخصات نمونه‌های مختلف به سال ساخت و تیپ خودرو وابسته است.",
+    "sources": [
+      "https://www.sarpoosh.com/car-news/car-terms/pars-khodro-company970323.html",
+      "https://en.wikipedia.org/wiki/Pars_Khodro"
+    ],
+    "image": "assets/images/cars/Cadillac_Iran.jpg"
+  },
+  {
     "id": "Bahman_Capra_2",
     "name": "کاپرا ۲",
     "brand": "Bahman",
     "brandRaw": "گروه بهمن",
     "body": "pickup",
     "bodyRaw": "پیکاپ دوکابین",
-    "market": "imported",
+    "market": "domestic",
     "statusRaw": "محصول مونتاژی و کاری بازار ایران.",
     "fuel": "petrol",
     "description": "Capra 2 برای حمل بار، استفاده روستایی و مسیرهای خارج‌جاده‌ای طراحی شده است.",
@@ -4419,6 +5937,42 @@
     "image": "assets/images/cars/Kia_Sportage.jpg"
   },
   {
+    "id": "Kia_Optima",
+    "name": "کیا اپتیما",
+    "brand": "Kia",
+    "brandRaw": "Kia؛ وارداتی",
+    "body": "sedan",
+    "bodyRaw": "سدان متوسط بنزینی",
+    "market": "discontinued",
+    "statusRaw": "وارداتی و حاضر در بازار ایران؛ عرضه رسمی آن متوقف شده و در بازار کارکرده شناخته‌شده است.",
+    "fuel": "petrol",
+    "description": "اپتیما یکی از سدان‌های وارداتی محبوب کیا در ایران بود و با طراحی خانوادگی، کابین مناسب و نسخه‌های مختلف عرضه شد.",
+    "note": "نسل‌های مختلف، نسخه‌های معمولی و هیبریدی و تجهیزات خودروها با هم تفاوت دارند.",
+    "sources": [
+      "https://www.samatak.com/news/car/%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D9%BE%D8%B1%D8%B7%D8%B1%D9%81%D8%AF%D8%A7%D8%B1-%D8%AC%D9%87%D8%A7%D9%86.html",
+      "https://www.forsatnet.ir/images/pdf/13961009_all.pdf"
+    ],
+    "image": "assets/images/cars/Kia_Optima.jpg"
+  },
+  {
+    "id": "Kia_Opirus",
+    "name": "کیا اپیروس",
+    "brand": "Kia",
+    "brandRaw": "Kia؛ وارداتی",
+    "body": "sedan",
+    "bodyRaw": "سدان بزرگ بنزینی",
+    "market": "discontinued",
+    "statusRaw": "وارداتی قدیمی و حاضر در بازار کارکرده؛ عرضه آن متوقف شده است.",
+    "fuel": "petrol",
+    "description": "اپیروس از سدان‌های بزرگ و قدیمی کیا بود که با کابین جادار و موتور قدرتمند در بازار ایران شناخته می‌شد.",
+    "note": "نمونه‌های موجود از نظر سال ساخت، موتور و امکانات رفاهی اختلاف دارند.",
+    "sources": [
+      "https://car.ir/kia",
+      "https://car.ir/prices/kia"
+    ],
+    "image": "assets/images/cars/Kia_Opirus.jpg"
+  },
+  {
     "id": "Kia_Telluride",
     "name": "کیا تلوراید",
     "brand": "Kia",
@@ -4459,7 +6013,7 @@
     "brandRaw": "کیا",
     "body": "sedan",
     "bodyRaw": "سدان کامپکت",
-    "market": "imported",
+    "market": "both",
     "statusRaw": "وارداتی، مونتاژی در دوره‌های گذشته و حاضر در بازار کارکرده",
     "fuel": "petrol",
     "description": "سراتو سدان شهری و خانوادگی کیا است که با سواری متعادل، کابین چهار یا پنج‌نفره و بازار قطعات شناخته می‌شود. نسخه‌های وارداتی و مونتاژی ایران از نظر موتور و امکانات یکسان نیستند.",
@@ -4505,6 +6059,96 @@
     "image": "assets/images/cars/Kia_Sorento.jpg"
   },
   {
+    "id": "Kia_Soul",
+    "name": "کیا سول",
+    "brand": "Kia",
+    "brandRaw": "Kia؛ وارداتی",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور شهری بنزینی",
+    "market": "discontinued",
+    "statusRaw": "وارداتی قدیمی و حاضر در بازار کارکرده؛ عرضه آن متوقف شده است.",
+    "fuel": "petrol",
+    "description": "سول با فرم جعبه‌ای، کابین جادار و طراحی متفاوت یکی از مدل‌های خاص کیا در بازار وارداتی ایران بود.",
+    "note": "نسل اول و نسخه‌های مختلف سول از نظر موتور و تجهیزات تفاوت دارند.",
+    "sources": [
+      "https://car.ir/kia",
+      "https://car.ir/prices/kia"
+    ],
+    "image": "assets/images/cars/Kia_Soul.jpg"
+  },
+  {
+    "id": "Kia_Mohave",
+    "name": "کیا موهاوی",
+    "brand": "Kia",
+    "brandRaw": "Kia؛ وارداتی",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند بزرگ بنزینی",
+    "market": "discontinued",
+    "statusRaw": "وارداتی قدیمی و حاضر در بازار کارکرده؛ عرضه آن متوقف شده است.",
+    "fuel": "petrol",
+    "description": "موهاوی شاسی‌بلند بزرگ کیا با موتورهای قدرتمند و قابلیت دو دیفرانسیل بود و در بازار ایران به نسخه‌های V6 و V8 شناخته می‌شود.",
+    "note": "موتور، تعداد سیلندر و سامانه انتقال قدرت بین نمونه‌های موجود متفاوت است.",
+    "sources": [
+      "https://car.ir/kia",
+      "https://car.ir/prices/kia"
+    ],
+    "image": "assets/images/cars/Kia_Mohave.jpg"
+  },
+  {
+    "id": "Kia_Picanto",
+    "name": "کیا پیکانتو",
+    "brand": "Kia",
+    "brandRaw": "Kia؛ وارداتی",
+    "body": "hatchback",
+    "bodyRaw": "هاچ‌بک شهری بنزینی",
+    "market": "imported",
+    "statusRaw": "وارداتی و عرضه محدود در بازار ایران؛ نمونه‌های کارکرده آن در بازار دیده می‌شوند.",
+    "fuel": "petrol",
+    "description": "پیکانتو یک هاچ‌بک کوچک شهری کیا است که به ابعاد جمع‌وجور، مصرف مناسب و استفاده آسان در شهر شناخته می‌شود.",
+    "note": "تیپ، سال ساخت و موتور نمونه‌های واردشده ممکن است متفاوت باشد.",
+    "sources": [
+      "https://www.forsatnet.ir/images/pdf/13950519_all.pdf",
+      "https://www.kia.com/ir/"
+    ],
+    "image": "assets/images/cars/Kia_Picanto.jpg"
+  },
+  {
+    "id": "Kia_Cadenza",
+    "name": "کیا کادنزا",
+    "brand": "Kia",
+    "brandRaw": "Kia؛ وارداتی",
+    "body": "sedan",
+    "bodyRaw": "سدان بزرگ بنزینی",
+    "market": "discontinued",
+    "statusRaw": "وارداتی و حاضر در بازار کارکرده؛ عرضه آن متوقف شده است.",
+    "fuel": "petrol",
+    "description": "کادنزا سدان بزرگ و مجهز کیا بود که در تعداد محدود به بازار ایران راه پیدا کرد و در رده خودروهای خانوادگی لوکس قرار می‌گیرد.",
+    "note": "نسل و تیپ کادنزا روی مشخصات موتور و سطح امکانات اثر دارد.",
+    "sources": [
+      "https://car.ir/kia",
+      "https://car.ir/prices/kia"
+    ],
+    "image": "assets/images/cars/Kia_Cadenza.jpg"
+  },
+  {
+    "id": "Kia_Carens",
+    "name": "کیا کارنز",
+    "brand": "Kia",
+    "brandRaw": "Kia؛ وارداتی",
+    "body": "van",
+    "bodyRaw": "ون خانوادگی بنزینی",
+    "market": "discontinued",
+    "statusRaw": "وارداتی قدیمی و حاضر در بازار کارکرده؛ عرضه آن متوقف شده است.",
+    "fuel": "petrol",
+    "description": "کارنز یک خودروی چندمنظوره خانوادگی با کابین جادار و ظرفیت مناسب سفر بود که به‌صورت محدود در ایران عرضه شد.",
+    "note": "نسل‌های مختلف کارنز از نظر تعداد صندلی، موتور و تجهیزات تفاوت دارند.",
+    "sources": [
+      "https://car.ir/kia",
+      "https://car.ir/prices/kia"
+    ],
+    "image": "assets/images/cars/Kia_Carens.jpg"
+  },
+  {
     "id": "Kia_Carnival",
     "name": "کیا کارنیوال",
     "brand": "Kia",
@@ -4520,6 +6164,24 @@
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
     "image": "assets/images/cars/Kia_Carnival.jpg"
+  },
+  {
+    "id": "Kish_Khodro_Sinad",
+    "name": "کیش خودرو سیناد",
+    "brand": "Kish Khodro",
+    "brandRaw": "کیش خودرو / Renault",
+    "body": "hatchback",
+    "bodyRaw": "هاچ‌بک شهری بنزینی",
+    "market": "discontinued",
+    "statusRaw": "تولید کیش خودرو متوقف شده و نمونه‌های آن در بازار کارکرده و آرشیو خودروهای تاریخی ایران دیده می‌شوند.",
+    "fuel": "petrol",
+    "description": "سیناد یک هاچ‌بک ایرانی محصول کیش خودرو بود که با استفاده از مجموعه فنی رنو در ایران تولید شد و یکی از پروژه‌های متفاوت خودروسازی کشور به‌شمار می‌رود.",
+    "note": "نسخه‌های معمولی، سیناد کوپه و نمونه‌های بازسازی‌شده ممکن است از نظر تجهیزات و وضعیت فنی تفاوت داشته باشند.",
+    "sources": [
+      "https://autocade.net/index.php/Kish_Khodro_Sinad",
+      "https://digiato.com/article/2019/05/30/%D8%B3%D8%B1%DA%AF%D8%B0%D8%B4%D8%AA-%D8%AE%D9%88%D8%A7%D9%86%D8%AF%D9%86%DB%8C-%D8%B3%DB%8C%D9%86%D8%A7%D8%AF-%D9%88-%DA%A9%DB%8C%D8%B4-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D8%9B-%D8%B9%D9%85%D8%B1-%DA%A9"
+    ],
+    "image": "assets/images/cars/Kish_Khodro_Sinad.jpg"
   },
   {
     "id": "KMC_A5",
@@ -4717,6 +6379,74 @@
       "https://car.ir/prices"
     ],
     "image": "assets/images/cars/Great_Wall_Poer.jpg"
+  },
+  {
+    "id": "Great_Wall_M4",
+    "name": "گریت‌وال هاوال M4",
+    "brand": "Great Wall",
+    "brandRaw": "گریت‌وال/دیار خودرو",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور شهری بنزینی",
+    "market": "discontinued",
+    "statusRaw": "مونتاژ و عرضه محدود دیار خودرو در ایران متوقف شده و در بازار کارکرده حضور دارد.",
+    "fuel": "petrol",
+    "description": "هاوال M4 کراس‌اوور کوچک دیار خودرو بود که با ابعاد شهری، مصرف نسبتاً پایین و طراحی متفاوت در بازار ایران عرضه شد.",
+    "note": "این مدل با هاوال H2 و دیگر محصولات هاوال از نظر پلتفرم و ابعاد تفاوت دارد.",
+    "sources": [
+      "https://www.mashin3.com/car/great-wall/%DA%AF%D8%B1%DB%8C%D8%AA-%D9%88%D8%A7%D9%84-m4.html"
+    ],
+    "image": "assets/images/cars/Great_Wall_M4.jpg"
+  },
+  {
+    "id": "Great_Wall_C20",
+    "name": "گریت‌وال ولکس C20",
+    "brand": "Great Wall",
+    "brandRaw": "گریت‌وال/دیار خودرو",
+    "body": "hatchback",
+    "bodyRaw": "هاچ‌بک شهری بنزینی",
+    "market": "discontinued",
+    "statusRaw": "مونتاژ و عرضه محدود دیار خودرو در ایران متوقف شده و در بازار کارکرده حضور دارد.",
+    "fuel": "petrol",
+    "description": "ولکس C20 هاچ‌بک کوچک گریت‌وال بود که در دوره کوتاهی در بازار ایران و کنار محصولات دیار خودرو دیده شد.",
+    "note": "نمونه‌های موجود کم‌تعداد هستند و دسترسی به قطعات باید پیش از خرید بررسی شود.",
+    "sources": [
+      "https://www.diarauto.ir/"
+    ],
+    "image": "assets/images/cars/Great_Wall_C20.jpg"
+  },
+  {
+    "id": "Great_Wall_Voleex_C30",
+    "name": "گریت‌وال ولکس C30",
+    "brand": "Great Wall",
+    "brandRaw": "گریت‌وال/دیار خودرو",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت بنزینی",
+    "market": "discontinued",
+    "statusRaw": "مونتاژ و عرضه محدود دیار خودرو در ایران متوقف شده و در بازار کارکرده دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "ولکس C30 سدان کامپکت گریت‌وال بود که با تجهیزات مناسب و قیمت رقابتی در دوره‌ای کوتاه در ایران عرضه شد.",
+    "note": "سلامت گیربکس و دسترسی به قطعات در نمونه‌های کارکرده باید بررسی شود.",
+    "sources": [
+      "https://www.diarauto.ir/"
+    ],
+    "image": "assets/images/cars/Great_Wall_Voleex_C30.jpg"
+  },
+  {
+    "id": "Great_Wall_Wingle_5",
+    "name": "گریت‌وال وینگل ۵",
+    "brand": "Great Wall",
+    "brandRaw": "گریت‌وال/دیار خودرو",
+    "body": "pickup",
+    "bodyRaw": "پیکاپ دوکابین بنزینی",
+    "market": "discontinued",
+    "statusRaw": "مونتاژ و عرضه محدود دیار خودرو در ایران متوقف شده و نمونه‌های کارکرده در بازار حضور دارند.",
+    "fuel": "petrol",
+    "description": "وینگل ۵ از پیکاپ‌های دوکابین شناخته‌شده گریت‌وال در ایران بود و برای کاربری شهری و مسیرهای خارج جاده استفاده می‌شد.",
+    "note": "نوع انتقال نیرو، موتور و تیپ بدنه بین نمونه‌ها متفاوت است.",
+    "sources": [
+      "https://www.diarauto.ir/"
+    ],
+    "image": "assets/images/cars/Great_Wall_Wingle_5.jpg"
   },
   {
     "id": "Great_Wall_Wingle_7",

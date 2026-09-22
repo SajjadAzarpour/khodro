@@ -13,11 +13,7 @@ String carHeroTag(Car car) => 'car-hero-${car.id}';
 /// Mirrors the reference design where the imagery carries the layout and the
 /// text is a light overlay rather than a separate block below the image.
 class CarCard extends StatelessWidget {
-  const CarCard({
-    super.key,
-    required this.car,
-    required this.onTap,
-  });
+  const CarCard({super.key, required this.car, required this.onTap});
 
   final Car car;
   final VoidCallback onTap;
@@ -36,32 +32,32 @@ class CarCard extends StatelessWidget {
             children: [
               _CardImage(car: car),
 
-            // Bottom scrim so white text stays legible over bright bodywork.
-            const Positioned.fill(
-              child: DecoratedBox(
-                decoration: BoxDecoration(
-                  gradient: LinearGradient(
-                    begin: Alignment.topCenter,
-                    end: Alignment.bottomCenter,
-                    stops: [0.35, 0.68, 1.0],
-                    colors: [
-                      Colors.transparent,
-                      Color(0x66000000),
-                      Color(0xD9000000),
-                    ],
+              // Bottom scrim so white text stays legible over bright bodywork.
+              const Positioned.fill(
+                child: DecoratedBox(
+                  decoration: BoxDecoration(
+                    gradient: LinearGradient(
+                      begin: Alignment.topCenter,
+                      end: Alignment.bottomCenter,
+                      stops: [0.35, 0.68, 1.0],
+                      colors: [
+                        Colors.transparent,
+                        Color(0x66000000),
+                        Color(0xD9000000),
+                      ],
+                    ),
                   ),
                 ),
               ),
-            ),
 
-            // Fuel badge, top-start. Only shown for non-petrol models so it
-            // stays a meaningful signal instead of decorating every card.
-            if (car.fuel != Fuel.petrol)
-              Positioned(
-                top: 10,
-                right: 10,
-                child: _FuelBadge(fuel: car.fuel),
-              ),
+              // Fuel badge, top-start. Only shown for non-petrol models so it
+              // stays a meaningful signal instead of decorating every card.
+              if (car.fuel != Fuel.petrol)
+                Positioned(
+                  top: 10,
+                  right: 10,
+                  child: _FuelBadge(fuel: car.fuel),
+                ),
 
               Positioned(
                 left: 12,
@@ -116,7 +112,8 @@ class _CardImage extends StatelessWidget {
             // roofline, so bias the crop slightly upward toward the car body.
             alignment: const Alignment(0, -0.1),
             filterQuality: FilterQuality.medium,
-            errorBuilder: (_, __, ___) => _Placeholder(name: car.name, brand: car.brandFaName),
+            errorBuilder: (_, __, ___) =>
+                _Placeholder(name: car.name, brand: car.brandFaName),
           );
 
     return Hero(
@@ -260,8 +257,11 @@ class CarMasonryGrid extends StatefulWidget {
   /// Responsive column count: 2 on a portrait phone, 3 in landscape, 4 on a
   /// tablet/desktop window. The app must render correctly at every rotation,
   /// so the grid never assumes a fixed phone-portrait width.
-  static int columnCountFor(double width) =>
-      width < 560 ? 2 : width < 840 ? 3 : 4;
+  static int columnCountFor(double width) => width < 560
+      ? 2
+      : width < 840
+      ? 3
+      : 4;
 
   @override
   State<CarMasonryGrid> createState() => _CarMasonryGridState();
@@ -297,24 +297,32 @@ class _CarMasonryGridState extends State<CarMasonryGrid> {
 
     // Start the next page before the user actually hits the bottom, so the
     // reveal lands during momentum rather than after the list stops.
-    final remaining = _scroll.position.maxScrollExtent - _scroll.position.pixels;
+    final remaining =
+        _scroll.position.maxScrollExtent - _scroll.position.pixels;
     if (remaining < _scroll.position.viewportDimension * 1.5) {
       setState(() {
-        _visibleCount = (_visibleCount + widget.pageSize).clamp(0, widget.cars.length);
+        _visibleCount = (_visibleCount + widget.pageSize).clamp(
+          0,
+          widget.cars.length,
+        );
       });
     }
   }
 
   void _ensureLayout(double width) {
     final cars = widget.cars;
-    if (_layout != null && _laidOutForWidth == width && identical(_laidOutForCars, cars)) {
+    if (_layout != null &&
+        _laidOutForWidth == width &&
+        identical(_laidOutForCars, cars)) {
       return;
     }
     final columns = CarMasonryGrid.columnCountFor(width);
     final spacing = widget.spacing;
     _layout = _MasonryLayout.compute(
       cars: cars,
-      columnWidth: (width - widget.padding.horizontal - spacing * (columns - 1)) / columns,
+      columnWidth:
+          (width - widget.padding.horizontal - spacing * (columns - 1)) /
+          columns,
       spacing: spacing,
       columns: columns,
     );
@@ -526,11 +534,11 @@ class _PageLoader extends StatelessWidget {
         child: SizedBox(
           width: 22,
           height: 22,
-          child: CircularProgressIndicator(
+          child: MotionProgressIndicator(
+            size: 22,
             strokeWidth: 2,
-            valueColor: AlwaysStoppedAnimation(
-              Colors.white.withValues(alpha: 0.28),
-            ),
+            color: Colors.white.withValues(alpha: 0.28),
+            semanticsLabel: 'در حال بارگذاری خودروها',
           ),
         ),
       ),
@@ -551,9 +559,12 @@ class _EmptyState extends StatelessWidget {
         child: EntranceFadeSlide(
           duration: const Duration(milliseconds: 350),
           child: TweenAnimationBuilder(
-            tween: Tween<double>(begin: 0.6, end: 1),
-            duration: const Duration(milliseconds: 500),
-            curve: Curves.easeOutBack,
+            tween: Tween<double>(
+              begin: motionDisabled(context) ? 1 : 0.6,
+              end: 1,
+            ),
+            duration: motionDuration(context, MotionDurations.emphasis),
+            curve: MotionCurves.pop,
             builder: (context, scale, _) {
               return Transform.scale(
                 scale: scale,
@@ -566,10 +577,7 @@ class _EmptyState extends StatelessWidget {
                       color: Colors.white24,
                     ),
                     SizedBox(height: 14),
-                    Text(
-                      'خودرویی با این مشخصات پیدا نشد',
-                      style: AppText.meta,
-                    ),
+                    Text('خودرویی با این مشخصات پیدا نشد', style: AppText.meta),
                   ],
                 ),
               );

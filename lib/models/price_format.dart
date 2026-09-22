@@ -15,7 +15,18 @@ const String _decimalSep = '٫';
 /// U+066C ARABIC THOUSANDS SEPARATOR — the "," of Persian numerics.
 const String _thousandsSep = '٬';
 
-const List<String> _faDigits = ['۰', '۱', '۲', '۳', '۴', '۵', '۶', '۷', '۸', '۹'];
+const List<String> _faDigits = [
+  '۰',
+  '۱',
+  '۲',
+  '۳',
+  '۴',
+  '۵',
+  '۶',
+  '۷',
+  '۸',
+  '۹',
+];
 
 /// Converts every ASCII digit in [input] to its Persian-Indic counterpart.
 String toPersianDigits(String input) {
@@ -92,6 +103,10 @@ class PriceFormat {
   static String age(DateTime? when, {DateTime? now}) {
     if (when == null) return 'نامشخص';
     final diff = (now ?? DateTime.now()).difference(when);
+    // A device clock can be behind the feed timestamp. Do not present a
+    // future scrape as if it were fresh; that makes a stale clock look like a
+    // successful update.
+    if (diff.isNegative) return 'زمان نامعتبر';
     if (diff.inMinutes < 2) return 'همین حالا';
     if (diff.inHours < 1) return '${group(diff.inMinutes)} دقیقه پیش';
     if (diff.inHours < 24) return '${group(diff.inHours)} ساعت پیش';

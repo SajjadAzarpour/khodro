@@ -8,6 +8,7 @@ import '../models/price_repository.dart';
 import '../services/price_crawler.dart';
 import '../services/price_feed_service.dart';
 import '../theme/app_theme.dart';
+import 'motion.dart';
 
 /// The "قیمت روز" block in the detail sheet.
 ///
@@ -19,11 +20,7 @@ import '../theme/app_theme.dart';
 ///
 /// Owns its own async state so the rest of the sheet stays synchronous.
 class CarPriceSection extends StatefulWidget {
-  const CarPriceSection({
-    super.key,
-    required this.car,
-    this.crawler,
-  });
+  const CarPriceSection({super.key, required this.car, this.crawler});
 
   final Car car;
 
@@ -43,6 +40,7 @@ class _CarPriceSectionState extends State<CarPriceSection> {
   bool _loading = true;
   bool _refreshing = false;
   String? _statusNote;
+  int _requestToken = 0;
 
   @override
   void initState() {
@@ -51,7 +49,9 @@ class _CarPriceSectionState extends State<CarPriceSection> {
   }
 
   Future<void> _fetch({bool force = false}) async {
+    final requestToken = ++_requestToken;
     if (force) {
+      if (!mounted) return;
       setState(() {
         _refreshing = true;
         _statusNote = null;
@@ -60,32 +60,39 @@ class _CarPriceSectionState extends State<CarPriceSection> {
 
     try {
       var result = await _crawler.fetch(widget.car, force: force);
+      var usedSnapshot = false;
 
       // A crawl that found nothing (dead sites, blocked network, or a model
       // no listing carries) still shouldn't leave the section blank: the
       // bundled snapshot is a legitimate fallback, rendered with a stale
       // banner so the user knows it isn't live.
-      if (result.report.isEmpty && !force) {
+      if (result.report.isEmpty) {
         final snapshot = await _snapshot();
         if (snapshot != null && !snapshot.isEmpty) {
+          usedSnapshot = true;
           result = LivePriceResult(
             report: snapshot,
             sourcesQueried: result.sourcesQueried,
             sourcesSucceeded: result.sourcesSucceeded,
             error: result.error,
+            usedSnapshot: true,
           );
         }
       }
 
-      if (!mounted) return;
+      if (!mounted || requestToken != _requestToken) return;
       setState(() {
         _result = result;
         _loading = false;
         _refreshing = false;
-        _statusNote = force && result.report.isEmpty ? 'آگهی تازه‌ای پیدا نشد' : null;
+        _statusNote = force && result.report.isEmpty
+            ? 'آگهی تازه‌ای پیدا نشد'
+            : force && usedSnapshot
+            ? 'قیمت تازه‌ای پیدا نشد؛ آخرین داده نمایش داده شد'
+            : null;
       });
     } catch (_) {
-      if (!mounted) return;
+      if (!mounted || requestToken != _requestToken) return;
       setState(() {
         _loading = false;
         _refreshing = false;
@@ -96,8 +103,7 @@ class _CarPriceSectionState extends State<CarPriceSection> {
 
   /// The bundled feed's report for this car, if the repository has loaded.
   Future<PriceReport?> _snapshot() async {
-    final repo = PriceRepository.instanceOrNull ??
-        await PriceRepository.load();
+    final repo = PriceRepository.instanceOrNull ?? await PriceRepository.load();
     return repo.reportFor(widget.car);
   }
 
@@ -113,7 +119,12 @@ class _CarPriceSectionState extends State<CarPriceSection> {
           children: [
             const _SectionLabel('قیمت روز'),
             const Spacer(),
-            _RefreshButton(refreshing: _refreshing, onTap: () => _fetch(force: true)),
+            _RefreshButton(
+              refreshing: _refreshing,
+              onTap: (_loading || _refreshing)
+                  ? null
+                  : () => _fetch(force: true),
+            ),
           ],
         ),
         const SizedBox(height: 10),
@@ -163,9 +174,9 @@ class _CarPriceSectionState extends State<CarPriceSection> {
           Text(
             failed
                 ? 'در این لحظه دسترسی به سایت‌های قیمت ممکن نشد. اتصال اینترنت را '
-                    'بررسی کنید و با دکمه بالا دوباره تلاش کنید.'
+                      'بررسی کنید و با دکمه بالا دوباره تلاش کنید.'
                 : 'برای این مدل آگهی قیمت‌داری در سایت‌های بازار ایران پیدا نشد. '
-                    'می‌توانید با دکمه بالا دوباره جست‌وجو کنید.',
+                      'می‌توانید با دکمه بالا دوباره جست‌وجو کنید.',
             style: AppText.label.copyWith(height: 1.7),
           ),
         ],
@@ -221,14 +232,20 @@ class _CarPriceSectionState extends State<CarPriceSection> {
                 style: AppText.label.copyWith(letterSpacing: 0.2),
               ),
               const SizedBox(height: 3),
-              Text(
-                PriceFormat.compact(startFrom),
+              _AnimatedPriceText(
+                toman: startFrom,
                 style: AppText.h1.copyWith(fontSize: 24, height: 1.3),
               ),
               const SizedBox(height: 2),
-              Text(
-                '${PriceFormat.exact(startFrom)} · ${report.startingFromLabel}',
-                style: AppText.label.copyWith(fontSize: 11, height: 1.4),
+              AnimatedNumber(
+                value: startFrom.toDouble(),
+                builder: (context, animatedValue) => Text(
+                  '${PriceFormat.exact(animatedValue.round())} · '
+                  '${report.startingFromLabel}',
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: AppText.label.copyWith(fontSize: 11, height: 1.4),
+                ),
               ),
               const SizedBox(height: 11),
               // The headline band alone can mislead — "شروع از" might be a
@@ -240,7 +257,8 @@ class _CarPriceSectionState extends State<CarPriceSection> {
                   color: const Color(0xFF34C759),
                   range: newRange,
                 ),
-              if (newRange != null && usedRange != null) const SizedBox(height: 6),
+              if (newRange != null && usedRange != null)
+                const SizedBox(height: 6),
               if (usedRange != null)
                 _KindBand(
                   label: 'کارکرده',
@@ -252,7 +270,8 @@ class _CarPriceSectionState extends State<CarPriceSection> {
                 children: [
                   _Stat(
                     label: 'پوشش داده',
-                    value: '${PriceFormat.group(priced.length)} آگهی از '
+                    value:
+                        '${PriceFormat.group(priced.length)} آگهی از '
                         '${PriceFormat.group(bySource.length)} سایت',
                   ),
                   _StatDivider(),
@@ -305,16 +324,13 @@ class _SiteGroupState extends State<_SiteGroup> {
 
   @override
   Widget build(BuildContext context) {
-    final quotes = widget.quotes
-      ..sort((a, b) => a.toman.compareTo(b.toman));
+    final quotes = widget.quotes..sort((a, b) => a.toman.compareTo(b.toman));
     // The band header reflects whole-car prices only; installment rows stay
     // listed inside the group but are individually flagged as پیش‌پرداخت.
     final priced = quotes
         .where((q) => q.toman > 0 && q.kind != PriceKind.installment)
         .toList();
-    final shown = _expanded
-        ? quotes
-        : quotes.take(_collapsedCount).toList();
+    final shown = _expanded ? quotes : quotes.take(_collapsedCount).toList();
     final hidden = quotes.length - shown.length;
 
     final lo = priced.isEmpty ? null : priced.first.toman;
@@ -353,8 +369,8 @@ class _SiteGroupState extends State<_SiteGroup> {
                     (lo == null || hi == null)
                         ? '${PriceFormat.group(quotes.length)} مورد'
                         : lo == hi
-                            ? 'قیمت: ${PriceFormat.compact(lo)}'
-                            : 'بازه: ${PriceFormat.compact(lo)} تا ${PriceFormat.compact(hi)}',
+                        ? 'قیمت: ${PriceFormat.compact(lo)}'
+                        : 'بازه: ${PriceFormat.compact(lo)} تا ${PriceFormat.compact(hi)}',
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
                     textAlign: TextAlign.end,
@@ -420,9 +436,11 @@ class _PriceSkeleton extends StatelessWidget {
               const SizedBox(
                 width: 15,
                 height: 15,
-                child: CircularProgressIndicator(
+                child: MotionProgressIndicator(
+                  size: 15,
                   strokeWidth: 1.8,
                   color: AppColors.accentBorder,
+                  semanticsLabel: 'در حال جست‌وجوی قیمت',
                 ),
               ),
               const SizedBox(width: 11),
@@ -471,8 +489,8 @@ class _KindBand extends StatelessWidget {
     final value = r == null
         ? 'آگهی قیمت‌دار ندارد'
         : r.$1 == r.$2
-            ? PriceFormat.compact(r.$1)
-            : '${PriceFormat.compact(r.$1)} تا ${PriceFormat.compact(r.$2)}';
+        ? PriceFormat.compact(r.$1)
+        : '${PriceFormat.compact(r.$1)} تا ${PriceFormat.compact(r.$2)}';
 
     return Row(
       children: [
@@ -635,10 +653,12 @@ class _QuoteTile extends StatelessWidget {
                 Column(
                   crossAxisAlignment: CrossAxisAlignment.end,
                   children: [
-                    Text(
-                      PriceFormat.compact(quote.toman),
+                    _AnimatedPriceText(
+                      toman: quote.toman,
                       style: AppText.chip.copyWith(
-                        color: isInstallment ? const Color(0xFFF5A623) : AppColors.text,
+                        color: isInstallment
+                            ? const Color(0xFFF5A623)
+                            : AppColors.text,
                         fontWeight: FontWeight.w700,
                         fontSize: 13,
                       ),
@@ -665,6 +685,29 @@ class _QuoteTile extends StatelessWidget {
             ],
           ),
         ),
+      ),
+    );
+  }
+}
+
+/// A formatted price whose numeric portion interpolates when a fresh report
+/// replaces the previous one. Formatting remains Persian throughout the
+/// animation, including compact units such as میلیون and میلیارد.
+class _AnimatedPriceText extends StatelessWidget {
+  const _AnimatedPriceText({required this.toman, required this.style});
+
+  final int toman;
+  final TextStyle style;
+
+  @override
+  Widget build(BuildContext context) {
+    return AnimatedNumber(
+      value: toman.toDouble(),
+      builder: (context, animatedValue) => Text(
+        PriceFormat.compact(animatedValue.round()),
+        maxLines: 1,
+        overflow: TextOverflow.ellipsis,
+        style: style,
       ),
     );
   }
@@ -709,7 +752,7 @@ class _RefreshButton extends StatelessWidget {
   const _RefreshButton({required this.refreshing, required this.onTap});
 
   final bool refreshing;
-  final VoidCallback onTap;
+  final VoidCallback? onTap;
 
   @override
   Widget build(BuildContext context) {
@@ -729,9 +772,11 @@ class _RefreshButton extends StatelessWidget {
                 ? const SizedBox(
                     width: 12,
                     height: 12,
-                    child: CircularProgressIndicator(
+                    child: MotionProgressIndicator(
+                      size: 12,
                       strokeWidth: 1.7,
                       color: AppColors.textMuted,
+                      semanticsLabel: 'در حال جست‌وجوی قیمت',
                     ),
                   )
                 : const Icon(
@@ -770,7 +815,9 @@ class _Footer extends StatelessWidget {
     }
 
     final updated = PriceFormat.age(report.fetchedAt);
-    final sourceText = sources.isEmpty ? 'سایت‌های بازار ایران' : sources.join('، ');
+    final sourceText = sources.isEmpty
+        ? 'سایت‌های بازار ایران'
+        : sources.join('، ');
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
@@ -784,8 +831,10 @@ class _Footer extends StatelessWidget {
             ),
             const SizedBox(width: 6),
             Text(
-              '${PriceFormat.group(result.sourcesSucceeded)} از '
-              '${PriceFormat.group(result.sourcesQueried)} سایت پاسخ داد',
+              result.usedSnapshot
+                  ? 'نسخه ذخیره‌شده نمایش داده می‌شود'
+                  : '${PriceFormat.group(result.sourcesSucceeded)} از '
+                        '${PriceFormat.group(result.sourcesQueried)} سایت پاسخ داد',
               style: AppText.label.copyWith(fontSize: 10.5),
             ),
           ],
@@ -799,12 +848,17 @@ class _Footer extends StatelessWidget {
               color: AppColors.textFaint,
             ),
             const SizedBox(width: 6),
-            Text('آخرین به‌روزرسانی: $updated',
-                style: AppText.label.copyWith(fontSize: 10.5)),
+            Text(
+              'آخرین به‌روزرسانی: $updated',
+              style: AppText.label.copyWith(fontSize: 10.5),
+            ),
           ],
         ),
         const SizedBox(height: 4),
-        Text('منابع: $sourceText', style: AppText.label.copyWith(fontSize: 10.5)),
+        Text(
+          'منابع: $sourceText',
+          style: AppText.label.copyWith(fontSize: 10.5),
+        ),
         const SizedBox(height: 6),
         Text(
           'قیمت‌ها تخمینی و برگرفته از آگهی‌های عمومی بازار است و ممکن است با '

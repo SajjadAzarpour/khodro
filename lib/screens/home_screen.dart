@@ -3,6 +3,7 @@ import 'package:flutter/services.dart';
 
 import '../models/car.dart';
 import '../models/origin.dart';
+import '../models/price_format.dart';
 import '../state/catalog_controller.dart';
 import '../theme/app_theme.dart';
 import '../widgets/brand_picker_sheet.dart';
@@ -13,10 +14,7 @@ import '../widgets/motion.dart';
 
 /// The catalog home screen: title, origin tabs, filter chips, staggered grid.
 class HomeScreen extends StatefulWidget {
-  const HomeScreen({
-    super.key,
-    required this.repository,
-  });
+  const HomeScreen({super.key, required this.repository});
 
   final CarRepository repository;
 
@@ -25,7 +23,9 @@ class HomeScreen extends StatefulWidget {
 }
 
 class _HomeScreenState extends State<HomeScreen> {
-  late final CatalogController _controller = CatalogController(widget.repository);
+  late final CatalogController _controller = CatalogController(
+    widget.repository,
+  );
   final TextEditingController _searchController = TextEditingController();
   final FocusNode _searchFocus = FocusNode();
 
@@ -36,7 +36,9 @@ class _HomeScreenState extends State<HomeScreen> {
     super.initState();
     // Keep the chip row in sync when the search field closes.
     _searchFocus.addListener(() {
-      if (!_searchFocus.hasFocus && _searchOpen && _searchController.text.isEmpty) {
+      if (!_searchFocus.hasFocus &&
+          _searchOpen &&
+          _searchController.text.isEmpty) {
         setState(() => _searchOpen = false);
       }
     });
@@ -200,8 +202,8 @@ class _OriginTab extends StatelessWidget {
         },
         behavior: HitTestBehavior.opaque,
         child: AnimatedContainer(
-          duration: const Duration(milliseconds: 200),
-          curve: Curves.easeOutCubic,
+          duration: motionDuration(context, MotionDurations.quick),
+          curve: MotionCurves.standard,
           decoration: BoxDecoration(
             color: selected ? AppColors.accent : Colors.transparent,
             borderRadius: BorderRadius.circular(10),
@@ -270,14 +272,20 @@ class _Header extends StatelessWidget {
                 // The headline swaps as a soft fade-up when the active tab or
                 // filter changes, instead of snapping between titles.
                 AnimatedSwitcher(
-                  duration: const Duration(milliseconds: 220),
-                  switchInCurve: Curves.easeOutCubic,
+                  duration: motionDuration(context, MotionDurations.standard),
+                  reverseDuration: motionDuration(
+                    context,
+                    MotionDurations.standard,
+                  ),
+                  switchInCurve: MotionCurves.standard,
                   switchOutCurve: Curves.easeIn,
                   transitionBuilder: (child, anim) => FadeTransition(
                     opacity: anim,
                     child: SlideTransition(
                       position: Tween<Offset>(
-                        begin: const Offset(0, 0.15),
+                        begin: motionDisabled(context)
+                            ? Offset.zero
+                            : const Offset(0, 0.15),
                         end: Offset.zero,
                       ).animate(anim),
                       child: child,
@@ -291,17 +299,21 @@ class _Header extends StatelessWidget {
                 ),
                 const SizedBox(height: 5),
                 AnimatedSwitcher(
-                  duration: const Duration(milliseconds: 220),
-                  transitionBuilder: (child, anim) => FadeTransition(
-                    opacity: anim,
-                    child: child,
+                  duration: motionDuration(context, MotionDurations.quick),
+                  reverseDuration: motionDuration(
+                    context,
+                    MotionDurations.quick,
                   ),
-                  child: Text(
-                    showing
-                        ? '$count خودرو از ${controller.totalCount} مدل'
-                        : '$count مدل خودرو',
-                    key: ValueKey('$showing-$count-${controller.totalCount}'),
-                    style: AppText.meta,
+                  transitionBuilder: (child, anim) =>
+                      FadeTransition(opacity: anim, child: child),
+                  // Keep the child stable while only the result count
+                  // changes so AnimatedNumber can interpolate it. The key
+                  // changes only when the sentence shape changes.
+                  child: _CatalogCount(
+                    key: ValueKey(showing),
+                    count: count,
+                    totalCount: controller.totalCount,
+                    showing: showing,
                   ),
                 ),
               ],
@@ -322,7 +334,7 @@ class _Header extends StatelessWidget {
                   const SizedBox(width: 8),
                   EntranceFadeSlide(
                     slide: 0.2,
-                    duration: const Duration(milliseconds: 200),
+                    duration: MotionDurations.quick,
                     child: TextButton(
                       onPressed: onClear,
                       style: TextButton.styleFrom(
@@ -347,6 +359,36 @@ class _Header extends StatelessWidget {
             ),
           ),
         ],
+      ),
+    );
+  }
+}
+
+/// The result subtitle keeps its Persian sentence intact while animating the
+/// changing filtered count instead of replacing the whole string at once.
+class _CatalogCount extends StatelessWidget {
+  const _CatalogCount({
+    super.key,
+    required this.count,
+    required this.totalCount,
+    required this.showing,
+  });
+
+  final int count;
+  final int totalCount;
+  final bool showing;
+
+  @override
+  Widget build(BuildContext context) {
+    final suffix = showing
+        ? ' خودرو از ${PriceFormat.group(totalCount)} مدل'
+        : ' مدل خودرو';
+
+    return AnimatedNumber(
+      value: count.toDouble(),
+      builder: (context, animatedCount) => Text(
+        '${PriceFormat.group(animatedCount.round())}$suffix',
+        style: AppText.meta,
       ),
     );
   }

@@ -5,6 +5,7 @@ import '../models/car.dart';
 import '../models/origin.dart';
 import '../services/article_crawler.dart';
 import '../services/price_crawler.dart';
+import '../services/price_feed_service.dart';
 import '../theme/app_theme.dart';
 import 'car_gallery_section.dart';
 import 'car_grid.dart';
@@ -12,17 +13,14 @@ import 'car_price_section.dart';
 import 'car_score_section.dart';
 import 'car_verdict_section.dart';
 import 'car_video_section.dart';
+import 'motion.dart';
 
 /// Detail view shown when a card is tapped.
 ///
 /// Presented as a draggable sheet over the grid so the browsing context is
 /// preserved — the user can flick it away and keep scrolling the same list.
 class CarDetailSheet extends StatelessWidget {
-  const CarDetailSheet({
-    super.key,
-    required this.car,
-    this.crawler,
-  });
+  const CarDetailSheet({super.key, required this.car, this.crawler});
 
   final Car car;
 
@@ -34,11 +32,16 @@ class CarDetailSheet extends StatelessWidget {
     Car car, {
     PriceCrawler? crawler,
   }) {
+    final routeDuration = motionDuration(context, MotionDurations.standard);
     return showModalBottomSheet<void>(
       context: context,
       isScrollControlled: true,
       backgroundColor: Colors.transparent,
       barrierColor: Colors.black.withValues(alpha: 0.6),
+      sheetAnimationStyle: AnimationStyle(
+        duration: routeDuration,
+        reverseDuration: routeDuration,
+      ),
       builder: (_) => CarDetailSheet(car: car, crawler: crawler),
     );
   }
@@ -57,9 +60,7 @@ class CarDetailSheet extends StatelessWidget {
           decoration: const BoxDecoration(
             color: AppColors.background,
             borderRadius: BorderRadius.vertical(top: Radius.circular(26)),
-            border: Border(
-              top: BorderSide(color: AppColors.divider, width: 1),
-            ),
+            border: Border(top: BorderSide(color: AppColors.divider, width: 1)),
           ),
           clipBehavior: Clip.antiAlias,
           child: CustomScrollView(
@@ -70,11 +71,12 @@ class CarDetailSheet extends StatelessWidget {
                 child: _Hero(
                   car: car,
                   topInset: media.padding.top,
+                  scrollController: scrollController,
                 ),
               ),
               SliverPadding(
                 padding: const EdgeInsets.fromLTRB(20, 20, 20, 40),
-                  sliver: SliverList(
+                sliver: SliverList(
                   delegate: SliverChildListDelegate([
                     _MetaRow(car: car),
                     const SizedBox(height: 22),
@@ -118,10 +120,15 @@ class CarDetailSheet extends StatelessWidget {
 
 /// Full-width image with the model name beneath it.
 class _Hero extends StatelessWidget {
-  const _Hero({required this.car, required this.topInset});
+  const _Hero({
+    required this.car,
+    required this.topInset,
+    required this.scrollController,
+  });
 
   final Car car;
   final double topInset;
+  final ScrollController scrollController;
 
   @override
   Widget build(BuildContext context) {
@@ -131,13 +138,15 @@ class _Hero extends StatelessWidget {
     final media = MediaQuery.of(context);
     final heroHeight = [
       media.size.width * 11 / 16,
-      media.size.height * (media.orientation == Orientation.landscape ? 0.45 : 1.0),
+      media.size.height *
+          (media.orientation == Orientation.landscape ? 0.45 : 1.0),
     ].reduce((a, b) => a < b ? a : b);
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         Stack(
+          clipBehavior: Clip.hardEdge,
           children: [
             SizedBox(
               height: heroHeight,
@@ -146,14 +155,41 @@ class _Hero extends StatelessWidget {
                 // The same -0.1 bias as the card image, so the crop doesn't
                 // shift while the hero is in flight or on pop back.
                 tag: carHeroTag(car),
-                child: car.image != null
-                    ? Image.asset(
-                        car.image!,
-                        fit: BoxFit.cover,
-                        alignment: const Alignment(0, -0.1),
-                        filterQuality: FilterQuality.medium,
-                      )
-                    : const ColoredBox(color: AppColors.card),
+                child: AnimatedBuilder(
+                  animation: scrollController,
+                  child: car.image != null
+                      ? Image.asset(
+                          car.image!,
+                          fit: BoxFit.cover,
+                          alignment: const Alignment(0, -0.1),
+                          filterQuality: FilterQuality.medium,
+                          errorBuilder: (_, __, ___) =>
+                              const ColoredBox(color: AppColors.card),
+                        )
+                      : const ColoredBox(color: AppColors.card),
+                  builder: (context, child) {
+                    final reduced = motionDisabled(context);
+                    final offset = scrollController.hasClients
+                        ? scrollController.offset
+                        : 0.0;
+                    final shift = reduced
+                        ? 0.0
+                        : (offset * 0.16).clamp(-12.0, 20.0).toDouble();
+                    final scale = reduced || heroHeight <= 0
+                        ? 1.0
+                        : 1.0 + (shift.abs() / heroHeight).clamp(0.0, 0.06);
+
+                    // The stack clips the transformed image, while this
+                    // small dynamic scale prevents a gap at either edge.
+                    return Transform.scale(
+                      scale: scale,
+                      child: Transform.translate(
+                        offset: Offset(0, shift),
+                        child: child,
+                      ),
+                    );
+                  },
+                ),
               ),
             ),
             // Fade the photo into the sheet background.
@@ -185,11 +221,7 @@ class _Hero extends StatelessWidget {
                 ),
               ),
             ),
-            Positioned(
-              top: 12,
-              left: 14,
-              child: _CloseButton(),
-            ),
+            Positioned(top: 12, left: 14, child: _CloseButton()),
           ],
         ),
         Padding(
@@ -225,11 +257,7 @@ class _CloseButton extends StatelessWidget {
           shape: BoxShape.circle,
           border: Border.all(color: Colors.white.withValues(alpha: 0.16)),
         ),
-        child: const Icon(
-          Icons.close_rounded,
-          size: 18,
-          color: Colors.white,
-        ),
+        child: const Icon(Icons.close_rounded, size: 18, color: Colors.white),
       ),
     );
   }
@@ -247,7 +275,8 @@ class _MetaRow extends StatelessWidget {
       spacing: 8,
       runSpacing: 8,
       children: [
-        if (car.bodyRaw.isNotEmpty) _Fact(text: car.bodyRaw, icon: Icons.category_outlined),
+        if (car.bodyRaw.isNotEmpty)
+          _Fact(text: car.bodyRaw, icon: Icons.category_outlined),
         _Fact(text: car.market.label, icon: Icons.storefront_outlined),
         _Fact(
           text: car.fuel.label,
@@ -345,7 +374,10 @@ class _Fact extends StatelessWidget {
         children: [
           Icon(icon, size: 13.5, color: AppColors.textMuted),
           const SizedBox(width: 6),
-          Text(text, style: AppText.meta.copyWith(color: const Color(0xFFC8C8CF))),
+          Text(
+            text,
+            style: AppText.meta.copyWith(color: const Color(0xFFC8C8CF)),
+          ),
         ],
       ),
     );
@@ -480,8 +512,8 @@ class _IntroSectionState extends State<_IntroSection> {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         AnimatedSize(
-          duration: const Duration(milliseconds: 220),
-          curve: Curves.easeOutCubic,
+          duration: motionDuration(context, MotionDurations.quick),
+          curve: MotionCurves.standard,
           alignment: Alignment.topCenter,
           child: Text(
             widget.paragraphs.join('\n\n'),
@@ -551,21 +583,47 @@ class _SourceLine extends StatelessWidget {
   Widget build(BuildContext context) {
     return Padding(
       padding: const EdgeInsets.only(bottom: 7),
-      child: Row(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          const Padding(
-            padding: EdgeInsets.only(top: 3),
-            child: Icon(Icons.link_rounded, size: 14, color: AppColors.textFaint),
+      child: InkWell(
+        borderRadius: BorderRadius.circular(8),
+        onTap: () {
+          HapticFeedback.selectionClick();
+          PriceFeedService.openUrl(context, url);
+        },
+        child: Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 4),
+          child: Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              const Padding(
+                padding: EdgeInsets.only(top: 3),
+                child: Icon(
+                  Icons.link_rounded,
+                  size: 14,
+                  color: AppColors.textFaint,
+                ),
+              ),
+              const SizedBox(width: 8),
+              Expanded(
+                child: Directionality(
+                  textDirection: TextDirection.ltr,
+                  child: Text(
+                    url,
+                    style: AppText.meta.copyWith(fontSize: 12, height: 1.5),
+                  ),
+                ),
+              ),
+              const SizedBox(width: 6),
+              const Padding(
+                padding: EdgeInsets.only(top: 3),
+                child: Icon(
+                  Icons.open_in_new_rounded,
+                  size: 14,
+                  color: AppColors.textFaint,
+                ),
+              ),
+            ],
           ),
-          const SizedBox(width: 8),
-          Expanded(
-            child: Text(
-              url,
-              style: AppText.meta.copyWith(fontSize: 12, height: 1.5),
-            ),
-          ),
-        ],
+        ),
       ),
     );
   }

@@ -45,44 +45,53 @@ class PriceRepository {
     try {
       final raw = await (bundle ?? rootBundle).loadString(assetPath);
       json = jsonDecode(raw) as Map<String, dynamic>;
+      return _instance = PriceRepository.fromJson(json);
     } catch (_) {
       return _instance = PriceRepository.empty();
     }
-
-    return _instance = PriceRepository.fromJson(json);
   }
 
   factory PriceRepository.fromJson(Map<String, dynamic> json) {
     final byId = <String, PriceReport>{};
     final byName = <String, PriceReport>{};
 
-    final cars = (json['cars'] as Map?) ?? const {};
+    final rawCars = json['cars'];
+    final cars = rawCars is Map ? rawCars : const <Object?, Object?>{};
     cars.forEach((key, value) {
       if (value is! Map) return;
-      final report = PriceReport.fromJson(Map<String, dynamic>.from(value));
+      late final PriceReport report;
+      try {
+        report = PriceReport.fromJson(Map<String, dynamic>.from(value));
+      } catch (_) {
+        return;
+      }
       if (report.isEmpty) return;
       byId[key.toString()] = report;
       byName.putIfAbsent(fold(key.toString()), () => report);
     });
 
-    final names = ((json['sources'] as List?) ?? const [])
-        .map((e) => e.toString())
-        .toList(growable: false);
+    final rawSources = json['sources'];
+    final names = rawSources is List
+        ? rawSources.map((e) => e.toString()).toList(growable: false)
+        : const <String>[];
+    final generatedAt = json['generatedAt'];
 
     return PriceRepository._(
       byCarId: byId,
       byName: byName,
-      generatedAt: DateTime.tryParse((json['generatedAt'] as String?) ?? ''),
+      generatedAt: generatedAt is String
+          ? DateTime.tryParse(generatedAt)
+          : null,
       sourceNames: names,
     );
   }
 
   factory PriceRepository.empty() => PriceRepository._(
-        byCarId: const {},
-        byName: const {},
-        generatedAt: null,
-        sourceNames: const [],
-      );
+    byCarId: const {},
+    byName: const {},
+    generatedAt: null,
+    sourceNames: const [],
+  );
 
   /// Test seam.
   static void overrideInstance(PriceRepository repo) => _instance = repo;
@@ -120,20 +129,71 @@ class PriceRepository {
   static String _stripAccent(String ch) => _accents[ch] ?? ch;
 
   static const Map<String, String> _accents = {
-    'á': 'a', 'à': 'a', 'â': 'a', 'ä': 'a', 'ã': 'a', 'å': 'a',
-    'é': 'e', 'è': 'e', 'ê': 'e', 'ë': 'e',
-    'í': 'i', 'ì': 'i', 'î': 'i', 'ï': 'i',
-    'ó': 'o', 'ò': 'o', 'ô': 'o', 'ö': 'o', 'õ': 'o',
-    'ú': 'u', 'ù': 'u', 'û': 'u', 'ü': 'u',
-    'ç': 'c', 'ñ': 'n', 'ý': 'y', 'š': 's', 'ž': 'z', 'č': 'c', 'ř': 'r',
+    'á': 'a',
+    'à': 'a',
+    'â': 'a',
+    'ä': 'a',
+    'ã': 'a',
+    'å': 'a',
+    'é': 'e',
+    'è': 'e',
+    'ê': 'e',
+    'ë': 'e',
+    'í': 'i',
+    'ì': 'i',
+    'î': 'i',
+    'ï': 'i',
+    'ó': 'o',
+    'ò': 'o',
+    'ô': 'o',
+    'ö': 'o',
+    'õ': 'o',
+    'ú': 'u',
+    'ù': 'u',
+    'û': 'u',
+    'ü': 'u',
+    'ç': 'c',
+    'ñ': 'n',
+    'ý': 'y',
+    'š': 's',
+    'ž': 'z',
+    'č': 'c',
+    'ř': 'r',
   };
 
   static const Set<int> _diacritics = {
-    0x064B, 0x064C, 0x064D, 0x064E, 0x064F, 0x0650,
-    0x0651, 0x0652, 0x0653, 0x0654, 0x0655, 0x0670,
+    0x064B,
+    0x064C,
+    0x064D,
+    0x064E,
+    0x064F,
+    0x0650,
+    0x0651,
+    0x0652,
+    0x0653,
+    0x0654,
+    0x0655,
+    0x0670,
   };
 
   static const Set<String> _punctuation = {
-    '-', '_', '.', ',', '،', '(', ')', '[', ']', '/', '\\', ':', '؛', '"', "'", '!', '?', '×',
+    '-',
+    '_',
+    '.',
+    ',',
+    '،',
+    '(',
+    ')',
+    '[',
+    ']',
+    '/',
+    '\\',
+    ':',
+    '؛',
+    '"',
+    "'",
+    '!',
+    '?',
+    '×',
   };
 }

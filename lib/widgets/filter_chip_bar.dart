@@ -33,8 +33,9 @@ class FilterChipBar extends StatelessWidget {
     return SizedBox(
       height: 46,
       child: AnimatedSwitcher(
-        duration: const Duration(milliseconds: 180),
-        switchInCurve: Curves.easeOut,
+        duration: motionDuration(context, MotionDurations.quick),
+        reverseDuration: motionDuration(context, MotionDurations.quick),
+        switchInCurve: MotionCurves.decelerate,
         switchOutCurve: Curves.easeIn,
         child: searchOpen
             ? _SearchField(
@@ -111,8 +112,8 @@ class _Chip extends StatelessWidget {
           },
           behavior: HitTestBehavior.opaque,
           child: AnimatedContainer(
-            duration: const Duration(milliseconds: 200),
-            curve: Curves.easeOutCubic,
+            duration: motionDuration(context, MotionDurations.quick),
+            curve: MotionCurves.standard,
             padding: const EdgeInsets.symmetric(horizontal: 17, vertical: 9),
             decoration: BoxDecoration(
               color: selected ? AppColors.accent : AppColors.chip,

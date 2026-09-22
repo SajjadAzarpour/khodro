@@ -1,6 +1,10 @@
 import 'dart:convert';
 
+import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:video_player/video_player.dart';
+import 'package:khodro/widgets/car_video_section.dart';
+import 'package:khodro/widgets/motion.dart';
 
 import 'package:khodro/models/car.dart';
 import 'package:khodro/models/video.dart';
@@ -11,22 +15,21 @@ Car _car({
   String name = 'ایران‌خودرو تارا',
   String brand = 'Iran Khodro',
   String brandRaw = 'ایران‌خودرو',
-}) =>
-    Car.fromJson({
-      'id': id,
-      'name': name,
-      'brand': brand,
-      'brandRaw': brandRaw,
-      'body': 'sedan',
-      'bodyRaw': 'سدان',
-      'market': 'domestic',
-      'statusRaw': '',
-      'fuel': 'petrol',
-      'description': '',
-      'note': '',
-      'sources': <String>[],
-      'image': null,
-    });
+}) => Car.fromJson({
+  'id': id,
+  'name': name,
+  'brand': brand,
+  'brandRaw': brandRaw,
+  'body': 'sedan',
+  'bodyRaw': 'سدان',
+  'market': 'domestic',
+  'statusRaw': '',
+  'fuel': 'petrol',
+  'description': '',
+  'note': '',
+  'sources': <String>[],
+  'image': null,
+});
 
 /// Builds an Aparat-shaped search document from (id,title) pairs.
 String _aparatJson(List<(String, String)> videos, {bool withRow = true}) {
@@ -39,7 +42,8 @@ String _aparatJson(List<(String, String)> videos, {bool withRow = true}) {
           'uid': 'u$id',
           'title': title,
           'sender_name': 'کانال $id',
-          'hls_link': 'https://www.aparat.com/video/hls/manifest/videohash/u$id/f/x.m3u8?k=abc',
+          'hls_link':
+              'https://www.aparat.com/video/hls/manifest/videohash/u$id/f/x.m3u8?k=abc',
           'medium_poster': 'https://cdn/poster-$id.jpg',
           'duration': '1250',
           'visit_cnt': '۲۴ هزار',
@@ -65,25 +69,134 @@ String _aparatJson(List<(String, String)> videos, {bool withRow = true}) {
   return jsonEncode(doc);
 }
 
+class _TestVideoController extends VideoPlayerController {
+  _TestVideoController() : super.asset('test-video');
+
+  @override
+  Future<void> initialize() async {
+    value = const VideoPlayerValue(
+      duration: Duration(minutes: 1),
+      size: Size(640, 360),
+      isInitialized: true,
+    );
+  }
+
+  @override
+  Future<void> play() async {
+    value = value.copyWith(isPlaying: true);
+  }
+}
+
 void main() {
+  testWidgets('runtime playback errors appear after controls hide', (
+    tester,
+  ) async {
+    final controller = _TestVideoController();
+    final clip = VideoClip.fromAparatJson({
+      'uid': 'test',
+      'title': 'بررسی تارا',
+    });
+    await tester.pumpWidget(
+      MaterialApp(
+        home: CarVideoPlayerScreen(clip: clip, controller: controller),
+      ),
+    );
+    await tester.pump();
+    expect(find.byType(VideoPlayer), findsOneWidget);
+    final controlsChrome = find.byType(MotionChrome).last;
+    expect(
+      motionDuration(tester.element(controlsChrome), MotionDurations.quick),
+      MotionDurations.quick,
+    );
+    expect(
+      tester
+          .widget<AnimatedOpacity>(
+            find.descendant(
+              of: controlsChrome,
+              matching: find.byType(AnimatedOpacity),
+            ),
+          )
+          .opacity,
+      1,
+    );
+    await tester.pump(const Duration(seconds: 4));
+    await tester.pump(const Duration(milliseconds: 90));
+
+    final chrome = tester.widgetList<MotionChrome>(find.byType(MotionChrome));
+    expect(chrome, hasLength(2));
+    expect(chrome.every((item) => !item.visible), isTrue);
+    final controlsFade = tester.widget<FadeTransition>(
+      find.descendant(
+        of: controlsChrome,
+        matching: find.byType(FadeTransition),
+      ),
+    );
+    expect(controlsFade.opacity.value, greaterThan(0));
+    expect(controlsFade.opacity.value, lessThan(1));
+    expect(
+      tester
+          .widget<IgnorePointer>(
+            find
+                .ancestor(
+                  of: find.byType(Slider),
+                  matching: find.byType(IgnorePointer),
+                )
+                .first,
+          )
+          .ignoring,
+      isTrue,
+    );
+
+    await tester.pump(const Duration(milliseconds: 110));
+    expect(
+      tester
+          .widget<FadeTransition>(
+            find.descendant(
+              of: controlsChrome,
+              matching: find.byType(FadeTransition),
+            ),
+          )
+          .opacity
+          .value,
+      0,
+    );
+
+    controller.value = const VideoPlayerValue.erroneous('Stream interrupted');
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 250));
+    expect(
+      find.text('پخش این ویدیو ممکن نشد. ممکن است لینک عوض شده باشد.'),
+      findsOneWidget,
+    );
+    expect(find.byType(CircularProgressIndicator), findsNothing);
+    expect(find.byType(VideoPlayer), findsNothing);
+    expect(
+      tester.widget<MotionChrome>(find.byType(MotionChrome)).visible,
+      isTrue,
+    );
+    expect(tester.takeException(), isNull);
+    await tester.pumpWidget(const SizedBox.shrink());
+  });
+
   group('VideoClip.fromAparatJson', () {
     test('strips the expiring key param from the hls url', () {
       final clip = VideoClip.fromAparatJson({
         'uid': 'q1756tp',
         'title': 'بررسی تارا',
-        'hls_link': 'https://www.aparat.com/video/hls/manifest/videohash/q1756tp/f/q1756tp.m3u8?k=df8d9',
+        'hls_link':
+            'https://www.aparat.com/video/hls/manifest/videohash/q1756tp/f/q1756tp.m3u8?k=df8d9',
       });
-      expect(clip.hlsUrl,
-          'https://www.aparat.com/video/hls/manifest/videohash/q1756tp/f/q1756tp.m3u8');
+      expect(
+        clip.hlsUrl,
+        'https://www.aparat.com/video/hls/manifest/videohash/q1756tp/f/q1756tp.m3u8',
+      );
       expect(clip.watchUrl, 'https://www.aparat.com/v/q1756tp');
       expect(clip.sourceName, 'آپارات');
     });
 
     test('duration label formats minutes and hours', () {
-      VideoClip clip(String seconds) => VideoClip.fromAparatJson({
-            'uid': 'x',
-            'duration': seconds,
-          });
+      VideoClip clip(String seconds) =>
+          VideoClip.fromAparatJson({'uid': 'x', 'duration': seconds});
       expect(clip('1250').durationLabel, '20:50');
       expect(clip('3725').durationLabel, '1:02:05');
       expect(clip('0').durationLabel, '');
@@ -103,10 +216,7 @@ void main() {
     });
 
     test('drops videos about a different model', () {
-      final body = _aparatJson([
-        ('1', 'بررسی دنا پلاس'),
-        ('2', 'تست ۲۰۷i'),
-      ]);
+      final body = _aparatJson([('1', 'بررسی دنا پلاس'), ('2', 'تست ۲۰۷i')]);
       expect(VideoCrawler.parseAparatSearch(body, car: tara), isEmpty);
     });
 
@@ -117,9 +227,7 @@ void main() {
         brandRaw: 'ایران‌خودرو',
         brand: 'Iran Khodro',
       );
-      final body = _aparatJson([
-        ('1', 'بررسی پژو 207 سقف شیشه‌ای'),
-      ]);
+      final body = _aparatJson([('1', 'بررسی پژو 207 سقف شیشه‌ای')]);
       final clips = VideoCrawler.parseAparatSearch(body, car: peugeot);
       expect(clips.single.uid, 'u1');
     });
@@ -140,17 +248,19 @@ void main() {
       );
     });
 
-    test('drops install/repair/sale noise that carries no analysis keyword',
-        () {
-      final body = _aparatJson([
-        ('1', 'نصب لوازم جانبی تارا'),
-        ('2', 'فروش تارا کارکرده'),
-        ('3', 'بررسی کامل تارا'),
-        ('4', 'تست رانندگی تارا اتوماتیک'),
-      ]);
-      final clips = VideoCrawler.parseAparatSearch(body, car: tara);
-      expect(clips.map((c) => c.uid).toSet(), {'u3', 'u4'});
-    });
+    test(
+      'drops install/repair/sale noise that carries no analysis keyword',
+      () {
+        final body = _aparatJson([
+          ('1', 'نصب لوازم جانبی تارا'),
+          ('2', 'فروش تارا کارکرده'),
+          ('3', 'بررسی کامل تارا'),
+          ('4', 'تست رانندگی تارا اتوماتیک'),
+        ]);
+        final clips = VideoCrawler.parseAparatSearch(body, car: tara);
+        expect(clips.map((c) => c.uid).toSet(), {'u3', 'u4'});
+      },
+    );
 
     test('a review that merely mentions a part word is not dropped', () {
       final body = _aparatJson([
@@ -171,8 +281,7 @@ void main() {
       expect(clips.map((c) => c.analysisScore), [3, 1, 0]);
     });
 
-    test('game recordings and accessory installs drop even with keywords',
-        () {
+    test('game recordings and accessory installs drop even with keywords', () {
       // Live-reported noise: "تست … در بازی" and "کلاچ کولر | معرفی" —
       // hard markers disqualify regardless of analysis keywords.
       final body = _aparatJson([
@@ -180,12 +289,15 @@ void main() {
         ('2', 'کلاچ کولر ویتارا | معرفی، عملکرد و نکات خرید'),
         ('3', 'بررسی ویژگی های گرند ویتارا'),
       ]);
-      final clips = VideoCrawler.parseAparatSearch(body, car: _car(
-        id: 'Suzuki_Grand_Vitara',
-        name: 'سوزوکی گرند ویتارا',
-        brand: 'Suzuki',
-        brandRaw: 'سوزوکی',
-      ));
+      final clips = VideoCrawler.parseAparatSearch(
+        body,
+        car: _car(
+          id: 'Suzuki_Grand_Vitara',
+          name: 'سوزوکی گرند ویتارا',
+          brand: 'Suzuki',
+          brandRaw: 'سوزوکی',
+        ),
+      );
       expect(clips.map((c) => c.uid), ['u3']);
     });
   });
@@ -212,14 +324,8 @@ void main() {
       ];
       final picked = crawler.pick(pool);
       expect(picked, hasLength(6));
-      expect(
-        picked.where((c) => c.sourceName == 'آپارات'),
-        hasLength(3),
-      );
-      expect(
-        picked.where((c) => c.sourceName == 'تلوبیون'),
-        hasLength(3),
-      );
+      expect(picked.where((c) => c.sourceName == 'آپارات'), hasLength(3));
+      expect(picked.where((c) => c.sourceName == 'تلوبیون'), hasLength(3));
     });
 
     test('selection varies between calls but stays inside the pool', () {

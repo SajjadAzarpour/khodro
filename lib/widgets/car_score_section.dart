@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import '../models/car.dart';
 import '../models/car_score.dart';
 import '../theme/app_theme.dart';
+import 'motion.dart';
 
 /// The car's "report card": a five-axis radar (قدرت / اقتصاد / آفرود /
 /// خانوادگی / شهری) beside a per-axis grade list.
@@ -27,11 +28,22 @@ class _CarScoreSectionState extends State<CarScoreSection>
   static const Color _gold = Color(0xFFD2A24C);
   static const Color _goldDim = Color(0xFF8A6B33);
 
-  /// Drives the one-shot radar draw-in when the section first appears.
-  late final AnimationController _draw = AnimationController(
-    vsync: this,
-    duration: const Duration(milliseconds: 650),
-  )..forward();
+  /// Drives the one-shot radar draw-in when the section first appears. The
+  /// numeric score remains internal: the product deliberately exposes only
+  /// qualitative grades, while this progress animation uses shared motion
+  /// timing with the rest of the app.
+  late final AnimationController _draw = AnimationController(vsync: this);
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    _draw.duration = motionDuration(context, MotionDurations.emphasis);
+    if (motionDisabled(context)) {
+      _draw.value = 1;
+    } else if (!_draw.isAnimating && _draw.value == 0) {
+      _draw.forward();
+    }
+  }
 
   @override
   void dispose() {
@@ -80,7 +92,9 @@ class _CarScoreSectionState extends State<CarScoreSection>
                           // easeOutBack would overshoot past 1 and make the
                           // polygon pop outside the web; easeOutCubic keeps
                           // the draw-in inside the pentagon.
-                          progress: Curves.easeOutCubic.transform(_draw.value),
+                          progress: MotionCurves.emphasis.transform(
+                            _draw.value,
+                          ),
                         ),
                       ),
                     ),
@@ -94,8 +108,7 @@ class _CarScoreSectionState extends State<CarScoreSection>
                   mainAxisSize: MainAxisSize.min,
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    for (final axis in score.axes)
-                      _AxisRow(axis: axis),
+                    for (final axis in score.axes) _AxisRow(axis: axis),
                   ],
                 ),
               ),
@@ -116,11 +129,11 @@ class _AxisRow extends StatelessWidget {
   final ScoreAxis axis;
 
   static Color levelColor(ScoreLevel level) => switch (level) {
-        ScoreLevel.weak => const Color(0xFFB33A45),
-        ScoreLevel.fair => AppColors.textMuted,
-        ScoreLevel.good => const Color(0xFF8FBF6A),
-        ScoreLevel.excellent => const Color(0xFFD2A24C),
-      };
+    ScoreLevel.weak => const Color(0xFFB33A45),
+    ScoreLevel.fair => AppColors.textMuted,
+    ScoreLevel.good => const Color(0xFF8FBF6A),
+    ScoreLevel.excellent => const Color(0xFFD2A24C),
+  };
 
   @override
   Widget build(BuildContext context) {
@@ -152,17 +165,13 @@ class _AxisRow extends StatelessWidget {
           ),
           const SizedBox(height: 2),
           Text(
-            axis.estimated
-                ? 'برآورد — ${axis.reason}'
-                : axis.reason,
+            axis.estimated ? 'برآورد — ${axis.reason}' : axis.reason,
             maxLines: 2,
             overflow: TextOverflow.ellipsis,
             style: AppText.label.copyWith(
               fontSize: 9.5,
               height: 1.45,
-              color: axis.estimated
-                  ? AppColors.textFaint
-                  : AppColors.textMuted,
+              color: axis.estimated ? AppColors.textFaint : AppColors.textMuted,
             ),
           ),
         ],
@@ -195,8 +204,7 @@ class _RadarPainter extends CustomPainter {
     final n = axes.length;
     final labelPad = 16.0;
     final center = Offset(size.width / 2, size.height / 2 + 2);
-    final radius =
-        (math.min(size.width, size.height) / 2) - labelPad;
+    final radius = (math.min(size.width, size.height) / 2) - labelPad;
     if (radius <= 8) return;
 
     Offset vertex(int i, double r) {

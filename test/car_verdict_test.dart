@@ -52,6 +52,60 @@ void main() {
       expect(v.summary, contains('تأکید دارد'));
     });
 
+    test('body-only estimates are qualified and do not become tags or pros', () {
+      for (final body in BodyType.values) {
+        final v = CarVerdict.of(_car(body: body));
+        expect(v.summary, startsWith('برآورد بر اساس کلاس ${body.label}'),
+            reason: body.name);
+        expect(v.summary, contains('احتمالاً'), reason: body.name);
+        expect(v.summary, isNot(contains('تأکید دارد')), reason: body.name);
+        expect(v.summary, isNot(contains('نقطه‌ضعف آشکار')), reason: body.name);
+        expect(v.suits, isEmpty, reason: body.name);
+        expect(v.pros.where((p) => p.contains(':')), isEmpty, reason: body.name);
+      }
+    });
+
+    test('estimated weakness stays qualified even with an evidenced strength', () {
+      for (final description in ['', 'خانوادگی']) {
+        final v = CarVerdict.of(_car(description: description));
+        expect(v.summary, contains('در برآورد کلاسی، آفرود'));
+        expect(v.summary, contains('برای خود مدل تأیید نشده'));
+        expect(v.summary, isNot(contains('نقطه‌ضعف آشکار')));
+        expect(v.cons.first, startsWith('برآورد بر اساس کلاس سدان'));
+        expect(v.cons.first, contains('آفرود احتمالاً پایین'));
+        expect(v.cons.first, contains('برای خود مدل تأیید نشده'));
+      }
+    });
+
+    test('catalog جایگاه mentions do not recommend family use', () async {
+      final repo = await CarRepository.load();
+      for (final id in ['Maxus_Star_H', 'Maxus_Tiarra']) {
+        final car = repo.cars.singleWhere((car) => car.id == id);
+        expect(car.description, contains('جایگاه'));
+        final v = CarVerdict.of(car);
+        expect(v.suits, isNot(contains(SuitTag.family)), reason: id);
+        expect(v.pros.where((p) => p.startsWith('خانوادگی:')), isEmpty,
+            reason: id);
+        expect(v.summary, isNot(contains('تأکید دارد')), reason: id);
+        expect(v.summary, contains('برآورد'), reason: id);
+      }
+    });
+
+    test('trip tags need both city and family evidence', () {
+      final city = CarVerdict.of(_car(
+        body: BodyType.crossover,
+        description: 'شهری',
+      ));
+      expect(city.suits, contains(SuitTag.city));
+      expect(city.suits, isNot(contains(SuitTag.family)));
+      expect(city.suits, isNot(contains(SuitTag.trip)));
+      final both = CarVerdict.of(_car(
+        body: BodyType.crossover,
+        description: 'شهری و خانوادگی',
+      ));
+      expect(both.suits, containsAll([SuitTag.city, SuitTag.family, SuitTag.trip]));
+    });
+
     test('discontinued cars are framed as used-market options', () {
       final v = CarVerdict.of(_car(
         market: Market.discontinued,

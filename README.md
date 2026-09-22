@@ -15,10 +15,11 @@ Cars/                      source data — one folder per model
     description_fa.txt       name, brand, body class, market status, notes
     <Slug>.png               1254x1254 RGBA cutout, transparent background
 
-assets/                    generated — do not edit by hand
+assets/                    app assets
   data/cars.json             built from Cars/ by tools/build_cars_json.py
   data/price_feed.json       scraped by tools/fetch_prices.py
   images/cars/<Slug>.jpg     built from Cars/ by tools/build_images.py
+  visuals/car_backdrops/*.png  generated editorial plates used by the image build
   fonts/Vazirmatn-*.ttf      Persian typeface (7 weights, OFL)
 
 lib/
@@ -52,9 +53,12 @@ flutter run
 
 ## Regenerating the catalog
 
-`assets/` is derived from `Cars/`. **Re-run both scripts whenever `Cars/`
-changes** — the catalog is still being populated, so model and image counts
-drift between runs. Both are idempotent.
+The catalog data and car images are derived from `Cars/`. **Re-run both scripts
+whenever `Cars/` changes** — the catalog is still being populated, so model and
+image counts drift between runs. Both are idempotent. The image builder also
+uses the optional plates in `assets/visuals/car_backdrops/` to rotate the
+context behind the cutouts; if those plates are absent it falls back to the
+procedural studio gradient.
 
 ```bash
 python tools/build_images.py      # Cars/<Slug>/<Slug>.png -> assets/images/cars/<Slug>.jpg
@@ -71,12 +75,14 @@ python -m venv .venv && .venv/bin/pip install pillow
 
 The source PNGs are **cutouts** — the car sits on a fully transparent
 background. Flattening RGBA to RGB turns a white car into a white car on
-black. `build_images.py` therefore composites each cutout onto a generated
-diagonal gradient with a soft radial glow, which also gives the studio-lit
-look the design calls for.
+black. `build_images.py` therefore composites each cutout onto one of the
+editorial plates in `assets/visuals/car_backdrops/`, which gives the grid the
+contextual variety shown in the design concepts while keeping the car itself
+unchanged. A generated diagonal gradient with a soft radial glow remains the
+fallback when no plate is available.
 
-They are additionally downscaled to 720px and saved as JPEG: 263 images at
-source resolution are ~291 MB, versus ~14 MB bundled.
+They are additionally downscaled to 720px and saved as JPEG: 274 images at
+source resolution are ~291 MB, versus ~24 MB bundled.
 
 ### Why the data is normalised
 

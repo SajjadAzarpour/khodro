@@ -23,7 +23,10 @@ class PriceFeedService {
   /// Opens an arbitrary URL (the per-site search links in the price section).
   static Future<void> openUrl(BuildContext context, String raw) async {
     final uri = Uri.tryParse(raw);
-    if (uri == null || !uri.hasScheme) {
+    final scheme = uri?.scheme.toLowerCase();
+    if (uri == null ||
+        uri.host.isEmpty ||
+        (scheme != 'http' && scheme != 'https')) {
       _toast(context, 'نشانی منبع در دسترس نیست');
       return;
     }
@@ -39,10 +42,14 @@ class PriceFeedService {
       if (opened == true) return;
       if (context.mounted) _toast(context, 'باز کردن منبع ممکن نشد');
     } on PlatformException catch (e) {
-      if (context.mounted) _toast(context, 'باز کردن منبع ممکن نشد: ${e.message}');
+      if (context.mounted) {
+        _toast(context, 'باز کردن منبع ممکن نشد: ${e.message}');
+      }
     } on MissingPluginException {
       // Running outside the Android host (tests, desktop) — not an error.
-      if (context.mounted) _toast(context, 'نمایش منبع در این محیط پشتیبانی نمی‌شود');
+      if (context.mounted) {
+        _toast(context, 'نمایش منبع در این محیط پشتیبانی نمی‌شود');
+      }
     } catch (e) {
       if (context.mounted) _toast(context, 'خطا: $e');
     }

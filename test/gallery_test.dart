@@ -1,5 +1,8 @@
+import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:khodro/services/gallery_crawler.dart';
+import 'package:khodro/widgets/car_gallery_section.dart';
+import 'package:khodro/widgets/motion.dart';
 
 void main() {
   group('GalleryCrawler.parseCommons', () {
@@ -64,5 +67,89 @@ void main() {
         '2008 Suzuki Grand Vitara 3-door blue rear.jpg',
       );
     });
+  });
+
+  testWidgets(
+    'gallery viewer removes page motion when animations are disabled',
+    (tester) async {
+      await tester.pumpWidget(
+        MaterialApp(
+          home: Builder(
+            builder: (context) => MediaQuery(
+              data: MediaQuery.of(context).copyWith(disableAnimations: true),
+              child: const CarGalleryViewer(
+                carId: 'test-car',
+                initialIndex: 0,
+                shots: [
+                  GalleryShot(asset: 'assets/images/cars/Peugeot_405.jpg'),
+                  GalleryShot(asset: 'assets/images/cars/Peugeot_206.jpg'),
+                ],
+              ),
+            ),
+          ),
+        ),
+      );
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 20));
+
+      expect(find.text('1 / 2'), findsOneWidget);
+      final transforms = tester.widgetList<Transform>(find.byType(Transform));
+      expect(transforms, isNotEmpty);
+      for (final transform in transforms) {
+        expect(transform.transform.getMaxScaleOnAxis(), closeTo(1, 0.0001));
+      }
+
+      await tester.pumpWidget(const SizedBox.shrink());
+    },
+  );
+
+  testWidgets('gallery chrome hides and disables its controls', (tester) async {
+    await tester.pumpWidget(
+      const MaterialApp(
+        home: CarGalleryViewer(
+          carId: 'test-car',
+          initialIndex: 0,
+          shots: [
+            GalleryShot(asset: 'assets/images/cars/Peugeot_405.jpg'),
+            GalleryShot(asset: 'assets/images/cars/Peugeot_206.jpg'),
+          ],
+        ),
+      ),
+    );
+    await tester.pump();
+    await tester.pump(const Duration(seconds: 4));
+    await tester.pump(const Duration(milliseconds: 200));
+
+    final chrome = tester.widgetList<MotionChrome>(find.byType(MotionChrome));
+    expect(chrome, hasLength(2));
+    expect(chrome.every((item) => !item.visible), isTrue);
+
+    final closeButton = find.byTooltip('بستن');
+    expect(
+      tester
+          .widget<IgnorePointer>(
+            find
+                .ancestor(of: closeButton, matching: find.byType(IgnorePointer))
+                .first,
+          )
+          .ignoring,
+      isTrue,
+    );
+    final previousButton = find.byIcon(Icons.chevron_right_rounded);
+    expect(
+      tester
+          .widget<IgnorePointer>(
+            find
+                .ancestor(
+                  of: previousButton,
+                  matching: find.byType(IgnorePointer),
+                )
+                .first,
+          )
+          .ignoring,
+      isTrue,
+    );
+
+    await tester.pumpWidget(const SizedBox.shrink());
   });
 }

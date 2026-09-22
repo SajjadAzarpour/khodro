@@ -14,12 +14,18 @@ class LivePriceResult {
     required this.sourcesQueried,
     required this.sourcesSucceeded,
     this.error,
+    this.usedSnapshot = false,
   });
 
   final PriceReport report;
   final int sourcesQueried;
   final int sourcesSucceeded;
   final String? error;
+
+  /// True when the UI had to show the bundled feed after a live crawl found
+  /// no usable quotes. It lets the footer describe the data honestly instead
+  /// of saying that live sources answered when they did not.
+  final bool usedSnapshot;
 
   bool get isEmpty => report.isEmpty;
 }
@@ -217,7 +223,8 @@ class PriceCrawler {
         b.write(ch);
       }
     }
-    return b.toString()
+    return b
+        .toString()
         .split(RegExp(r'[\s/،()\-_.]+'))
         .map((w) => _fold(w))
         .where((t) => t.length >= 2)
@@ -241,8 +248,7 @@ class PriceCrawler {
         final slug = carirSlugFor(car.brand) ?? carirSlugFor(car.brandRaw);
         return slug == null ? const [] : [slug];
       case SourceArgKind.hamrahSlug:
-        final slug =
-            hamrahSlugFor(car.brand) ?? hamrahSlugFor(car.brandRaw);
+        final slug = hamrahSlugFor(car.brand) ?? hamrahSlugFor(car.brandRaw);
         return slug == null ? const [] : [slug];
       case SourceArgKind.karnamehSlug:
         return karnamehSlugsFor(car.brand, car.brandRaw, car.name);
@@ -273,7 +279,12 @@ class PriceCrawler {
     // so fetch those and parse them. Bounded and concurrent: the model page
     // yields up to [twoStageFanout] links, and a per-link failure is dropped.
     if (source.isTwoStage && quotes.isEmpty) {
-      final linkQuotes = await _followLinks(source, page.body, page.url, mustMatch);
+      final linkQuotes = await _followLinks(
+        source,
+        page.body,
+        page.url,
+        mustMatch,
+      );
       return _SourceOutcome(ok: true, quotes: linkQuotes);
     }
 
@@ -329,9 +340,7 @@ class PriceCrawler {
   static final RegExp _detailAbsolute = RegExp(
     r'https?://[a-zA-Z0-9.\-]+/car/detail-[^"\\\s]+',
   );
-  static final RegExp _detailRelative = RegExp(
-    r'href="(/car/detail-[^"]+)"',
-  );
+  static final RegExp _detailRelative = RegExp(r'href="(/car/detail-[^"]+)"');
 
   List<Uri> _detailLinks(String body) {
     final seen = <String>{};
@@ -353,8 +362,7 @@ class PriceCrawler {
       add(match.group(0)!);
     }
     for (final match in _detailRelative.allMatches(body)) {
-      add(match.group(1)!,
-          base: Uri.parse('https://bama.ir/'));
+      add(match.group(1)!, base: Uri.parse('https://bama.ir/'));
     }
     return out;
   }
@@ -374,7 +382,8 @@ class PriceCrawler {
       ..userAgent = defaultHeaders['User-Agent'];
 
     try {
-      final request = await client.openUrl(source.isPost ? 'POST' : 'GET', uri)
+      final request = await client
+          .openUrl(source.isPost ? 'POST' : 'GET', uri)
           .timeout(timeout);
 
       defaultHeaders.forEach((k, v) => request.headers.set(k, v));
@@ -389,7 +398,10 @@ class PriceCrawler {
       final response = await request.close().timeout(timeout);
       if (response.statusCode != 200) return null;
 
-      final body = await response.transform(utf8.decoder).join().timeout(timeout);
+      final body = await response
+          .transform(utf8.decoder)
+          .join()
+          .timeout(timeout);
       return _Page(body, uri);
     } catch (_) {
       // Timeout, DNS failure, TLS error, malformed body — all mean "this

@@ -58,9 +58,7 @@ class _BootState extends State<_Boot> {
         if (data == null) {
           return const Scaffold(
             backgroundColor: AppColors.background,
-            body: Center(
-              child: _BootPulse(),
-            ),
+            body: Center(child: _BootPulse()),
           );
         }
         // Fade the catalog in over the dark background instead of a hard cut
@@ -89,7 +87,23 @@ class _BootPulseState extends State<_BootPulse>
   late final AnimationController _pulse = AnimationController(
     vsync: this,
     duration: const Duration(milliseconds: 900),
-  )..repeat(reverse: true);
+  );
+  bool? _reducedMotion;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final reduced = motionDisabled(context);
+    if (_reducedMotion == reduced) return;
+    _reducedMotion = reduced;
+    if (reduced) {
+      _pulse
+        ..stop()
+        ..value = 1;
+    } else {
+      _pulse.repeat(reverse: true);
+    }
+  }
 
   @override
   void dispose() {
@@ -103,7 +117,9 @@ class _BootPulseState extends State<_BootPulse>
       mainAxisSize: MainAxisSize.min,
       children: [
         FadeTransition(
-          opacity: Tween<double>(begin: 0.35, end: 1).animate(_pulse),
+          opacity: motionDisabled(context)
+              ? const AlwaysStoppedAnimation<double>(1)
+              : Tween<double>(begin: 0.35, end: 1).animate(_pulse),
           child: const Text(
             'خودرو',
             style: TextStyle(
@@ -118,9 +134,11 @@ class _BootPulseState extends State<_BootPulse>
         SizedBox(
           width: 26,
           height: 26,
-          child: CircularProgressIndicator(
+          child: MotionProgressIndicator(
+            size: 26,
             strokeWidth: 2.2,
             color: AppColors.accentBorder,
+            semanticsLabel: 'در حال بارگذاری خودروها',
           ),
         ),
       ],

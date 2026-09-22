@@ -13,17 +13,14 @@ import 'package:khodro/services/price_sources.dart';
 import 'package:khodro/state/catalog_controller.dart';
 
 /// Asserts a list is in ascending `toString()` order.
-Matcher get isSorted => predicate<List<Object?>>(
-      (list) {
-        for (var i = 1; i < list.length; i++) {
-          if (list[i - 1].toString().compareTo(list[i].toString()) > 0) {
-            return false;
-          }
-        }
-        return true;
-      },
-      'list is sorted ascending',
-    );
+Matcher get isSorted => predicate<List<Object?>>((list) {
+  for (var i = 1; i < list.length; i++) {
+    if (list[i - 1].toString().compareTo(list[i].toString()) > 0) {
+      return false;
+    }
+  }
+  return true;
+}, 'list is sorted ascending');
 
 /// A small fixture covering every filter/sort path without depending on the
 /// real 197-record asset, so the tests stay fast and stable if the catalog
@@ -173,6 +170,29 @@ void main() {
       expect(CarRepository.search(repo.cars, '   ').length, repo.cars.length);
     });
 
+    test('search folds ZWNJ, Arabic letters and digit variants', () {
+      final repo = CarRepository.forTesting(_parseFixture());
+
+      expect(
+        CarRepository.search(repo.cars, 'ایران خودرو تارا').single.id,
+        'Iran_Khodro_Tara',
+      );
+      expect(
+        CarRepository.search(repo.cars, 'بي واي دي').single.id,
+        'BYD_Song_Plus',
+      );
+
+      final peugeot = Car.fromJson({
+        'id': 'Peugeot_207',
+        'name': 'پژو ۲۰۷',
+        'brand': 'Peugeot',
+        'body': 'hatchback',
+        'market': 'domestic',
+        'fuel': 'petrol',
+      });
+      expect(CarRepository.search([peugeot], 'پژو 207'), hasLength(1));
+    });
+
     test('brands are grouped and ordered by model count', () {
       final repo = CarRepository.forTesting(_parseFixture());
       final brands = repo.brands();
@@ -216,6 +236,13 @@ void main() {
       expect(c.isFiltered, isFalse);
     });
 
+    test('defaults to market-popularity order', () {
+      final c = build();
+
+      expect(c.sort, CatalogSort.popularity);
+      expect(c.visible.first.id, 'Saipa_Pride');
+    });
+
     test('electric filter narrows to EVs only', () {
       final c = build()..selectFilter(CatalogFilter.electric);
       expect(c.visible.single.id, 'BYD_Song_Plus');
@@ -224,7 +251,10 @@ void main() {
     });
 
     test('suv and sedan filters use the coarse body category', () {
-      expect((build()..selectFilter(CatalogFilter.suv)).visible.single.id, 'Tank_300');
+      expect(
+        (build()..selectFilter(CatalogFilter.suv)).visible.single.id,
+        'Tank_300',
+      );
       expect((build()..selectFilter(CatalogFilter.sedan)).visible.length, 3);
     });
 
@@ -337,6 +367,15 @@ void main() {
       isTrue,
       reason: 'at least some models should have a card image',
     );
+  });
+
+  test('bundled Iranian catalog starts with the highest-volume family', () async {
+    final repo = await CarRepository.load();
+    final controller = CatalogController(repo)..selectOrigin(CarOrigin.iranian);
+
+    expect(controller.sort, CatalogSort.popularity);
+    expect(controller.visible, isNotEmpty);
+    expect(controller.visible.first.id, 'Saipa_Pride_131');
   });
 
   test('rootBundle serves cars.json', () async {
@@ -459,13 +498,23 @@ void main() {
 
     test('age renders a relative label', () {
       final now = DateTime(2026, 9, 13, 12);
-      expect(PriceFormat.age(now.subtract(const Duration(seconds: 30)), now: now),
-          'همین حالا');
-      expect(PriceFormat.age(now.subtract(const Duration(hours: 3)), now: now),
-          '۳ ساعت پیش');
-      expect(PriceFormat.age(now.subtract(const Duration(days: 2)), now: now),
-          '۲ روز پیش');
+      expect(
+        PriceFormat.age(now.subtract(const Duration(seconds: 30)), now: now),
+        'همین حالا',
+      );
+      expect(
+        PriceFormat.age(now.subtract(const Duration(hours: 3)), now: now),
+        '۳ ساعت پیش',
+      );
+      expect(
+        PriceFormat.age(now.subtract(const Duration(days: 2)), now: now),
+        '۲ روز پیش',
+      );
       expect(PriceFormat.age(null), 'نامشخص');
+      expect(
+        PriceFormat.age(now.add(const Duration(hours: 1)), now: now),
+        'زمان نامعتبر',
+      );
     });
   });
 
@@ -474,18 +523,25 @@ void main() {
         PriceReport.fromJson({'quotes': quotes});
 
     Map<String, dynamic> quote(int toman, {String kind = 'used'}) => {
-          'sourceName': 'کار.آی‌آر',
-          'sourceUrl': 'https://car.ir/prices',
-          'toman': toman,
-          'modelLabel': 'مدل',
-          'kind': kind,
-        };
+      'sourceName': 'کار.آی‌آر',
+      'sourceUrl': 'https://car.ir/prices',
+      'toman': toman,
+      'modelLabel': 'مدل',
+      'kind': kind,
+    };
 
     test('sorts quotes cheapest first and reports spread', () {
-      final r = build([quote(3000000000), quote(1000000000), quote(2000000000)]);
+      final r = build([
+        quote(3000000000),
+        quote(1000000000),
+        quote(2000000000),
+      ]);
 
-      expect(r.quotes.map((q) => q.toman).toList(),
-          [1000000000, 2000000000, 3000000000]);
+      expect(r.quotes.map((q) => q.toman).toList(), [
+        1000000000,
+        2000000000,
+        3000000000,
+      ]);
       expect(r.lowest, 1000000000);
       expect(r.highest, 3000000000);
       expect(r.median, 2000000000);
@@ -530,7 +586,7 @@ void main() {
           'sourceUrl': 'https://bama.ir',
           'toman': '۱٬۲۵۰٬۰۰۰٬۰۰۰',
           'kind': 'newCar',
-        }
+        },
       ]);
       expect(r.lowest, 1250000000);
       expect(r.quotes.single.kind, PriceKind.newCar);
@@ -539,6 +595,18 @@ void main() {
     test('unknown kind falls back rather than throwing', () {
       final r = build([quote(1000000, kind: 'barter')]);
       expect(r.quotes.single.kind, PriceKind.unknown);
+    });
+
+    test('ignores malformed quote rows without dropping valid prices', () {
+      final r = PriceReport.fromJson({
+        'quotes': [
+          'not a map',
+          {'toman': 1500000000, 'sourceName': 'باما'},
+          {'toman': 'not a number', 'sourceName': 42},
+        ],
+      });
+
+      expect(r.quotes.map((q) => q.toman), [1500000000]);
     });
 
     test('startingFrom prefers the cheapest new-car quote', () {
@@ -614,22 +682,22 @@ void main() {
 
   group('PriceRepository', () {
     PriceRepository build() => PriceRepository.fromJson({
-          'generatedAt': '2026-09-12T22:00:00Z',
-          'sources': ['کار.آی‌آر'],
-          'cars': {
-            'Iran_Khodro_Tara': {
-              'quotes': [
-                {
-                  'sourceName': 'کار.آی‌آر',
-                  'sourceUrl': 'https://car.ir/prices/iran-khodro',
-                  'toman': 2470000000,
-                  'modelLabel': 'ایران خودرو تارا اتوماتیک',
-                  'kind': 'newCar',
-                }
-              ],
+      'generatedAt': '2026-09-12T22:00:00Z',
+      'sources': ['کار.آی‌آر'],
+      'cars': {
+        'Iran_Khodro_Tara': {
+          'quotes': [
+            {
+              'sourceName': 'کار.آی‌آر',
+              'sourceUrl': 'https://car.ir/prices/iran-khodro',
+              'toman': 2470000000,
+              'modelLabel': 'ایران خودرو تارا اتوماتیک',
+              'kind': 'newCar',
             },
-          },
-        });
+          ],
+        },
+      },
+    });
 
     test('resolves a report by catalog id', () {
       final car = _parseFixture().firstWhere((c) => c.id == 'Iran_Khodro_Tara');
@@ -646,8 +714,10 @@ void main() {
 
     test('folds punctuation and ZWNJ for the name fallback index', () {
       // "ایران‌خودرو تارا" and "ایران خودرو تارا" must fold identically.
-      expect(PriceRepository.fold('ایران\u200cخودرو تارا'),
-          PriceRepository.fold('ایران خودرو تارا'));
+      expect(
+        PriceRepository.fold('ایران\u200cخودرو تارا'),
+        PriceRepository.fold('ایران خودرو تارا'),
+      );
       expect(PriceRepository.fold('Škoda-Karoq'), 'skodakaroq');
     });
 
@@ -735,14 +805,22 @@ void main() {
 
   group('karnameh source', () {
     test('resolves a Persian model name to its slug', () {
-      expect(karnamehSlugsFor('Iran Khodro', 'ایران‌خودرو', 'ایران‌خودرو تارا'),
-          contains('Tara'));
-      expect(karnamehSlugsFor('Saipa', 'سایپا', 'سایپا کوییک'),
-          contains('Quick'));
+      expect(
+        karnamehSlugsFor('Iran Khodro', 'ایران‌خودرو', 'ایران‌خودرو تارا'),
+        contains('Tara'),
+      );
+      expect(
+        karnamehSlugsFor('Saipa', 'سایپا', 'سایپا کوییک'),
+        contains('Quick'),
+      );
     });
 
     test('prefers the model over the brand, which is the coarser rollup', () {
-      final slugs = karnamehSlugsFor('Iran Khodro', 'ایران‌خودرو', 'ایران‌خودرو تارا');
+      final slugs = karnamehSlugsFor(
+        'Iran Khodro',
+        'ایران‌خودرو',
+        'ایران‌خودرو تارا',
+      );
       expect(slugs.first, 'Tara');
     });
 
@@ -762,7 +840,8 @@ void main() {
 
     test('emits both valuation bands as تومان quotes', () {
       // Shape captured from a real /car-price/tara response.
-      const body = '<script id="__NEXT_DATA__" type="application/json">'
+      const body =
+          '<script id="__NEXT_DATA__" type="application/json">'
           '{"props":{"pageProps":{"dehydratedState":{"queries":[{"queryKey":["getZeroPriceList"],'
           '"state":{"data":[{"brand_en":"Tara","brand_fa":"تارا","count":5,'
           '"average_60_percent_of_price":1341000000,'
@@ -785,14 +864,23 @@ void main() {
 
     test('a page with no valuation fields yields nothing', () {
       final source = runtimePriceSources.firstWhere((s) => s.id == 'karnameh');
-      expect(source.parse('<html>nothing here</html>',
-          Uri.parse('https://www.karnameh.com/car-price/x'), 'x'), isEmpty);
+      expect(
+        source.parse(
+          '<html>nothing here</html>',
+          Uri.parse('https://www.karnameh.com/car-price/x'),
+          'x',
+        ),
+        isEmpty,
+      );
     });
   });
 
   group('bama source', () {
     test('resolves a brand to its Latin slug', () {
-      expect(bamaSlugsFor('Iran Khodro', 'ایران‌خودرو', 'تارا'), contains('iran-khodro'));
+      expect(
+        bamaSlugsFor('Iran Khodro', 'ایران‌خودرو', 'تارا'),
+        contains('iran-khodro'),
+      );
       expect(bamaSlugsFor('Peugeot', 'پژو', 'پژو ۲۰۷'), contains('peugeot'));
     });
 
@@ -814,7 +902,8 @@ void main() {
 
     test('the detail stage reads the schema.org offer in ريال', () {
       // Shape captured from a real bama ad page.
-      const body = '<script type="application/ld+json">'
+      const body =
+          '<script type="application/ld+json">'
           '{"@type":["Product","Car"],"name":"تارا اتوماتیک V4 LX",'
           '"brand":{"@type":"Brand","name":"ایران خودرو"},'
           '"vehicleModelDate":"1404",'
@@ -825,7 +914,9 @@ void main() {
       final source = runtimePriceSources.firstWhere((s) => s.id == 'bama');
       final quotes = source.follow!(
         body,
-        Uri.parse('https://bama.ir/car/detail-m0nyuxk4-tara-automaticv4-lx-1404'),
+        Uri.parse(
+          'https://bama.ir/car/detail-m0nyuxk4-tara-automaticv4-lx-1404',
+        ),
         const ['تارا'],
       );
 
@@ -839,11 +930,16 @@ void main() {
     });
 
     test('the detail stage ignores an offer outside the plausible range', () {
-      const body = '<script type="application/ld+json">'
+      const body =
+          '<script type="application/ld+json">'
           '{"@type":"Car","name":"x","offers":{"price":"150000"}}</script>';
       final source = runtimePriceSources.firstWhere((s) => s.id == 'bama');
       expect(
-        source.follow!(body, Uri.parse('https://bama.ir/car/detail-x-y'), const []),
+        source.follow!(
+          body,
+          Uri.parse('https://bama.ir/car/detail-x-y'),
+          const [],
+        ),
         isEmpty,
       );
     });
@@ -867,7 +963,11 @@ void main() {
       });
 
       final source = runtimePriceSources.firstWhere((s) => s.id == 'divar');
-      final quotes = source.parse(body, Uri.parse('https://api.divar.ir/x'), 'تارا');
+      final quotes = source.parse(
+        body,
+        Uri.parse('https://api.divar.ir/x'),
+        'تارا',
+      );
 
       expect(quotes, hasLength(1));
       expect(quotes.first.toman, 2360000000);
@@ -881,14 +981,25 @@ void main() {
         'seo_details': {
           'linked_data': [
             {'name': 'no price', 'offers': <String, dynamic>{}},
-            {'name': 'absurd', 'offers': {'price': 999999999999999}},
-            {'name': 'ok', 'url': 'u', 'offers': {'price': 30000000000}},
+            {
+              'name': 'absurd',
+              'offers': {'price': 999999999999999},
+            },
+            {
+              'name': 'ok',
+              'url': 'u',
+              'offers': {'price': 30000000000},
+            },
           ],
         },
       });
 
       final source = runtimePriceSources.firstWhere((s) => s.id == 'divar');
-      final quotes = source.parse(body, Uri.parse('https://api.divar.ir/x'), 'x');
+      final quotes = source.parse(
+        body,
+        Uri.parse('https://api.divar.ir/x'),
+        'x',
+      );
 
       expect(quotes, hasLength(1));
       expect(quotes.first.modelLabel, contains('ok'));
@@ -897,7 +1008,11 @@ void main() {
     test('a malformed body yields nothing instead of throwing', () {
       final source = runtimePriceSources.firstWhere((s) => s.id == 'divar');
       expect(
-        source.parse('<html>blocked</html>', Uri.parse('https://api.divar.ir/x'), 'x'),
+        source.parse(
+          '<html>blocked</html>',
+          Uri.parse('https://api.divar.ir/x'),
+          'x',
+        ),
         isEmpty,
       );
     });
@@ -921,7 +1036,11 @@ void main() {
       });
 
       final source = runtimePriceSources.firstWhere((s) => s.id == 'divar');
-      final quotes = source.parse(body, Uri.parse('https://api.divar.ir/x'), 'تارا');
+      final quotes = source.parse(
+        body,
+        Uri.parse('https://api.divar.ir/x'),
+        'تارا',
+      );
 
       expect(quotes, hasLength(2));
       final inst = quotes.firstWhere((q) => q.kind == PriceKind.installment);
@@ -972,7 +1091,8 @@ void main() {
 
     test('"X55 پرو" matches an ad titled "X55 Pro"', () {
       // Bama detail JSON-LD with the Latin spelling.
-      const body = '<script type="application/ld+json">'
+      const body =
+          '<script type="application/ld+json">'
           '{"@type":"Car","name":"ام وی ام X55 Pro IE",'
           '"brand":{"@type":"Brand","name":"MVM"},"vehicleModelDate":"1404",'
           '"offers":{"price":"3300000000","priceCurrency":"IRR"}}'
@@ -986,26 +1106,30 @@ void main() {
       expect(quotes, hasLength(1));
     });
 
-    test('"ام‌وی‌ام" matches a title that writes "ام وی ام" as three words',
-        () {
-      const body = '<script type="application/ld+json">'
-          '{"@type":"Car","name":"ام وی ام X22 پرو",'
-          '"offers":{"price":"1200000000","priceCurrency":"IRR"}}'
-          '</script>';
-      final source = runtimePriceSources.firstWhere((s) => s.id == 'bama');
-      final quotes = source.follow!(
-        body,
-        Uri.parse('https://bama.ir/car/detail-a-mvm-x22pro-1401'),
-        const ['امویام', 'x22', 'pro'],
-      );
-      expect(quotes, hasLength(1));
-    });
+    test(
+      '"ام‌وی‌ام" matches a title that writes "ام وی ام" as three words',
+      () {
+        const body =
+            '<script type="application/ld+json">'
+            '{"@type":"Car","name":"ام وی ام X22 پرو",'
+            '"offers":{"price":"1200000000","priceCurrency":"IRR"}}'
+            '</script>';
+        final source = runtimePriceSources.firstWhere((s) => s.id == 'bama');
+        final quotes = source.follow!(
+          body,
+          Uri.parse('https://bama.ir/car/detail-a-mvm-x22pro-1401'),
+          const ['امویام', 'x22', 'pro'],
+        );
+        expect(quotes, hasLength(1));
+      },
+    );
 
     test('"تارا" does not match a Vitara row that merely contains it', () {
       // The joined-substring fallback used to let "تارا" through inside
       // "ویتارا", leaking Vitara quotes onto the Tara sheet. Exact token runs
       // only.
-      const body = '<script type="application/ld+json">'
+      const body =
+          '<script type="application/ld+json">'
           '{"@type":"Car","name":"سوزوکی گراند ویتارا",'
           '"brand":{"@type":"Brand","name":"ایران خودرو"},'
           '"offers":{"price":"4800000000","priceCurrency":"IRR"}}'
@@ -1033,14 +1157,18 @@ void main() {
         },
       ]);
       final source = runtimePriceSources.firstWhere((s) => s.id == 'khodro45');
-      final links = source.links!(body, source.buildUri('x55 پرو'), const ['x55', 'pro']);
+      final links = source.links!(body, source.buildUri('x55 پرو'), const [
+        'x55',
+        'pro',
+      ]);
       expect(links, hasLength(1));
       expect(links.single.path, '/mag/x55-factory-car-price/');
     });
 
     test('stage 2 reads the ریال consumer-price column', () {
       // Shape captured from a real /mag/irankhodro-factory-car-price/ table.
-      const body = '<table><tbody>'
+      const body =
+          '<table><tbody>'
           '<tr><td><b>گروه خودرو</b></td><td><b>شرح محصول</b></td>'
           '<td><b>کد کلاس</b></td><td><b>بهای کارخانه (ریال)</b></td>'
           '<td><b>قیمت مصرف‌کننده (ریال)</b></td></tr>'
@@ -1064,7 +1192,8 @@ void main() {
     });
 
     test('stage 2 reads a single تومان price column', () {
-      const body = '<table><tbody>'
+      const body =
+          '<table><tbody>'
           '<tr><td>نام خودرو</td><td>قیمت کارخانه (تومان)</td></tr>'
           '<tr><td>بک X3</td><td>۳,۰۱۰,۰۰۰,۰۰۰</td></tr>'
           '</tbody></table>';
@@ -1081,19 +1210,23 @@ void main() {
 
   group('z4car source', () {
     test('stage 1 keeps search anchors naming the model', () {
-      const body = '<a href="https://z4car.com/price/ikco/%d9%82-tara"> '
+      const body =
+          '<a href="https://z4car.com/price/ikco/%d9%82-tara"> '
           'قیمت تارا توربو اتومات</a>'
           '<a href="https://z4car.com/price/peugeot/%d9%82-pars"> '
           'قیمت پژو پارس</a>';
       final source = runtimePriceSources.firstWhere((s) => s.id == 'z4car');
-      final links = source.links!(body, source.buildUri('تارا'), const ['تارا']);
+      final links = source.links!(body, source.buildUri('تارا'), const [
+        'تارا',
+      ]);
       expect(links, hasLength(1));
       expect(links.single.path, startsWith('/price/ikco/'));
     });
 
     test('stage 2 reads market trims and the latest factory row', () {
       // Shape captured from a real /price/ikco/…-تارا… page.
-      const body = '<strong>قیمت تارا توربو اتومات</strong>'
+      const body =
+          '<strong>قیمت تارا توربو اتومات</strong>'
           '<table class="custom-tr-carprice">'
           '<tr><td class="td-head"><h4>نام تیپ</h4></td>'
           '<td class="td-head"><h4>قيمت بازار (تومان)</h4></td>'
@@ -1123,7 +1256,8 @@ void main() {
     });
 
     test('stage 2 drops rows for trims of another model on a mixed page', () {
-      const body = '<strong>قیمت دنا پلاس</strong>'
+      const body =
+          '<strong>قیمت دنا پلاس</strong>'
           '<table class="custom-tr-carprice">'
           '<tr><td><span>توربو اتوماتیک</span></td>'
           '<td><span>4,300,000,000</span></td></tr></table>';

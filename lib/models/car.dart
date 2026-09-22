@@ -17,8 +17,10 @@ enum Market {
   final String label;
   final String description;
 
-  static Market fromKey(String key) =>
-      Market.values.firstWhere((m) => m.name == key, orElse: () => Market.other);
+  static Market fromKey(String key) => Market.values.firstWhere(
+    (m) => m.name == key,
+    orElse: () => Market.other,
+  );
 }
 
 /// Coarse body shape used for filtering.
@@ -35,8 +37,10 @@ enum BodyType {
 
   final String label;
 
-  static BodyType fromKey(String key) =>
-      BodyType.values.firstWhere((b) => b.name == key, orElse: () => BodyType.other);
+  static BodyType fromKey(String key) => BodyType.values.firstWhere(
+    (b) => b.name == key,
+    orElse: () => BodyType.other,
+  );
 }
 
 /// Primary energy source.
@@ -148,7 +152,9 @@ class CarRepository {
   static Future<CarRepository> load({AssetBundle? bundle}) async {
     if (_instance != null) return _instance!;
 
-    final raw = await (bundle ?? rootBundle).loadString('assets/data/cars.json');
+    final raw = await (bundle ?? rootBundle).loadString(
+      'assets/data/cars.json',
+    );
     final decoded = jsonDecode(raw) as List<dynamic>;
     final cars = decoded
         .map((e) => Car.fromJson(e as Map<String, dynamic>))
@@ -162,7 +168,8 @@ class CarRepository {
   CarRepository.forTesting(List<Car> cars) : this._(cars);
 
   /// Test seam — lets widget tests inject a fixed catalog.
-  static void overrideInstance(List<Car> cars) => _instance = CarRepository._(cars);
+  static void overrideInstance(List<Car> cars) =>
+      _instance = CarRepository._(cars);
 
   /// Brands ordered by how many models they have, then alphabetically.
   List<BrandGroup> brands() {
@@ -170,13 +177,14 @@ class CarRepository {
     for (final car in cars) {
       counts[car.brand] = (counts[car.brand] ?? 0) + 1;
     }
-    final groups = counts.entries
-        .map((e) => BrandGroup(name: e.key, count: e.value))
-        .toList()
-      ..sort((a, b) {
-        final byCount = b.count.compareTo(a.count);
-        return byCount != 0 ? byCount : a.name.compareTo(b.name);
-      });
+    final groups =
+        counts.entries
+            .map((e) => BrandGroup(name: e.key, count: e.value))
+            .toList()
+          ..sort((a, b) {
+            final byCount = b.count.compareTo(a.count);
+            return byCount != 0 ? byCount : a.name.compareTo(b.name);
+          });
     return groups;
   }
 
@@ -184,7 +192,8 @@ class CarRepository {
   /// canonical Latin key for selection; [label] is the translated form.
   List<BrandGroup> brandsFa() {
     return [
-      for (final g in brands()) BrandGroup(name: g.name, count: g.count, label: brandFa(g.name)),
+      for (final g in brands())
+        BrandGroup(name: g.name, count: g.count, label: brandFa(g.name)),
     ];
   }
 
@@ -192,22 +201,63 @@ class CarRepository {
   List<Car> byBrand(String brand) =>
       cars.where((c) => c.brand == brand).toList(growable: false);
 
-  /// Case- and diacritic-insensitive search across name, brand and body class.
+  /// Case-, digit- and Persian-spelling-insensitive search across name, brand
+  /// and body class.
+  ///
+  /// Catalog text often contains ZWNJ characters (for example
+  /// `ایران‌خودرو`) while a user types a normal space. Arabic/Persian digit
+  /// variants and Arabic spellings of ی/ک are similarly common, so comparing
+  /// the raw strings makes valid searches look like misses.
   static List<Car> search(List<Car> source, String query) {
-    final q = query.trim().toLowerCase();
+    final q = _foldSearch(query);
     if (q.isEmpty) return source;
 
-    bool hit(String? value) =>
-        value != null && value.toLowerCase().contains(q);
+    bool hit(String? value) => value != null && _foldSearch(value).contains(q);
 
     return source
-        .where((c) =>
-            hit(c.name) ||
-            hit(c.brand) ||
-            hit(c.brandRaw) ||
-            hit(c.bodyRaw) ||
-            hit(c.description))
+        .where(
+          (c) =>
+              hit(c.name) ||
+              hit(c.brand) ||
+              hit(c.brandRaw) ||
+              hit(c.brandFaName) ||
+              hit(c.brandRawFaName) ||
+              hit(c.bodyRaw) ||
+              hit(c.description),
+        )
         .toList(growable: false);
+  }
+
+  static String _foldSearch(String value) {
+    final buffer = StringBuffer();
+    for (final rune in value.toLowerCase().runes) {
+      final ch = String.fromCharCode(rune);
+      final faDigit = '۰۱۲۳۴۵۶۷۸۹'.indexOf(ch);
+      final arabicDigit = '٠١٢٣٤٥٦٧٨٩'.indexOf(ch);
+      if (faDigit >= 0) {
+        buffer.write(faDigit);
+      } else if (arabicDigit >= 0) {
+        buffer.write(arabicDigit);
+      } else {
+        buffer.write(ch);
+      }
+    }
+
+    return buffer
+        .toString()
+        .replaceAll('ي', 'ی')
+        .replaceAll('ى', 'ی')
+        .replaceAll('ك', 'ک')
+        .replaceAll('ۀ', 'ه')
+        .replaceAll('ة', 'ه')
+        .replaceAll(RegExp(r'[\u064B-\u0652\u0670]'), '')
+        // Treat ZWNJ and all whitespace alike, while preserving word
+        // boundaries so a search for two words remains readable and precise.
+        .replaceAll('\u200c', ' ')
+        .replaceAll('\u200e', '')
+        .replaceAll('\u200f', '')
+        .replaceAll(RegExp(r'\s+'), ' ')
+        .trim();
   }
 }
 
@@ -218,7 +268,7 @@ class CarRepository {
 /// Persian variant — see [CarRepository.brandsFa].
 class BrandGroup {
   const BrandGroup({required this.name, required this.count, String? label})
-      : label = label ?? name;
+    : label = label ?? name;
 
   final String name;
   final String label;

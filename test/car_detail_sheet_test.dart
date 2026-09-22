@@ -27,12 +27,14 @@ void main() {
     'image': null,
   });
 
-  testWidgets('detail sheet leads with the buy decision blocks', (tester) async {
-    await tester.pumpWidget(MaterialApp(
-      home: Scaffold(
-        body: CarDetailSheet(car: car),
+  testWidgets('detail sheet leads with the buy decision blocks', (
+    tester,
+  ) async {
+    await tester.pumpWidget(
+      MaterialApp(
+        home: Scaffold(body: CarDetailSheet(car: car)),
       ),
-    ));
+    );
     // Let the DraggableScrollableSheet and section state settle one frame
     // each without waiting on the (failing) network futures.
     await tester.pump();
@@ -52,6 +54,22 @@ void main() {
       lessThan(tester.getTopLeft(suits).dy),
     );
 
+    // Once the sheet has moved, the image remains in the Hero but gains a
+    // bounded scale so its parallax translation cannot expose a blank edge.
+    final scrollable = tester.state<ScrollableState>(
+      find.byType(Scrollable).first,
+    );
+    scrollable.position.jumpTo(120);
+    await tester.pump();
+    final hero = find.byType(Hero).first;
+    final transforms = tester
+        .widgetList<Transform>(
+          find.descendant(of: hero, matching: find.byType(Transform)),
+        )
+        .toList();
+    expect(transforms, hasLength(2));
+    expect(transforms.first.transform.getMaxScaleOnAxis(), greaterThan(1));
+
     // Scroll the sheet content until the spec table appears — it must be
     // reachable after the decision blocks and price, never above them.
     await tester.scrollUntilVisible(
@@ -61,5 +79,77 @@ void main() {
     );
     await tester.pumpAndSettle();
     expect(find.text('مشخصات'), findsOneWidget);
+  });
+
+  testWidgets('detail hero disables parallax when motion is reduced', (
+    tester,
+  ) async {
+    await tester.pumpWidget(
+      MaterialApp(
+        home: Builder(
+          builder: (context) => MediaQuery(
+            data: MediaQuery.of(context).copyWith(disableAnimations: true),
+            child: Scaffold(body: CarDetailSheet(car: car)),
+          ),
+        ),
+      ),
+    );
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 50));
+
+    final scrollable = tester.state<ScrollableState>(
+      find.byType(Scrollable).first,
+    );
+    scrollable.position.jumpTo(120);
+    await tester.pump();
+
+    final hero = find.byType(Hero).first;
+    final transforms = tester
+        .widgetList<Transform>(
+          find.descendant(of: hero, matching: find.byType(Transform)),
+        )
+        .toList();
+    expect(transforms, hasLength(2));
+    expect(transforms.first.transform.getMaxScaleOnAxis(), closeTo(1, 0.0001));
+  });
+
+  testWidgets('modal detail opens immediately and animates in smoothly', (
+    tester,
+  ) async {
+    await tester.pumpWidget(
+      MaterialApp(
+        home: Builder(
+          builder: (context) => Scaffold(
+            body: Center(
+              child: TextButton(
+                onPressed: () => CarDetailSheet.show(context, car),
+                child: const Text('open details'),
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+
+    await tester.tap(find.text('open details'));
+    await tester.pump();
+
+    final sheet = find.byType(CarDetailSheet);
+    expect(sheet, findsOneWidget);
+    expect(find.text('جمع‌بندی خرید'), findsOneWidget);
+    final startY = tester.getTopLeft(sheet).dy;
+
+    await tester.pump(const Duration(milliseconds: 130));
+    final halfwayY = tester.getTopLeft(sheet).dy;
+    await tester.pump(const Duration(milliseconds: 140));
+    final settledY = tester.getTopLeft(sheet).dy;
+
+    expect(startY, greaterThan(halfwayY));
+    expect(halfwayY, greaterThan(settledY));
+    expect(tester.takeException(), isNull);
+
+    await tester.tap(find.byIcon(Icons.close_rounded));
+    await tester.pumpAndSettle();
+    expect(sheet, findsNothing);
   });
 }

@@ -1,9 +1,12 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
 import '../models/car.dart';
 import '../services/gallery_crawler.dart';
 import '../theme/app_theme.dart';
+import 'motion.dart';
 
 /// The "گالری تصاویر" block in the detail sheet.
 ///
@@ -15,11 +18,7 @@ import '../theme/app_theme.dart';
 /// Like the video section, nothing renders until the crawl actually returns
 /// photos — a model without usable images simply has no gallery block.
 class CarGallerySection extends StatefulWidget {
-  const CarGallerySection({
-    super.key,
-    required this.car,
-    this.crawler,
-  });
+  const CarGallerySection({super.key, required this.car, this.crawler});
 
   final Car car;
 
@@ -62,7 +61,8 @@ class _CarGallerySectionState extends State<CarGallerySection> {
     final out = <GalleryShot>[
       if (widget.car.image != null)
         GalleryShot(asset: widget.car.image!, caption: widget.car.name),
-      for (final img in _images) GalleryShot(url: img.thumbUrl, caption: img.title),
+      for (final img in _images)
+        GalleryShot(url: img.thumbUrl, caption: img.title),
     ];
     return out;
   }
@@ -73,56 +73,60 @@ class _CarGallerySectionState extends State<CarGallerySection> {
     if (!_done || _images.isEmpty) return const SizedBox.shrink();
 
     final shots = _shots;
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        Row(
-          children: [
-            Container(
-              width: 3,
-              height: 14,
-              decoration: BoxDecoration(
-                color: AppColors.accentBorder,
-                borderRadius: BorderRadius.circular(2),
+    return EntranceFadeSlide(
+      duration: MotionDurations.standard,
+      slide: 0.035,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: [
+              Container(
+                width: 3,
+                height: 14,
+                decoration: BoxDecoration(
+                  color: AppColors.accentBorder,
+                  borderRadius: BorderRadius.circular(2),
+                ),
               ),
-            ),
-            const SizedBox(width: 8),
-            Text('گالری تصاویر', style: AppText.h2.copyWith(fontSize: 15)),
-            const SizedBox(width: 7),
-            Text(
-              '${shots.length} تصویر',
-              style: AppText.label.copyWith(
-                fontSize: 11,
-                color: AppColors.textFaint,
+              const SizedBox(width: 8),
+              Text('گالری تصاویر', style: AppText.h2.copyWith(fontSize: 15)),
+              const SizedBox(width: 7),
+              Text(
+                '${shots.length} تصویر',
+                style: AppText.label.copyWith(
+                  fontSize: 11,
+                  color: AppColors.textFaint,
+                ),
               ),
-            ),
-          ],
-        ),
-        const SizedBox(height: 10),
-        SizedBox(
-          height: 96,
-          child: ListView.separated(
-            scrollDirection: Axis.horizontal,
-            physics: const BouncingScrollPhysics(),
-            itemCount: shots.length,
-            separatorBuilder: (_, __) => const SizedBox(width: 9),
-            itemBuilder: (context, i) => _Thumb(
-              carId: widget.car.id,
-              shot: shots[i],
-              index: i,
-              onTap: () {
-                HapticFeedback.selectionClick();
-                CarGalleryViewer.open(
-                  context,
-                  carId: widget.car.id,
-                  shots: shots,
-                  initialIndex: i,
-                );
-              },
+            ],
+          ),
+          const SizedBox(height: 10),
+          SizedBox(
+            height: 96,
+            child: ListView.separated(
+              scrollDirection: Axis.horizontal,
+              physics: const BouncingScrollPhysics(),
+              itemCount: shots.length,
+              separatorBuilder: (_, __) => const SizedBox(width: 9),
+              itemBuilder: (context, i) => _Thumb(
+                carId: widget.car.id,
+                shot: shots[i],
+                index: i,
+                onTap: () {
+                  HapticFeedback.selectionClick();
+                  CarGalleryViewer.open(
+                    context,
+                    carId: widget.car.id,
+                    shots: shots,
+                    initialIndex: i,
+                  );
+                },
+              ),
             ),
           ),
-        ),
-      ],
+        ],
+      ),
     );
   }
 }
@@ -153,17 +157,16 @@ class _Thumb extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return GestureDetector(
-      behavior: HitTestBehavior.opaque,
-      onTap: onTap,
-      child: ClipRRect(
-        borderRadius: BorderRadius.circular(12),
-        child: Hero(
-          tag: 'gallery-$carId-$index',
-          child: SizedBox(
-            width: 144,
-            height: 96,
-            child: _Photo(shot: shot),
+    return PressableScale(
+      pressedScale: 0.96,
+      child: GestureDetector(
+        behavior: HitTestBehavior.opaque,
+        onTap: onTap,
+        child: ClipRRect(
+          borderRadius: BorderRadius.circular(12),
+          child: Hero(
+            tag: 'gallery-$carId-$index',
+            child: SizedBox(width: 144, height: 96, child: _Photo(shot: shot)),
           ),
         ),
       ),
@@ -183,8 +186,7 @@ class _Photo extends StatelessWidget {
         shot.asset!,
         fit: BoxFit.cover,
         gaplessPlayback: true,
-        errorBuilder: (_, __, ___) =>
-            const ColoredBox(color: AppColors.chip),
+        errorBuilder: (_, __, ___) => const ColoredBox(color: AppColors.chip),
       );
     }
     return Image.network(
@@ -192,9 +194,8 @@ class _Photo extends StatelessWidget {
       fit: BoxFit.cover,
       gaplessPlayback: true,
       errorBuilder: (_, __, ___) => const ColoredBox(color: AppColors.chip),
-      loadingBuilder: (_, child, progress) => progress == null
-          ? child
-          : const ColoredBox(color: AppColors.chip),
+      loadingBuilder: (_, child, progress) =>
+          progress == null ? child : const ColoredBox(color: AppColors.chip),
     );
   }
 }
@@ -223,15 +224,37 @@ class CarGalleryViewer extends StatefulWidget {
     required List<GalleryShot> shots,
     required int initialIndex,
   }) {
+    final reduced = motionDisabled(context);
+    final transitionDuration = motionDuration(
+      context,
+      MotionDurations.standard,
+    );
     return Navigator.of(context, rootNavigator: true).push(
       PageRouteBuilder<void>(
-        transitionsBuilder: (_, animation, __, child) => FadeTransition(
-          opacity: CurvedAnimation(parent: animation, curve: Curves.easeOut),
-          child: child,
+        transitionsBuilder: (_, animation, __, child) {
+          final curved = CurvedAnimation(
+            parent: animation,
+            curve: MotionCurves.standard,
+            reverseCurve: Curves.easeIn,
+          );
+          return FadeTransition(
+            opacity: curved,
+            child: ScaleTransition(
+              scale: Tween<double>(
+                begin: reduced ? 1 : 0.985,
+                end: 1,
+              ).animate(curved),
+              child: child,
+            ),
+          );
+        },
+        transitionDuration: transitionDuration,
+        reverseTransitionDuration: transitionDuration,
+        pageBuilder: (_, __, ___) => CarGalleryViewer(
+          carId: carId,
+          shots: shots,
+          initialIndex: initialIndex,
         ),
-        transitionDuration: const Duration(milliseconds: 240),
-        pageBuilder: (_, __, ___) =>
-            CarGalleryViewer(carId: carId, shots: shots, initialIndex: initialIndex),
       ),
     );
   }
@@ -248,26 +271,31 @@ class _CarGalleryViewerState extends State<CarGalleryViewer>
   /// Chrome (bar + caption) fades out shortly after each interaction.
   bool _chromeVisible = true;
   int _chromeToken = 0;
+  Timer? _chromeTimer;
 
   @override
   void initState() {
     super.initState();
     SystemChrome.setEnabledSystemUIMode(SystemUiMode.immersiveSticky);
-    _page = widget.initialIndex;
-    _controller = PageController(initialPage: widget.initialIndex);
-    _scheduleChromeHide();
+    final lastPage = widget.shots.isEmpty ? 0 : widget.shots.length - 1;
+    _page = widget.initialIndex.clamp(0, lastPage).toInt();
+    _controller = PageController(initialPage: _page);
+    if (widget.shots.isNotEmpty) _scheduleChromeHide();
   }
 
   @override
   void dispose() {
+    _chromeTimer?.cancel();
     _controller.dispose();
     SystemChrome.setEnabledSystemUIMode(SystemUiMode.edgeToEdge);
     super.dispose();
   }
 
   void _scheduleChromeHide() {
+    _chromeTimer?.cancel();
     final token = ++_chromeToken;
-    Future.delayed(const Duration(seconds: 4), () {
+    _chromeTimer = Timer(const Duration(seconds: 4), () {
+      _chromeTimer = null;
       if (!mounted || token != _chromeToken) return;
       setState(() => _chromeVisible = false);
     });
@@ -281,17 +309,42 @@ class _CarGalleryViewerState extends State<CarGalleryViewer>
   void _goTo(int page) {
     if (page < 0 || page >= widget.shots.length) return;
     HapticFeedback.selectionClick();
-    _controller.animateToPage(
-      page,
-      duration: const Duration(milliseconds: 320),
-      curve: Curves.easeOutCubic,
-    );
+    final duration = motionDuration(context, MotionDurations.emphasis);
+    if (duration == Duration.zero) {
+      _controller.jumpToPage(page);
+    } else {
+      _controller.animateToPage(
+        page,
+        duration: duration,
+        curve: MotionCurves.emphasis,
+      );
+    }
     setState(() => _page = page);
     _scheduleChromeHide();
   }
 
   @override
   Widget build(BuildContext context) {
+    if (widget.shots.isEmpty) {
+      return Scaffold(
+        backgroundColor: Colors.black,
+        body: Stack(
+          children: [
+            const Center(
+              child: Text(
+                'تصویری برای نمایش وجود ندارد',
+                style: TextStyle(
+                  fontFamily: 'Vazirmatn',
+                  color: Colors.white70,
+                ),
+              ),
+            ),
+            Positioned(top: 0, left: 0, right: 0, child: _buildTopBar()),
+          ],
+        ),
+      );
+    }
+
     return Scaffold(
       backgroundColor: Colors.black,
       body: Stack(
@@ -326,9 +379,8 @@ class _CarGalleryViewerState extends State<CarGalleryViewer>
   }
 
   Widget _buildTopBar() {
-    return AnimatedOpacity(
-      opacity: _chromeVisible ? 1 : 0,
-      duration: const Duration(milliseconds: 200),
+    return MotionChrome(
+      visible: _chromeVisible,
       child: SafeArea(
         child: Padding(
           padding: const EdgeInsets.fromLTRB(8, 6, 14, 0),
@@ -361,18 +413,14 @@ class _CarGalleryViewerState extends State<CarGalleryViewer>
 
   Widget _buildBottomBar() {
     final caption = widget.shots[_page].caption;
-    return AnimatedOpacity(
-      opacity: _chromeVisible ? 1 : 0,
-      duration: const Duration(milliseconds: 200),
+    return MotionChrome(
+      visible: _chromeVisible,
       child: Container(
         decoration: BoxDecoration(
           gradient: LinearGradient(
             begin: Alignment.bottomCenter,
             end: Alignment.topCenter,
-            colors: [
-              Colors.black.withValues(alpha: 0.75),
-              Colors.transparent,
-            ],
+            colors: [Colors.black.withValues(alpha: 0.75), Colors.transparent],
           ),
         ),
         child: SafeArea(
@@ -394,7 +442,10 @@ class _CarGalleryViewerState extends State<CarGalleryViewer>
                     ),
                     for (var i = 0; i < widget.shots.length && i < 12; i++)
                       AnimatedContainer(
-                        duration: const Duration(milliseconds: 220),
+                        duration: motionDuration(
+                          context,
+                          MotionDurations.quick,
+                        ),
                         margin: const EdgeInsets.symmetric(horizontal: 3),
                         width: i == _page ? 18 : 6,
                         height: 6,
@@ -461,10 +512,11 @@ class _ParallaxPage extends StatelessWidget {
       builder: (context, child) {
         final page = controller.page ?? index.toDouble();
         final delta = (index - page).abs().clamp(0.0, 1.0);
+        final reduced = motionDisabled(context);
         return Opacity(
-          opacity: 1 - delta * 0.6,
+          opacity: reduced ? 1 : 1 - delta * 0.6,
           child: Transform.scale(
-            scale: 1 - delta * 0.18,
+            scale: reduced ? 1 : 1 - delta * 0.18,
             child: child,
           ),
         );

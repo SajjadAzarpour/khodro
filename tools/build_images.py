@@ -14,10 +14,11 @@ Two consequences drive this script:
    transparent background becomes a white car on black. The transparency must
    be composited onto an opaque backdrop instead.
 
-The backdrop is a diagonal gradient in the same warm-grey family as the app's
-surface colours, plus a soft radial highlight behind the car. That gives the
-cutouts a studio-lit look and makes light-coloured cars read clearly against
-the dark screen — the same treatment the reference design uses.
+The default backdrop is a small set of generated editorial plates under
+assets/visuals/car_backdrops/. Each model gets a deterministic plate so the
+masonry grid has the contextual variety shown in the concept boards without
+changing the source car cutouts or inventing model-specific details. If those
+plates are unavailable, the original procedural studio gradient is used.
 """
 
 import os
@@ -25,13 +26,20 @@ import sys
 from pathlib import Path
 
 try:
-    from PIL import Image, ImageDraw, ImageFilter
+    from PIL import Image, ImageDraw, ImageFilter, ImageOps
 except ImportError:
     sys.exit("Pillow is required: pip install pillow")
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC_DIR = ROOT / "Cars"
 OUT_DIR = ROOT / "assets" / "images" / "cars"
+BACKDROP_DIR = ROOT / "assets" / "visuals" / "car_backdrops"
+BACKDROP_NAMES = (
+    "studio-charcoal.png",
+    "mountain-dusk.png",
+    "urban-concrete.png",
+    "night-garage.png",
+)
 
 MAX_EDGE = 720
 QUALITY = 84
@@ -77,12 +85,31 @@ def build_backdrop(size: tuple[int, int]) -> Image.Image:
     return Image.composite(Image.new("RGB", (w, h), GLOW), base, glow)
 
 
+def load_backdrops() -> list[Image.Image]:
+    """Load optional contextual plates once, keeping the build deterministic."""
+    plates: list[Image.Image] = []
+    for name in BACKDROP_NAMES:
+        path = BACKDROP_DIR / name
+        if not path.is_file():
+            continue
+        with Image.open(path) as raw:
+            plates.append(raw.convert("RGB").copy())
+    return plates
+
+
+def backdrop_index(slug: str, count: int) -> int:
+    """Choose a stable plate without relying on Python's randomized hash()."""
+    score = sum((index + 1) * ord(char) for index, char in enumerate(slug))
+    return score % count
+
+
 def main() -> int:
     if not SRC_DIR.is_dir():
         print(f"missing Cars dir: {SRC_DIR}", file=sys.stderr)
         return 1
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)
+    backdrops = load_backdrops()
 
     # Remove stale PNGs from an earlier run so the bundle does not ship both.
     for stale in OUT_DIR.glob("*.png"):
@@ -104,7 +131,11 @@ def main() -> int:
             im = raw.convert("RGBA")
             im.thumbnail((MAX_EDGE, MAX_EDGE), Image.LANCZOS)
 
-            backdrop = build_backdrop(im.size)
+            if backdrops:
+                plate = backdrops[backdrop_index(folder.name, len(backdrops))]
+                backdrop = ImageOps.fit(plate, im.size, method=Image.LANCZOS)
+            else:
+                backdrop = build_backdrop(im.size)
 
             # Where the car is transparent, show the backdrop. Pre-multiplying
             # via `paste` with the alpha mask avoids the dark halo that a naive

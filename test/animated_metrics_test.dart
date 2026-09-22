@@ -1,0 +1,68 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+import 'package:khodro/models/car.dart';
+import 'package:khodro/models/price.dart';
+import 'package:khodro/services/price_crawler.dart';
+import 'package:khodro/widgets/car_price_section.dart';
+import 'package:khodro/widgets/motion.dart';
+
+class _FakePriceCrawler extends PriceCrawler {
+  _FakePriceCrawler(this.result);
+
+  final LivePriceResult result;
+
+  @override
+  Future<LivePriceResult> fetch(Car car, {bool force = false}) async => result;
+}
+
+Car _car() => Car.fromJson({
+  'id': 'Iran_Khodro_Tara',
+  'name': 'ایران‌خودرو تارا',
+  'brand': 'Iran Khodro',
+  'brandRaw': 'ایران‌خودرو',
+  'body': 'sedan',
+  'bodyRaw': 'سدان خانوادگی',
+  'market': 'domestic',
+  'statusRaw': 'تولید و عرضه داخلی',
+  'fuel': 'petrol',
+  'description': 'سدان خانوادگی ایران‌خودرو.',
+  'note': '',
+  'sources': const <String>[],
+  'image': null,
+});
+
+void main() {
+  testWidgets('price headline and quote use animated numbers', (tester) async {
+    const quote = PriceQuote(
+      sourceName: 'منبع آزمایشی',
+      sourceUrl: 'https://example.com',
+      toman: 2_000_000_000,
+      kind: PriceKind.newCar,
+    );
+    const result = LivePriceResult(
+      report: PriceReport(quotes: [quote]),
+      sourcesQueried: 1,
+      sourcesSucceeded: 1,
+    );
+
+    await tester.pumpWidget(
+      MaterialApp(
+        home: Scaffold(
+          body: SingleChildScrollView(
+            child: CarPriceSection(
+              car: _car(),
+              crawler: _FakePriceCrawler(result),
+            ),
+          ),
+        ),
+      ),
+    );
+    await tester.pump();
+    await tester.pumpAndSettle();
+
+    expect(find.byType(AnimatedNumber), findsNWidgets(3));
+    expect(find.text('۲ میلیارد تومان'), findsWidgets);
+    expect(find.text('۲٬۰۰۰٬۰۰۰٬۰۰۰ تومان'), findsOneWidget);
+  });
+}

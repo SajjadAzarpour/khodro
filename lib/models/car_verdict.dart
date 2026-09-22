@@ -75,12 +75,18 @@ class CarVerdict {
     };
 
     final parts = <String>[
-      '${car.name} بیش از هر چیز برای $use مناسب است',
+      if (strength.estimated)
+        'برآورد بر اساس کلاس ${car.body.label}: ${car.name} احتمالاً برای $use مناسب است'
+      else
+        '${car.name} بیش از هر چیز برای $use مناسب است',
       if (!strength.estimated)
         '؛ معرفی یا مشخصات ثبت‌شده روی همین نقطه تأکید دارد',
       '. ',
       if (weakness.score < 40) ...[
-        'نقطه‌ضعف آشکار آن ${weakness.label} است. ',
+        if (weakness.estimated)
+          'در برآورد کلاسی، ${weakness.label} پایین‌تر است؛ این مورد برای خود مدل تأیید نشده است. '
+        else
+          'نقطه‌ضعف آن در این ارزیابی ${weakness.label} است. ',
       ],
       if (car.market == Market.discontinued)
         'تولید این مدل متوقف شده، پس عملاً گزینه‌ی بازار کارکرده است و وضعیت '
@@ -127,7 +133,7 @@ class CarVerdict {
     final weakest = score.weakest;
     if (weakest.score < 40) {
       out.add(weakest.estimated
-          ? '${weakest.label} پایین — ارزیابی بر اساس کلاس ${car.body.label} است'
+          ? 'برآورد بر اساس کلاس ${car.body.label}: ${weakest.label} احتمالاً پایین است؛ برای خود مدل تأیید نشده است'
           : '${weakest.label} پایین: ${weakest.reason}');
     }
 
@@ -152,20 +158,22 @@ class CarVerdict {
 
   List<SuitTag> _suits(Car car, CarScore score) {
     ScoreAxis a(String label) => score.axis(label);
+    bool supported(String label, int minimum) =>
+        !a(label).estimated && a(label).score >= minimum;
     final out = <SuitTag>[];
 
-    if (a('شهری').score >= 65) out.add(SuitTag.city);
-    if (a('خانوادگی').score >= 65) out.add(SuitTag.family);
-    if (a('اقتصاد').score >= 65) out.add(SuitTag.economy);
-    if (a('آفرود').score >= 60) out.add(SuitTag.offroad);
+    if (supported('شهری', 65)) out.add(SuitTag.city);
+    if (supported('خانوادگی', 65)) out.add(SuitTag.family);
+    if (supported('اقتصاد', 65)) out.add(SuitTag.economy);
+    if (supported('آفرود', 60)) out.add(SuitTag.offroad);
     // Road trips want a car that is both livable for people and not crippled
     // off the city, but the off-road tag above already claims the rugged ones.
-    if (a('شهری').score >= 60 && a('خانوادگی').score >= 55 &&
+    if (supported('شهری', 60) && supported('خانوادگی', 55) &&
         a('آفرود').score < 60) {
       out.add(SuitTag.trip);
     }
-    if (car.body == BodyType.hatchback ||
-        (car.body == BodyType.sedan && a('شهری').score >= 60)) {
+    if (supported('شهری', 60) &&
+        (car.body == BodyType.hatchback || car.body == BodyType.sedan)) {
       out.add(SuitTag.beginner);
     }
     if (car.fuel != Fuel.petrol || car.market == Market.imported) {

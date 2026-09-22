@@ -22,6 +22,13 @@ enum CatalogFilter {
 
 /// How the visible list is sorted.
 enum CatalogSort {
+  /// Orders models by the market-usage signals available in the catalog.
+  ///
+  /// The source data does not currently contain a numeric fuel-consumption
+  /// field. It does contain market language such as «پرتعدادترین» and
+  /// «بسیار رایج», so the default uses those signals to surface the cars users
+  /// are most likely to be looking for first.
+  popularity('پرکاربردتر'),
   name('نام'),
   brand('برند');
 
@@ -43,7 +50,7 @@ class CatalogController extends ChangeNotifier {
   final CarRepository repository;
 
   CatalogFilter? _filter;
-  CatalogSort _sort = CatalogSort.name;
+  CatalogSort _sort = CatalogSort.popularity;
   String _query = '';
   String? _brand;
   CarOrigin? _origin;
@@ -143,7 +150,9 @@ class CatalogController extends ChangeNotifier {
 
     final activeBrand = _brand;
     if (activeBrand != null) {
-      result = result.where((c) => c.brand == activeBrand).toList(growable: false);
+      result = result
+          .where((c) => c.brand == activeBrand)
+          .toList(growable: false);
     }
 
     final active = _filter;
@@ -160,9 +169,10 @@ class CatalogController extends ChangeNotifier {
           result.where((c) => c.body == BodyType.suv).toList(growable: false),
         CatalogFilter.sedan =>
           result.where((c) => c.body == BodyType.sedan).toList(growable: false),
-        CatalogFilter.crossover => result
-            .where((c) => c.body == BodyType.crossover)
-            .toList(growable: false),
+        CatalogFilter.crossover =>
+          result
+              .where((c) => c.body == BodyType.crossover)
+              .toList(growable: false),
       };
     }
 
@@ -170,6 +180,13 @@ class CatalogController extends ChangeNotifier {
 
     final sorted = [...result];
     switch (_sort) {
+      case CatalogSort.popularity:
+        sorted.sort((a, b) {
+          final byPopularity = _popularityScore(
+            b,
+          ).compareTo(_popularityScore(a));
+          return byPopularity != 0 ? byPopularity : a.name.compareTo(b.name);
+        });
       case CatalogSort.name:
         sorted.sort((a, b) => a.name.compareTo(b.name));
       case CatalogSort.brand:
@@ -188,5 +205,47 @@ class CatalogController extends ChangeNotifier {
   static bool _isRecent(Car car) {
     final s = car.statusRaw;
     return s.contains('جدید') || s.contains('در حال عرضه');
+  }
+
+  /// Estimates how common a model is in the Iranian market from the
+  /// descriptive signals already present in the catalog.
+  ///
+  /// This intentionally ranks market presence, not fuel economy: the catalog
+  /// has no reliable litres-per-100-km value to sort by yet. The strongest
+  /// phrase wins so a description containing several weaker phrases does not
+  /// accidentally outrank an explicitly high-volume model.
+  static int _popularityScore(Car car) {
+    final text = '${car.statusRaw} ${car.description}';
+    const signals = <String, int>{
+      'پرتعدادترین': 100,
+      'پرتیراژ': 95,
+      'پرفروش': 90,
+      'پرشمارترین': 90,
+      'حضور بسیار زیاد': 88,
+      'بسیار رایج': 85,
+      'بسیار شناخته‌شده': 82,
+      'بسیار شناخته شده': 82,
+      'حضور گسترده': 80,
+      'رایج': 70,
+      'فراوان': 68,
+      'حضور پررنگ': 66,
+      'شناخته‌شده': 64,
+      'شناخته شده': 64,
+      'محبوب': 62,
+      'بازار کارکرده فعال': 58,
+    };
+
+    var score = 0;
+    for (final entry in signals.entries) {
+      if (text.contains(entry.key) && entry.value > score) {
+        score = entry.value;
+      }
+    }
+
+    // Keep the familiar Pride family together near the top. This is useful
+    // for the Iranian tab because the variants often have different status
+    // wording even though they represent the same high-volume family.
+    if (car.id.startsWith('Saipa_Pride_')) score += 40;
+    return score;
   }
 }

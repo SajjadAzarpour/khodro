@@ -61,13 +61,25 @@ class PriceQuote {
     if (value is num) return value.round();
     if (value is String) {
       final normalized = value
-          .replaceAll('۰', '0').replaceAll('۱', '1').replaceAll('۲', '2')
-          .replaceAll('۳', '3').replaceAll('۴', '4').replaceAll('۵', '5')
-          .replaceAll('۶', '6').replaceAll('۷', '7').replaceAll('۸', '8')
+          .replaceAll('۰', '0')
+          .replaceAll('۱', '1')
+          .replaceAll('۲', '2')
+          .replaceAll('۳', '3')
+          .replaceAll('۴', '4')
+          .replaceAll('۵', '5')
+          .replaceAll('۶', '6')
+          .replaceAll('۷', '7')
+          .replaceAll('۸', '8')
           .replaceAll('۹', '9')
-          .replaceAll('٠', '0').replaceAll('١', '1').replaceAll('٢', '2')
-          .replaceAll('٣', '3').replaceAll('٤', '4').replaceAll('٥', '5')
-          .replaceAll('٦', '6').replaceAll('٧', '7').replaceAll('٨', '8')
+          .replaceAll('٠', '0')
+          .replaceAll('١', '1')
+          .replaceAll('٢', '2')
+          .replaceAll('٣', '3')
+          .replaceAll('٤', '4')
+          .replaceAll('٥', '5')
+          .replaceAll('٦', '6')
+          .replaceAll('٧', '7')
+          .replaceAll('٨', '8')
           .replaceAll('٩', '9');
       final digits = normalized.replaceAll(RegExp(r'[^0-9]'), '');
       return int.tryParse(digits) ?? 0;
@@ -76,14 +88,14 @@ class PriceQuote {
   }
 
   Map<String, dynamic> toJson() => {
-        'sourceName': sourceName,
-        'sourceUrl': sourceUrl,
-        'toman': toman,
-        'modelLabel': modelLabel,
-        'kind': kind.name,
-        if (listingId.isNotEmpty) 'listingId': listingId,
-        if (scrapedAt != null) 'scrapedAt': scrapedAt!.toIso8601String(),
-      };
+    'sourceName': sourceName,
+    'sourceUrl': sourceUrl,
+    'toman': toman,
+    'modelLabel': modelLabel,
+    'kind': kind.name,
+    if (listingId.isNotEmpty) 'listingId': listingId,
+    if (scrapedAt != null) 'scrapedAt': scrapedAt!.toIso8601String(),
+  };
 }
 
 /// Whether a quote is for a new or a used car.
@@ -105,8 +117,10 @@ enum PriceKind {
   final String label;
   final String description;
 
-  static PriceKind fromKey(String key) =>
-      PriceKind.values.firstWhere((k) => k.name == key, orElse: () => PriceKind.unknown);
+  static PriceKind fromKey(String key) => PriceKind.values.firstWhere(
+    (k) => k.name == key,
+    orElse: () => PriceKind.unknown,
+  );
 }
 
 /// The full set of quotes known for one car, plus a summary.
@@ -118,9 +132,9 @@ class PriceReport {
   });
 
   const PriceReport.empty()
-      : quotes = const [],
-        fetchedAt = null,
-        isStale = false;
+    : quotes = const [],
+      fetchedAt = null,
+      isStale = false;
 
   /// Up to [maxQuotes] quotes, cheapest first.
   final List<PriceQuote> quotes;
@@ -145,8 +159,9 @@ class PriceReport {
       .where((q) => q.toman > 0 && q.kind != PriceKind.installment)
       .toList(growable: false);
 
-  List<PriceQuote> _ofKind(PriceKind kind) =>
-      quotes.where((q) => q.toman > 0 && q.kind == kind).toList(growable: false);
+  List<PriceQuote> _ofKind(PriceKind kind) => quotes
+      .where((q) => q.toman > 0 && q.kind == kind)
+      .toList(growable: false);
 
   /// The صفر/نو price band, or null when no new-car quote exists. Kept
   /// separate from [usedRange] because averaging the two would be misleading
@@ -168,8 +183,9 @@ class PriceReport {
 
   /// Number of installment (down-payment) ads, shown as their own line so a
   /// پیش‌پرداخت figure can never be read as a car price.
-  int get installmentCount =>
-      quotes.where((q) => q.toman > 0 && q.kind == PriceKind.installment).length;
+  int get installmentCount => quotes
+      .where((q) => q.toman > 0 && q.kind == PriceKind.installment)
+      .length;
 
   static int _min(List<PriceQuote> qs) =>
       qs.map((q) => q.toman).reduce((a, b) => a < b ? a : b);
@@ -239,16 +255,26 @@ class PriceReport {
   }
 
   factory PriceReport.fromJson(Map<String, dynamic> json) {
-    final raw = (json['quotes'] as List?) ?? const [];
-    final parsed = raw
-        .map((e) => PriceQuote.fromJson(e as Map<String, dynamic>))
-        .where((q) => q.toman > 0)
-        .toList()
-      ..sort((a, b) => a.toman.compareTo(b.toman));
+    final raw = json['quotes'] is List ? json['quotes'] as List : const [];
+    final parsed = <PriceQuote>[];
+    for (final value in raw) {
+      // A single malformed row should not discard every other price in the
+      // feed. This matters when a crawler writes a partial result or a future
+      // feed version adds a field with an unexpected type.
+      if (value is! Map) continue;
+      try {
+        final quote = PriceQuote.fromJson(Map<String, dynamic>.from(value));
+        if (quote.toman > 0) parsed.add(quote);
+      } catch (_) {
+        // Ignore only the bad row; the remaining report is still useful.
+      }
+    }
+    parsed.sort((a, b) => a.toman.compareTo(b.toman));
+    final fetchedAt = json['fetchedAt'];
     return PriceReport(
       quotes: List.unmodifiable(parsed),
-      fetchedAt: DateTime.tryParse((json['fetchedAt'] as String?) ?? ''),
-      isStale: (json['isStale'] as bool?) ?? false,
+      fetchedAt: fetchedAt is String ? DateTime.tryParse(fetchedAt) : null,
+      isStale: json['isStale'] is bool ? json['isStale'] as bool : false,
     );
   }
 }

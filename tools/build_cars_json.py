@@ -100,6 +100,13 @@ BRAND_EN = {
     "ایرانخودرو": "Iran Khodro",
     "گروه بهمن": "Bahman",
     "بهمن": "Bahman",
+    "بایک": "BAIC",
+    "بیسو": "Bisu",
+    "دانگ فنگ": "Dongfeng",
+    "فیات": "Fiat",
+    "گریت وال": "Great Wall",
+    "ریگان": "Rigan",
+    "زوتی": "Zotye",
     "پژو": "Peugeot",
     "هایما": "Haima",
     "فونیکس": "Fownix",
@@ -108,11 +115,21 @@ BRAND_EN = {
     "زامیاد": "Zamyad",
     "تویوتا": "Toyota",
     "کیا": "Kia",
+    "دوو": "Daewoo",
     "هیوندای": "Hyundai",
+    "لیفان": "Lifan",
     "نیسان": "Nissan",
     "مزدا": "Mazda",
     "سوزوکی": "Suzuki",
     "رنو": "Renault",
+    "سانگ یانگ": "SsangYong",
+    "هافی": "Hafei",
+    "بورگوارد": "Borgward",
+    "جیپ": "Jeep",
+    "شورولت": "Chevrolet",
+    "بیوک": "Buick",
+    "کادیلاک": "Cadillac",
+    "کیش خودرو": "Kish Khodro",
     "لوکانو": "Lucano",
     "لاماکو": "Lamaco",
     "لاماری": "Lamari",
@@ -135,13 +152,15 @@ BRAND_EN = {
 # Canonical Latin brand tokens for the Latin-script brand strings.
 LATIN_BRANDS = [
     "Mercedes-Benz", "Great Wall", "Volkswagen", "Mitsubishi", "Hyundai",
+    "Daewoo", "Lifan", "Rigan", "Bisu",
     "Leapmotor", "Bestune", "Chevrolet", "Land Rover", "Hongqi", "Dongfeng",
     "Changan", "Toyota", "Nissan", "Renault", "Peugeot", "Suzuki", "Subaru",
     "Skoda", "Foton", "Geely", "Haval", "Honda", "Jetta", "KMC", "Maxus",
-    "Mazda", "Tank", "Audi", "BMW", "BYD", "GAC", "JAC", "Kia", "MVM",
+    "Mazda", "Tank", "Audi", "BMW", "BYD", "GAC", "JAC", "Jinbei", "Kia", "Kish Khodro", "MVM",
     "SWM", "Xtrim", "BAIC", "Chery", "Dayun", "Fiat", "Manyan", "MG",
     "Opel", "Saipa", "Tigard", "Venucia", "Zotye", "Ares", "BAC", "Lucano",
     "Lamaco", "Lamari", "Iran Khodro", "Bahman", "Zamyad", "Ital", "Volvo",
+    "SsangYong", "Borgward", "Hafei", "Jeep", "Buick", "Cadillac", "Proton",
 ]
 
 
@@ -172,13 +191,13 @@ def canonical_brand(raw: str) -> str:
 # free-form, so we match on folded substrings. `domestic` means the car is/was
 # built or assembled in Iran; `imported` means it reaches the market via import.
 DOMESTIC_MARKERS = [
-    "عرضه داخلی", "تولید و عرضه داخلی", "داخلی",
+    "عرضه داخلی", "تولید و عرضه داخلی", "داخلی", "مونتاژ",
     "مونتاژ و عرضه ایران خودرو", "مونتاژ و عرضه پارس خودرو",
     "عرضه با برند kmc", "عرضه توسط خودروسازان بم",
     "مونتاژ و عرضه با برند kmc",
 ]
 DISCONTINUED_MARKERS = ["تولید متوقف", "متوقف‌شده", "متوقف شده", "تولید محدود"]
-IMPORT_MARKERS = ["واردات", "وارداتی", "مونتاژ"]
+IMPORT_MARKERS = ["واردات", "وارداتی"]
 
 
 def market_type(status_raw: str) -> str:

@@ -131,7 +131,7 @@ class CarScore {
     void bump(List<String> words, int axis, int amount, String reason) {
       var add = 0;
       for (final w in words) {
-        if (text.contains(w)) add = amount;
+        if (_hasKeyword(text, w)) add = amount;
       }
       base[axis] += add;
       if (add > 0) note(axis, reason);
@@ -158,6 +158,25 @@ class CarScore {
         ),
     ];
   }
+
+  static final Map<String, RegExp> _keywords = {};
+
+  static bool _hasKeyword(String text, String word) =>
+      _keywords.putIfAbsent(word, () {
+        final suffix = switch (word) {
+          'اقتصاد' => '(?:ی(?:‌?تر|‌?ترین)?)?',
+          'آفرود' || 'جمع‌وجور' || 'جمع و جور' => '(?:ی)?',
+          'سرنشین' => '(?:ان|انش|‌?ها|‌?های)?',
+          'کوچک' || 'قدرتمند' || 'بهینه' => '(?:‌?تر|‌?ترین)?',
+          _ => '',
+        };
+        return RegExp(
+          r'(^|[^\p{L}\p{M}\p{N}_\u200c\u200d])'
+          '${RegExp.escape(word)}$suffix'
+          r'(?![\p{L}\p{M}\p{N}_\u200c\u200d])',
+          unicode: true,
+        );
+      }).hasMatch(text);
 
   static int _clamp(int v) => v < 10 ? 10 : (v > 95 ? 95 : v);
 }

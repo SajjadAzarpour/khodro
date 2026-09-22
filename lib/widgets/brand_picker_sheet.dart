@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../models/car.dart';
 import '../theme/app_theme.dart';
+import 'motion.dart';
 
 /// Brand browser: a sheet listing every brand with its model count.
 ///
@@ -26,11 +27,16 @@ class BrandPickerSheet extends StatelessWidget {
     required ValueChanged<String?> onSelect,
     String? selected,
   }) {
+    final routeDuration = motionDuration(context, MotionDurations.standard);
     return showModalBottomSheet<void>(
       context: context,
       isScrollControlled: true,
       backgroundColor: Colors.transparent,
       barrierColor: Colors.black.withValues(alpha: 0.6),
+      sheetAnimationStyle: AnimationStyle(
+        duration: routeDuration,
+        reverseDuration: routeDuration,
+      ),
       builder: (_) => BrandPickerSheet(
         repository: repository,
         onSelect: onSelect,
@@ -77,10 +83,7 @@ class BrandPickerSheet extends StatelessWidget {
                         style: AppText.h2.copyWith(fontSize: 18),
                       ),
                     ),
-                    Text(
-                      '${brands.length} برند',
-                      style: AppText.meta,
-                    ),
+                    Text('${brands.length} برند', style: AppText.meta),
                   ],
                 ),
               ),
@@ -141,47 +144,63 @@ class _BrandRow extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return InkWell(
-      onTap: onTap,
-      child: Padding(
-        padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 13),
-        child: Row(
-          children: [
-            Expanded(
-              child: Text(
-                label,
-                style: AppText.chip.copyWith(
-                  fontSize: 14.5,
-                  color: active ? AppColors.accentBorder : AppColors.text,
-                  fontWeight: active ? FontWeight.w700 : FontWeight.w500,
+    return PressableScale(
+      pressedScale: 0.985,
+      child: InkWell(
+        onTap: onTap,
+        child: AnimatedContainer(
+          duration: motionDuration(context, MotionDurations.quick),
+          curve: MotionCurves.standard,
+          decoration: BoxDecoration(
+            color: active
+                ? AppColors.accent.withValues(alpha: 0.12)
+                : Colors.transparent,
+            borderRadius: BorderRadius.circular(12),
+          ),
+          child: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 13),
+            child: Row(
+              children: [
+                Expanded(
+                  child: Text(
+                    label,
+                    style: AppText.chip.copyWith(
+                      fontSize: 14.5,
+                      color: active ? AppColors.accentBorder : AppColors.text,
+                      fontWeight: active ? FontWeight.w700 : FontWeight.w500,
+                    ),
+                  ),
                 ),
-              ),
-            ),
-            Container(
-              padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 3),
-              decoration: BoxDecoration(
-                color: active
-                    ? AppColors.accent
-                    : Colors.white.withValues(alpha: 0.06),
-                borderRadius: BorderRadius.circular(8),
-              ),
-              child: Text(
-                '$count',
-                style: AppText.label.copyWith(
-                  color: active ? Colors.white : AppColors.textFaint,
-                  fontSize: 11,
+                Container(
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 9,
+                    vertical: 3,
+                  ),
+                  decoration: BoxDecoration(
+                    color: active
+                        ? AppColors.accent
+                        : Colors.white.withValues(alpha: 0.06),
+                    borderRadius: BorderRadius.circular(8),
+                  ),
+                  child: Text(
+                    '$count',
+                    style: AppText.label.copyWith(
+                      color: active ? Colors.white : AppColors.textFaint,
+                      fontSize: 11,
+                    ),
+                  ),
                 ),
-              ),
+                if (active) ...[
+                  const SizedBox(width: 10),
+                  const Icon(
+                    Icons.check_rounded,
+                    size: 17,
+                    color: AppColors.accentBorder,
+                  ),
+                ],
+              ],
             ),
-            if (active) ...[
-              const SizedBox(width: 10),
-              const Icon(
-                Icons.check_rounded,
-                size: 17,
-                color: AppColors.accentBorder,
-              ),
-            ],
-          ],
+          ),
         ),
       ),
     );

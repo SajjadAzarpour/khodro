@@ -29,13 +29,19 @@ final Map<String, String> _brandFa = {
   'Brilliance': 'برلیانس',
   'BYD': 'بی‌وای‌دی',
   'Bahman': 'بهمن',
+  'Borgward': 'بورگوارد',
+  'Buick': 'بیوک',
   'Beijing': 'بیجینگ',
   'Bestune': 'بستون',
   'Besturn': 'بستورن',
+  'Bisu': 'بیسو',
   'Changan': 'چانگان',
   'Chery': 'چری',
+  'Chevrolet': 'شورولت',
   'Citroën': 'سیتروئن',
+  'Cadillac': 'کادیلاک',
   'Dayun': 'دایون',
+  'Daewoo': 'دوو',
   'Dongfeng': 'دانگ‌فنگ',
   'Exeed': 'اکسید',
   'Farda': 'فردا',
@@ -48,17 +54,22 @@ final Map<String, String> _brandFa = {
   'Geely': 'جیلی',
   'Great Wall': 'گریت‌وال',
   'Haval': 'هاوال',
+  'Hafei': 'هافی',
   'Honda': 'هوندا',
   'Hongqi': 'هونگچی',
   'Hyundai': 'هیوندای',
   'Isuzu': 'ایسوزو',
   'JAC': 'جک',
   'Jetta': 'جتور',
+  'Jinbei': 'جینبی',
+  'Jeep': 'جیپ',
+  'Kish Khodro': 'کیش‌خودرو',
   'KMC': 'کی‌ام‌سی',
   'Kia': 'کیا',
   'Lamaco': 'لاماک',
   'Lamari': 'لاماری',
   'Leapmotor': 'لیپ‌موتور',
+  'Lifan': 'لیفان',
   'Lucano': 'لوکانو',
   'MG': 'ام‌جی',
   'MVM': 'ام‌وی‌ام',
@@ -69,10 +80,13 @@ final Map<String, String> _brandFa = {
   'Nissan': 'نیسان',
   'Opel': 'اوپل',
   'Peugeot': 'پژو',
+  'Proton': 'پروتون',
   'Renault': 'رنو',
+  'Rigan': 'ریگان',
   'SAIC': 'سایک',
   'SWM': 'اس‌دبلیو‌ام',
   'Saipa': 'سایپا',
+  'SsangYong': 'سانگ‌یانگ',
   'Skoda': 'اشکودا',
   'Škoda': 'اشکودا',
   'Subaru': 'سوبارو',
@@ -108,7 +122,8 @@ String _replaceToken(String text, String latin) {
     // Adjacent Latin letters mean this is part of a bigger word (e.g. "JAC"
     // inside "Jackson") — skip it. Separators like / ; space, or Persian
     // letters are fine.
-    final glued = _tokenBoundary.hasMatch(before) || _tokenBoundary.hasMatch(after);
+    final glued =
+        _tokenBoundary.hasMatch(before) || _tokenBoundary.hasMatch(after);
     out.write(text.substring(i, j));
     out.write(glued ? latin : _brandFa[latin]!);
     i = j + latin.length;
