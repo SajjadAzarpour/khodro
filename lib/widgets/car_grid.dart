@@ -1,17 +1,16 @@
 import 'package:flutter/material.dart';
 
 import '../models/car.dart';
+import '../services/user_prefs.dart';
 import '../theme/app_theme.dart';
+import 'favorite_button.dart';
 import 'motion.dart';
 
 /// Hero tag for one car's photo, shared by the card and the detail sheet so
 /// tapping a card flies the image into the sheet instead of a hard cut.
 String carHeroTag(Car car) => 'car-hero-${car.id}';
 
-/// A single car card: full-bleed photo, dark scrim at the bottom, name over it.
-///
-/// Mirrors the reference design where the imagery carries the layout and the
-/// text is a light overlay rather than a separate block below the image.
+/// A single car card with a full-vehicle showroom image and a separate caption.
 class CarCard extends StatelessWidget {
   const CarCard({super.key, required this.car, required this.onTap});
 
@@ -23,73 +22,308 @@ class CarCard extends StatelessWidget {
     return PressableScale(
       child: Material(
         color: AppColors.card,
-        borderRadius: BorderRadius.circular(18),
+        borderRadius: BorderRadius.circular(20),
+        elevation: 3,
+        shadowColor: Colors.black.withValues(alpha: 0.42),
         clipBehavior: Clip.antiAlias,
         child: InkWell(
           onTap: onTap,
-          child: Stack(
-            fit: StackFit.expand,
-            children: [
-              _CardImage(car: car),
+          child: Ink(
+            decoration: BoxDecoration(
+              color: AppColors.card,
+              borderRadius: BorderRadius.circular(20),
+              border: Border.all(color: Colors.white.withValues(alpha: 0.1)),
+            ),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Expanded(
+                  child: Stack(
+                    fit: StackFit.expand,
+                    children: [
+                      const DecoratedBox(
+                        decoration: BoxDecoration(
+                          gradient: RadialGradient(
+                            center: Alignment(-0.08, -0.28),
+                            radius: 1.24,
+                            colors: [
+                              Color(0xFF3B3E47),
+                              Color(0xFF282A31),
+                              Color(0xFF17181D),
+                            ],
+                            stops: [0, 0.58, 1],
+                          ),
+                        ),
+                      ),
+                      const Positioned.fill(
+                        child: DecoratedBox(
+                          decoration: BoxDecoration(
+                            gradient: RadialGradient(
+                              center: Alignment(0.92, -0.9),
+                              radius: 1.15,
+                              colors: [Color(0x267E2730), Color(0x007E2730)],
+                            ),
+                          ),
+                        ),
+                      ),
+                      Positioned.fill(child: _CardImage(car: car)),
+                      const Positioned.fill(
+                        child: IgnorePointer(
+                          child: DecoratedBox(
+                            decoration: BoxDecoration(
+                              gradient: LinearGradient(
+                                begin: Alignment.topCenter,
+                                end: Alignment.bottomCenter,
+                                stops: [0, 0.58, 1],
+                                colors: [
+                                  Color(0x18000000),
+                                  Colors.transparent,
+                                  Color(0x52000000),
+                                ],
+                              ),
+                            ),
+                          ),
+                        ),
+                      ),
 
-              // Bottom scrim so white text stays legible over bright bodywork.
-              const Positioned.fill(
-                child: DecoratedBox(
-                  decoration: BoxDecoration(
-                    gradient: LinearGradient(
-                      begin: Alignment.topCenter,
-                      end: Alignment.bottomCenter,
-                      stops: [0.35, 0.68, 1.0],
-                      colors: [
-                        Colors.transparent,
-                        Color(0x66000000),
-                        Color(0xD9000000),
-                      ],
-                    ),
+                      // Only shown for non-petrol models, as a quiet signal.
+                      if (car.fuel != Fuel.petrol)
+                        Positioned(
+                          top: 10,
+                          right: 10,
+                          child: _FuelBadge(fuel: car.fuel),
+                        ),
+
+                      // Save-to-shortlist heart, top-left (opposite the fuel
+                      // badge, and the mirror of the sheet's own heart).
+                      Positioned(
+                        top: 9,
+                        left: 9,
+                        child: _CardFavorite(carId: car.id),
+                      ),
+                      Positioned(
+                        right: 10,
+                        bottom: 10,
+                        child: _BodyBadge(label: car.bodyRaw),
+                      ),
+                    ],
                   ),
                 ),
-              ),
-
-              // Fuel badge, top-start. Only shown for non-petrol models so it
-              // stays a meaningful signal instead of decorating every card.
-              if (car.fuel != Fuel.petrol)
-                Positioned(
-                  top: 10,
-                  right: 10,
-                  child: _FuelBadge(fuel: car.fuel),
-                ),
-
-              Positioned(
-                left: 12,
-                right: 12,
-                bottom: 11,
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    Text(
-                      car.name,
-                      style: AppText.cardTitle,
-                      maxLines: 2,
-                      overflow: TextOverflow.ellipsis,
-                    ),
-                    const SizedBox(height: 3),
-                    Text(
-                      car.bodyRaw,
-                      style: AppText.meta.copyWith(
-                        fontSize: 11.5,
-                        color: const Color(0xFFB9B9C2),
-                      ),
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
-                    ),
-                  ],
-                ),
-              ),
-            ],
+                _CardCaption(car: car),
+              ],
+            ),
           ),
         ),
       ),
+    );
+  }
+}
+
+class _CardCaption extends StatelessWidget {
+  const _CardCaption({required this.car});
+
+  final Car car;
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      padding: const EdgeInsetsDirectional.fromSTEB(10, 9, 10, 10),
+      decoration: BoxDecoration(
+        gradient: const LinearGradient(
+          begin: Alignment.topCenter,
+          end: Alignment.bottomCenter,
+          colors: [Color(0xFF1C1C21), Color(0xFF141417)],
+        ),
+        border: Border(
+          top: BorderSide(color: Colors.white.withValues(alpha: 0.09)),
+        ),
+      ),
+      child: Row(
+        children: [
+          Container(
+            width: 3,
+            height: 34,
+            decoration: BoxDecoration(
+              borderRadius: BorderRadius.circular(3),
+              gradient: const LinearGradient(
+                begin: Alignment.topCenter,
+                end: Alignment.bottomCenter,
+                colors: [AppColors.accentBorder, AppColors.accent],
+              ),
+            ),
+          ),
+          const SizedBox(width: 8),
+          Expanded(
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  car.name,
+                  style: AppText.cardTitle.copyWith(
+                    fontSize: 14.5,
+                    height: 1.2,
+                    letterSpacing: -0.15,
+                  ),
+                  maxLines: 2,
+                  overflow: TextOverflow.ellipsis,
+                ),
+                const SizedBox(height: 5),
+                Row(
+                  children: [
+                    Container(
+                      width: 5,
+                      height: 5,
+                      decoration: BoxDecoration(
+                        color: AppColors.accentBorder,
+                        borderRadius: BorderRadius.circular(5),
+                        boxShadow: [
+                          BoxShadow(
+                            color: AppColors.accentBorder.withValues(
+                              alpha: 0.5,
+                            ),
+                            blurRadius: 6,
+                          ),
+                        ],
+                      ),
+                    ),
+                    const SizedBox(width: 5),
+                    Flexible(
+                      child: Text(
+                        car.brandFaName,
+                        style: AppText.meta.copyWith(
+                          fontSize: 10.5,
+                          color: const Color(0xFFCFB7BA),
+                        ),
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                      ),
+                    ),
+                  ],
+                ),
+              ],
+            ),
+          ),
+          const SizedBox(width: 6),
+          Container(
+            width: 30,
+            height: 30,
+            decoration: BoxDecoration(
+              gradient: const LinearGradient(
+                begin: Alignment.topLeft,
+                end: Alignment.bottomRight,
+                colors: [Color(0xFF302126), Color(0xFF21191D)],
+              ),
+              borderRadius: BorderRadius.circular(11),
+              border: Border.all(
+                color: AppColors.accentBorder.withValues(alpha: 0.34),
+              ),
+            ),
+            child: const Icon(
+              Icons.chevron_left_rounded,
+              size: 18,
+              color: Color(0xFFE5C7CB),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _BodyBadge extends StatelessWidget {
+  const _BodyBadge({required this.label});
+
+  final String label;
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      constraints: const BoxConstraints(maxWidth: 112),
+      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 5),
+      decoration: BoxDecoration(
+        color: const Color(0xC90D0D10),
+        borderRadius: BorderRadius.circular(9),
+        border: Border.all(color: Colors.white.withValues(alpha: 0.13)),
+      ),
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          const Icon(
+            Icons.directions_car_filled_outlined,
+            size: 11,
+            color: Color(0xFFE0A8AE),
+          ),
+          const SizedBox(width: 5),
+          Flexible(
+            child: Text(
+              label,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: AppText.label.copyWith(
+                fontSize: 10,
+                color: const Color(0xFFF1EDEF),
+                fontWeight: FontWeight.w600,
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// The heart on the card. Listens to [UserPrefs] so hearts elsewhere (the
+/// detail sheet's own button) stay in sync, and re-syncs on car swap so
+/// recycled grid cards never show a stale heart.
+class _CardFavorite extends StatefulWidget {
+  const _CardFavorite({required this.carId});
+
+  final String carId;
+
+  @override
+  State<_CardFavorite> createState() => _CardFavoriteState();
+}
+
+class _CardFavoriteState extends State<_CardFavorite> {
+  VoidCallback? _listener;
+
+  @override
+  void initState() {
+    super.initState();
+    _attach();
+  }
+
+  void _attach() {
+    _listener ??= () {
+      if (mounted) setState(() {});
+    };
+    UserPrefs.instance.addListener(_listener!);
+  }
+
+  @override
+  void didUpdateWidget(_CardFavorite old) {
+    super.didUpdateWidget(old);
+    if (old.carId != widget.carId) setState(() {});
+  }
+
+  @override
+  void dispose() {
+    if (_listener != null) UserPrefs.instance.removeListener(_listener!);
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    // A true opaque backing so the heart stays legible over bright photos.
+    return Container(
+      padding: const EdgeInsets.all(5),
+      decoration: BoxDecoration(
+        color: Colors.black.withValues(alpha: 0.45),
+        borderRadius: BorderRadius.circular(11),
+        border: Border.all(color: Colors.white.withValues(alpha: 0.16)),
+      ),
+      child: FavoriteButton(carId: widget.carId, compact: true),
     );
   }
 }
@@ -107,10 +341,8 @@ class _CardImage extends StatelessWidget {
         ? _Placeholder(name: car.name, brand: car.brandFaName)
         : Image.asset(
             path,
-            fit: BoxFit.cover,
-            // The photos are square; cover-cropping into tall cards can clip the
-            // roofline, so bias the crop slightly upward toward the car body.
-            alignment: const Alignment(0, -0.1),
+            fit: BoxFit.contain,
+            alignment: Alignment.center,
             filterQuality: FilterQuality.medium,
             errorBuilder: (_, __, ___) =>
                 _Placeholder(name: car.name, brand: car.brandFaName),
@@ -118,8 +350,7 @@ class _CardImage extends StatelessWidget {
 
     return Hero(
       tag: carHeroTag(car),
-      // Keep the crop consistent mid-flight: without this the card's -0.1
-      // alignment would jump to the sheet's default while the hero animates.
+      // Use the same uncropped photo during the Hero flight and at the detail.
       flightShuttleBuilder: (_, __, ___, ____, _____) => photo,
       child: photo,
     );
@@ -474,7 +705,7 @@ class _MasonryLayout {
   /// How many vertical columns the layout was computed for.
   final int columnCount;
 
-  static const List<double> _pattern = [0.78, 1.05, 0.92, 0.74, 1.02, 0.86];
+  static const List<double> _pattern = [0.78, 0.86, 0.74, 0.90, 0.80, 0.84];
 
   factory _MasonryLayout.compute({
     required List<Car> cars,
