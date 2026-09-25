@@ -15,7 +15,7 @@ class KhodroApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'خودرو',
+      title: 'خودرُخ',
       debugShowCheckedModeBanner: false,
       theme: buildAppTheme(),
       builder: (context, child) {
@@ -121,7 +121,7 @@ class _BootPulseState extends State<_BootPulse>
               ? const AlwaysStoppedAnimation<double>(1)
               : Tween<double>(begin: 0.35, end: 1).animate(_pulse),
           child: const Text(
-            'خودرو',
+            'خودرُخ',
             style: TextStyle(
               fontFamily: AppText.family,
               fontSize: 26,

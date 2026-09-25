@@ -3,4 +3,5 @@
     <!-- Matches AppColors.background so the launch window does not
          flash a different colour before Flutter renders. -->
     <color name="khodro_background">#FF0B0B0D</color>
+    <color name="ic_launcher_background">#FF181818</color>
 </resources>
