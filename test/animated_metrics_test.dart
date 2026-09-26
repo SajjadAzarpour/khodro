@@ -33,6 +33,18 @@ Car _car() => Car.fromJson({
 });
 
 void main() {
+  TestWidgetsFlutterBinding.ensureInitialized();
+
+  setUp(() {
+    // The price section reads the bundled snapshot feed through rootBundle
+    // before the live crawl; in the test zone no engine answers the assets
+    // channel, so that future would hang forever and pumpAndSettle would
+    // time out. Fail asset loads fast instead — this test drives the live
+    // path through the fake crawler, exactly like the other price tests.
+    TestWidgetsFlutterBinding.instance.defaultBinaryMessenger
+        .setMockMessageHandler('flutter/assets', (message) async => null);
+  });
+
   testWidgets('price headline and quote use animated numbers', (tester) async {
     const quote = PriceQuote(
       sourceName: 'منبع آزمایشی',

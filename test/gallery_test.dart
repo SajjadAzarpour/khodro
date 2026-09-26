@@ -81,8 +81,8 @@ void main() {
                 carId: 'test-car',
                 initialIndex: 0,
                 shots: [
-                  GalleryShot(asset: 'assets/images/cars/Peugeot_405.jpg'),
-                  GalleryShot(asset: 'assets/images/cars/Peugeot_206.jpg'),
+                  GalleryShot(asset: 'assets/images/cars_webp/Peugeot_405.webp'),
+                  GalleryShot(asset: 'assets/images/cars_webp/Peugeot_206.webp'),
                 ],
               ),
             ),
@@ -110,8 +110,8 @@ void main() {
           carId: 'test-car',
           initialIndex: 0,
           shots: [
-            GalleryShot(asset: 'assets/images/cars/Peugeot_405.jpg'),
-            GalleryShot(asset: 'assets/images/cars/Peugeot_206.jpg'),
+            GalleryShot(asset: 'assets/images/cars_webp/Peugeot_405.webp'),
+            GalleryShot(asset: 'assets/images/cars_webp/Peugeot_206.webp'),
           ],
         ),
       ),

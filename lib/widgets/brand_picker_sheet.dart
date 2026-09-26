@@ -6,9 +6,8 @@ import 'motion.dart';
 
 /// Brand browser: a sheet listing every brand with its model count.
 ///
-/// With 58 brands in the catalog, the five body/fuel chips cannot cover
-/// browsing by manufacturer, so this is a separate entry point from the
-/// header rather than another chip.
+/// With dozens of brands and an expanding set of body/fuel chips, browsing by
+/// manufacturer stays in a separate entry point from the header.
 class BrandPickerSheet extends StatelessWidget {
   const BrandPickerSheet({
     super.key,

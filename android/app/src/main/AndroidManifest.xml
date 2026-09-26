@@ -29,6 +29,12 @@
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
         </activity>
+        <!-- Trampoline that hosts one Bazaar purchase flow at a time; launched
+             only from inside the app (see BazaarBilling.kt). -->
+        <activity
+            android:name=".BazaarPaymentActivity"
+            android:exported="false"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen"/>
         <!-- Don't delete the meta-data below.
              This is used by the Flutter tool to generate GeneratedPluginRegistrant.java -->
         <meta-data
@@ -45,5 +51,9 @@
             <action android:name="android.intent.action.PROCESS_TEXT"/>
             <data android:mimeType="text/plain"/>
         </intent>
+        <!-- In-app billing talks to Cafe Bazaar directly; without this Android
+             11+ package-visibility entry its presence check and service bind
+             fail as if Bazaar were not installed. -->
+        <package android:name="com.farsitel.bazaar"/>
     </queries>
 </manifest>

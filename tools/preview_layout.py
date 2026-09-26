@@ -53,7 +53,7 @@ SPACING = 11.0
 CHIPS = ["جدیدترین‌ها", "برقی", "شاسی‌بلند", "سدان", "کراس‌اوور"]
 
 # Same repeating height rhythm as CarMasonryGrid._aspectFor.
-ASPECTS = [0.78, 1.05, 0.92, 0.74, 1.02, 0.86]
+ASPECTS = [0.78, 0.86, 0.74, 0.90, 0.80, 0.84]
 
 
 def fa(text: str) -> str:
@@ -221,41 +221,74 @@ def render(cars, out_path, title="همه خودروها", subtitle="197 مدل �
             box = [col_x, cy, col_x + col_w, cy + ch]
             if box[3] > H * S:
                 continue
-            card = Image.new("RGB", (int(col_w), int(ch)), CARD)
+            card_w, card_h = int(col_w), int(ch)
+            card = Image.new("RGB", (card_w, card_h), CARD)
+            cd = ImageDraw.Draw(card, "RGBA")
+            name_lines = wrap(cd, car["name"], name_font, card_w - sc(48))[:2]
+            caption_h = int(sc(51 + 17 * max(0, len(name_lines) - 1)))
+            stage_h = max(1, card_h - caption_h)
+
+            # Subtle showroom gradient behind the contained square artwork.
+            top_color, bottom_color = (52, 55, 64), (25, 26, 32)
+            for row in range(stage_h):
+                t = row / max(1, stage_h - 1)
+                color = tuple(round(a + (b - a) * t) for a, b in zip(top_color, bottom_color))
+                cd.line([(0, row), (card_w, row)], fill=color + (255,))
+
             src = IMAGES / f"{car['id']}.jpg"
             if src.is_file():
                 with Image.open(src) as im:
                     im = im.convert("RGB")
-                    # cover-crop
-                    tw_, th_ = card.size
-                    sr, tr = im.width / im.height, tw_ / th_
-                    if sr > tr:
-                        nw = int(im.height * tr)
-                        im = im.crop(((im.width - nw) // 2, 0, (im.width - nw) // 2 + nw, im.height))
-                    else:
-                        nh = int(im.width / tr)
-                        top = int((im.height - nh) * 0.4)
-                        im = im.crop((0, top, im.width, top + nh))
-                    card = im.resize((tw_, th_), Image.LANCZOS)
-            else:
-                tw_, th_ = card.size
+                    # Preserve the full vehicle: center the whole square photo
+                    # inside the wider showroom stage instead of cover-cropping.
+                    im.thumbnail((card_w, stage_h), Image.LANCZOS)
+                    card.paste(im, ((card_w - im.width) // 2, (stage_h - im.height) // 2))
 
             cd = ImageDraw.Draw(card, "RGBA")
-            # Bottom scrim (mirrors the card gradient).
-            for row in range(int(th_ * 0.34), th_):
-                t = (row - th_ * 0.34) / (th_ * 0.66)
-                a = int(255 * min(1.0, t * 1.35))
-                cd.line([(0, row), (tw_, row)], fill=(0, 0, 0, a))
+            cd.rectangle([0, stage_h, card_w, card_h], fill=CARD + (255,))
+            cd.line(
+                [(0, stage_h), (card_w, stage_h)],
+                fill=(56, 56, 64, 255),
+                width=max(1, int(sc(1))),
+            )
 
-            # Name + body class, drawn onto the card surface itself (not the
-            # canvas) so they stay anchored to this card regardless of where
-            # it lands in the masonry column.
-            lines = wrap(cd, car["name"], name_font, tw_ - sc(24))[:2]
-            ty = th_ - sc(11) - sc(16) * len(lines) - sc(15)
-            for ln in lines:
-                text_rtl(cd, (tw_ - sc(12), ty), ln, name_font, (255, 255, 255, 255))
-                ty += sc(16)
-            text_rtl(cd, (tw_ - sc(12), ty), car["bodyRaw"], meta_font, (185, 185, 194, 255))
+            # Caption is a separate editorial footer, not text over the car.
+            ty = stage_h + sc(8)
+            for line in name_lines:
+                text_rtl(cd, (card_w - sc(11), ty), line, name_font, TEXT + (255,))
+                ty += sc(16.8)
+            meta = f"{car.get('brandRaw', car['brand'])} · {car['bodyRaw']}"
+            max_meta_w = card_w - sc(46)
+            while meta and text_len(cd, meta, meta_font) > max_meta_w:
+                meta = meta[:-1]
+            if meta != f"{car.get('brandRaw', car['brand'])} · {car['bodyRaw']}":
+                meta = meta.rstrip() + "…"
+            text_rtl(
+                cd,
+                (card_w - sc(11), card_h - sc(10)),
+                meta,
+                meta_font,
+                ACCENT_BORDER + (255,),
+                anchor="rs",
+            )
+
+            # Directional affordance at the logical leading edge (left in RTL).
+            cx, cy, cr = sc(23), card_h - sc(24), sc(14)
+            cd.rounded_rectangle(
+                [int(cx - cr), int(cy - cr), int(cx + cr), int(cy + cr)],
+                radius=int(sc(10)),
+                fill=CHIP + (255,),
+            )
+            cd.line(
+                [(int(cx - sc(3)), int(cy)), (int(cx + sc(2)), int(cy - sc(5)))],
+                fill=ACCENT_BORDER + (255,),
+                width=max(1, int(sc(1.6))),
+            )
+            cd.line(
+                [(int(cx - sc(3)), int(cy)), (int(cx + sc(2)), int(cy + sc(5)))],
+                fill=ACCENT_BORDER + (255,),
+                width=max(1, int(sc(1.6))),
+            )
 
             # Fuel badge for non-petrol.
             if car["fuel"] != "petrol":
@@ -263,7 +296,7 @@ def render(cars, out_path, title="همه خودروها", subtitle="197 مدل �
                 col_b = (52, 199, 89) if car["fuel"] == "electric" else (48, 176, 199)
                 bf = font("Bold", sc(9.5))
                 bw = text_len(cd, lbl, bf) + sc(14)
-                bx0, by0 = tw_ - sc(10) - bw, sc(10)
+                bx0, by0 = card_w - sc(10) - bw, sc(10)
                 bh = sc(20)
                 cd.rounded_rectangle(
                     [int(bx0), int(by0), int(bx0 + bw), int(by0 + bh)], radius=int(sc(9)),
@@ -274,10 +307,11 @@ def render(cars, out_path, title="همه خودروها", subtitle="197 مدل �
             mask = Image.new("L", card.size, 0)
             ImageDraw.Draw(mask).rounded_rectangle(
                 [0, 0, card.size[0] - 1, card.size[1] - 1],
-                radius=int(sc(18)),
+                radius=int(sc(20)),
                 fill=255,
             )
             img.paste(card, (int(col_x), int(cy)), mask)
+            rounded_rect(d, box, sc(20), outline=(56, 56, 64), width=max(1, int(sc(1))))
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
     img.save(out_path, "JPEG", quality=92)
@@ -287,16 +321,20 @@ def render(cars, out_path, title="همه خودروها", subtitle="197 مدل �
 def main() -> int:
     cars = json.loads(DATA.read_text(encoding="utf-8"))
     by_name = sorted(cars, key=lambda c: c["name"])
+    output_dir = Path(sys.argv[1]) if len(sys.argv) > 1 else OUT
+    if not output_dir.is_absolute():
+        output_dir = ROOT / output_dir
+    output_dir = output_dir.resolve()
 
-    OUT.mkdir(parents=True, exist_ok=True)
-    render(by_name, OUT / "home.jpg")
+    output_dir.mkdir(parents=True, exist_ok=True)
+    render(by_name, output_dir / "home.jpg")
 
     electric = [c for c in by_name if c["fuel"] == "electric"]
-    render(electric, OUT / "home_electric.jpg", title="برقی",
+    render(electric, output_dir / "home_electric.jpg", title="برقی",
            subtitle=f"{len(electric)} خودرو از {len(cars)} مدل", selected_chip=1)
 
     suv = [c for c in by_name if c["body"] == "suv"]
-    render(suv, OUT / "home_suv.jpg", title="شاسی‌بلند",
+    render(suv, output_dir / "home_suv.jpg", title="شاسی‌بلند",
            subtitle=f"{len(suv)} خودرو از {len(cars)} مدل", selected_chip=2)
     return 0
 

@@ -81,6 +81,9 @@ class _ChipRow extends StatelessWidget {
         final filter = CatalogFilter.values[index - 1];
         return _Chip(
           label: filter.label,
+          icon: filter == CatalogFilter.favorites
+              ? Icons.favorite_rounded
+              : null,
           selected: controller.filter == filter,
           onTap: () => controller.selectFilter(filter),
         );
@@ -94,11 +97,15 @@ class _Chip extends StatelessWidget {
     required this.label,
     required this.selected,
     required this.onTap,
+    this.icon,
   });
 
   final String label;
   final bool selected;
   final VoidCallback onTap;
+
+  /// Optional leading icon; only the saved-shortlist chip carries one.
+  final IconData? icon;
 
   @override
   Widget build(BuildContext context) {
@@ -123,12 +130,27 @@ class _Chip extends StatelessWidget {
                 width: 1.2,
               ),
             ),
-            child: Text(
-              label,
-              style: AppText.chip.copyWith(
-                color: selected ? Colors.white : AppColors.textMuted,
-                fontWeight: selected ? FontWeight.w700 : FontWeight.w600,
-              ),
+            child: Row(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                if (icon != null) ...[
+                  Icon(
+                    icon,
+                    size: 13,
+                    color: selected
+                        ? Colors.white
+                        : AppColors.accentBorder,
+                  ),
+                  const SizedBox(width: 5),
+                ],
+                Text(
+                  label,
+                  style: AppText.chip.copyWith(
+                    color: selected ? Colors.white : AppColors.textMuted,
+                    fontWeight: selected ? FontWeight.w700 : FontWeight.w600,
+                  ),
+                ),
+              ],
             ),
           ),
         ),

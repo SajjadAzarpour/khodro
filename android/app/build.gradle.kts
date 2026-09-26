@@ -57,6 +57,9 @@ android {
     }
 
     buildTypes {
+        debug {
+            applicationIdSuffix = ".preview"
+        }
         release {
             val propsFile = File(rootProject.projectDir.parentFile, "khodro-key.properties")
             signingConfig = if (propsFile.exists()) {
@@ -70,6 +73,23 @@ android {
 
 flutter {
     source = "../.."
+}
+
+// Cafe Bazaar in-app billing (the premium subscription) over Poolakey, the
+// official Bazaar SDK. The artifact is vendored in local-maven-repo/ so this
+// offline build environment resolves it; JitPack is the fallback for hosts
+// that do not carry the mirror.
+repositories {
+    maven { url = uri("https://jitpack.io") }
+}
+
+dependencies {
+    implementation("com.github.cafebazaar.Poolakey:poolakey:2.0.0")
+    // Pinned to a version the local mirror serves: Poolakey's POM asks for
+    // androidx.fragment 1.4.0, whose own androidx.activity 1.4.0 request is
+    // NOT in the mirror, and dl.google.com cannot be reached here. Declaring
+    // the higher version wins Gradle's conflict resolution outright.
+    implementation("androidx.activity:activity:1.9.2")
 }
 
 

@@ -236,6 +236,15 @@ void main() {
       expect(c.isFiltered, isFalse);
     });
 
+    test('the saved shortcut leads the chips, sedan the body chips', () {
+      // The saved-shortlist chip leads so a returning user never scrolls for
+      // it; the sedan chip still leads the body categories.
+      expect(CatalogFilter.values.first, CatalogFilter.favorites);
+      expect(CatalogFilter.favorites.label, 'ذخیره‌شده‌ها');
+      expect(CatalogFilter.values[1], CatalogFilter.sedan);
+      expect(CatalogFilter.sedan.label, 'سدان');
+    });
+
     test('defaults to market-popularity order', () {
       final c = build();
 
@@ -369,14 +378,62 @@ void main() {
     );
   });
 
-  test('bundled Iranian catalog starts with the highest-volume family', () async {
-    final repo = await CarRepository.load();
-    final controller = CatalogController(repo)..selectOrigin(CarOrigin.iranian);
+  test(
+    'bundled Iranian catalog starts with the highest-volume family',
+    () async {
+      final repo = await CarRepository.load();
+      final controller = CatalogController(repo)
+        ..selectOrigin(CarOrigin.iranian);
 
-    expect(controller.sort, CatalogSort.popularity);
-    expect(controller.visible, isNotEmpty);
-    expect(controller.visible.first.id, 'Saipa_Pride_131');
-  });
+      expect(controller.sort, CatalogSort.popularity);
+      expect(controller.visible, isNotEmpty);
+      expect(controller.visible.first.id, 'Saipa_Pride_131');
+    },
+  );
+
+  test(
+    'every category filter returns only matching real catalog records',
+    () async {
+      final repository = await CarRepository.load();
+
+      for (final filter in CatalogFilter.values) {
+        if (filter == CatalogFilter.favorites) {
+          // Favorites is per-user state, not catalog data: with a fresh
+          // session nothing is saved, so an empty view is the correct result.
+          // Covered in user_features_test.dart.
+          continue;
+        }
+        final controller = CatalogController(repository)..selectFilter(filter);
+        expect(
+          controller.visible,
+          isNotEmpty,
+          reason: '${filter.name} should have catalog entries',
+        );
+
+        for (final car in controller.visible) {
+          final matches = switch (filter) {
+            CatalogFilter.sedan => car.body == BodyType.sedan,
+            CatalogFilter.crossover => car.body == BodyType.crossover,
+            CatalogFilter.suv => car.body == BodyType.suv,
+            CatalogFilter.hatchback => car.body == BodyType.hatchback,
+            CatalogFilter.pickup => car.body == BodyType.pickup,
+            CatalogFilter.van => car.body == BodyType.van,
+            CatalogFilter.other => car.body == BodyType.other,
+            CatalogFilter.electric => car.fuel == Fuel.electric,
+            CatalogFilter.hybrid => car.fuel == Fuel.hybrid,
+            CatalogFilter.petrol => car.fuel == Fuel.petrol,
+            CatalogFilter.newest =>
+              car.statusRaw.contains('جدید') ||
+                  car.statusRaw.contains('در حال عرضه'),
+            // Unreachable: favorites is skipped above (user state, not
+            // catalog data) but the switch expression must still exhaust.
+            CatalogFilter.favorites => true,
+          };
+          expect(matches, isTrue, reason: '${car.id} in ${filter.name}');
+        }
+      }
+    },
+  );
 
   test('rootBundle serves cars.json', () async {
     final raw = await rootBundle.loadString('assets/data/cars.json');

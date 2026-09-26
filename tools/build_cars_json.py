@@ -155,7 +155,7 @@ LATIN_BRANDS = [
     "Daewoo", "Lifan", "Rigan", "Bisu",
     "Leapmotor", "Bestune", "Chevrolet", "Land Rover", "Hongqi", "Dongfeng",
     "Changan", "Toyota", "Nissan", "Renault", "Peugeot", "Suzuki", "Subaru",
-    "Skoda", "Foton", "Geely", "Haval", "Honda", "Jetta", "KMC", "Maxus",
+    "Skoda", "Foton", "Geely", "Haval", "Honda", "Jetta", "KMC", "Lada", "Maxus",
     "Mazda", "Tank", "Audi", "BMW", "BYD", "GAC", "JAC", "Jinbei", "Kia", "Kish Khodro", "MVM",
     "SWM", "Xtrim", "BAIC", "Chery", "Dayun", "Fiat", "Manyan", "MG",
     "Opel", "Saipa", "Tigard", "Venucia", "Zotye", "Ares", "BAC", "Lucano",

@@ -123,7 +123,7 @@ void main() {
         final record = records[id];
         expect(record, isNotNull, reason: 'missing catalog record: $id');
         final image = record!['image'] as String?;
-        expect(image, 'assets/images/cars/$id.jpg');
+        expect(image, 'assets/images/cars_webp/$id.webp');
         await rootBundle.load(image!);
       }
     },

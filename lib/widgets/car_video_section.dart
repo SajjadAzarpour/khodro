@@ -70,37 +70,40 @@ class _CarVideoSectionState extends State<CarVideoSection> {
     return EntranceFadeSlide(
       duration: MotionDurations.standard,
       slide: 0.035,
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Row(
-            children: [
-              Container(
-                width: 3,
-                height: 14,
-                decoration: BoxDecoration(
-                  color: AppColors.accentBorder,
-                  borderRadius: BorderRadius.circular(2),
+      child: Padding(
+        padding: const EdgeInsets.only(top: 22),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Row(
+              children: [
+                Container(
+                  width: 3,
+                  height: 14,
+                  decoration: BoxDecoration(
+                    color: AppColors.accentBorder,
+                    borderRadius: BorderRadius.circular(2),
+                  ),
                 ),
-              ),
-              const SizedBox(width: 8),
-              Text('ویدیوها', style: AppText.h2.copyWith(fontSize: 15)),
-              const SizedBox(width: 7),
-              Text(
-                'آپارات',
-                style: AppText.label.copyWith(
-                  fontSize: 11,
-                  color: AppColors.textFaint,
+                const SizedBox(width: 8),
+                Text('ویدیوها', style: AppText.h2.copyWith(fontSize: 15)),
+                const SizedBox(width: 7),
+                Text(
+                  'آپارات',
+                  style: AppText.label.copyWith(
+                    fontSize: 11,
+                    color: AppColors.textFaint,
+                  ),
                 ),
-              ),
+              ],
+            ),
+            const SizedBox(height: 10),
+            for (var i = 0; i < clips.length; i++) ...[
+              if (i > 0) const SizedBox(height: 9),
+              _VideoTile(clip: clips[i]),
             ],
-          ),
-          const SizedBox(height: 10),
-          for (var i = 0; i < clips.length; i++) ...[
-            if (i > 0) const SizedBox(height: 9),
-            _VideoTile(clip: clips[i]),
           ],
-        ],
+        ),
       ),
     );
   }

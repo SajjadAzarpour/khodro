@@ -30,6 +30,11 @@ void main() {
   testWidgets('detail sheet leads with the buy decision blocks', (
     tester,
   ) async {
+    tester.view.physicalSize = const Size(360, 800);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.resetPhysicalSize);
+    addTearDown(tester.view.resetDevicePixelRatio);
+
     await tester.pumpWidget(
       MaterialApp(
         home: Scaffold(body: CarDetailSheet(car: car)),
@@ -46,6 +51,10 @@ void main() {
     // near the top, while the spec table sits far below the fold.
     final summary = find.text('جمع‌بندی خرید');
     final suits = find.text('مناسب چه کسی است؟');
+    expect(find.text(car.name), findsOneWidget);
+    expect(find.text(car.brandRawFaName), findsOneWidget);
+    expect(find.text(car.market.label), findsOneWidget);
+    expect(find.text(car.fuel.label), findsOneWidget);
     expect(summary, findsOneWidget);
     expect(find.text('مشخصات'), findsNothing);
     // Summary above the suits block in the on-screen order.

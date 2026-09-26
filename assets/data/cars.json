@@ -15,7 +15,7 @@
       "https://hoseinikhodro.com/cars/",
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/BAC_X3_Pro.jpg"
+    "image": "assets/images/cars_webp/BAC_X3_Pro.webp"
   },
   {
     "id": "GAC_Emkoo",
@@ -32,7 +32,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/GAC_Emkoo.jpg"
+    "image": "assets/images/cars_webp/GAC_Emkoo.webp"
   },
   {
     "id": "GAC_Empow",
@@ -49,7 +49,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/GAC_Empow.jpg"
+    "image": "assets/images/cars_webp/GAC_Empow.webp"
   },
   {
     "id": "GAC_Empow_Hybrid",
@@ -66,7 +66,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/GAC_Empow_Hybrid.jpg"
+    "image": "assets/images/cars_webp/GAC_Empow_Hybrid.webp"
   },
   {
     "id": "GAC_GS3",
@@ -83,7 +83,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/GAC_GS3.jpg"
+    "image": "assets/images/cars_webp/GAC_GS3.webp"
   },
   {
     "id": "KMC_T6",
@@ -100,7 +100,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/KMC_T6.jpg"
+    "image": "assets/images/cars_webp/KMC_T6.webp"
   },
   {
     "id": "SWM_G01",
@@ -117,7 +117,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/SWM_G01.jpg"
+    "image": "assets/images/cars_webp/SWM_G01.webp"
   },
   {
     "id": "SWM_G05",
@@ -134,7 +134,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/SWM_G05.jpg"
+    "image": "assets/images/cars_webp/SWM_G05.webp"
   },
   {
     "id": "Audi_A3",
@@ -151,7 +151,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Audi_A3.jpg"
+    "image": "assets/images/cars_webp/Audi_A3.webp"
   },
   {
     "id": "Audi_A4",
@@ -168,7 +168,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Audi_A4.jpg"
+    "image": "assets/images/cars_webp/Audi_A4.webp"
   },
   {
     "id": "Audi_Q3",
@@ -185,7 +185,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Audi_Q3.jpg"
+    "image": "assets/images/cars_webp/Audi_Q3.webp"
   },
   {
     "id": "Audi_Q5",
@@ -202,7 +202,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Audi_Q5.jpg"
+    "image": "assets/images/cars_webp/Audi_Q5.webp"
   },
   {
     "id": "Audi_Q5_e_tron",
@@ -219,7 +219,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Audi_Q5_e_tron.jpg"
+    "image": "assets/images/cars_webp/Audi_Q5_e_tron.webp"
   },
   {
     "id": "Audi_Q7",
@@ -236,7 +236,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Audi_Q7.jpg"
+    "image": "assets/images/cars_webp/Audi_Q7.webp"
   },
   {
     "id": "Ares_HM5",
@@ -253,7 +253,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Ares_HM5.jpg"
+    "image": "assets/images/cars_webp/Ares_HM5.webp"
   },
   {
     "id": "Skoda_Octavia",
@@ -270,7 +270,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Skoda_Octavia.jpg"
+    "image": "assets/images/cars_webp/Skoda_Octavia.webp"
   },
   {
     "id": "Skoda_Superb",
@@ -287,7 +287,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Skoda_Superb.jpg"
+    "image": "assets/images/cars_webp/Skoda_Superb.webp"
   },
   {
     "id": "Skoda_Karoq",
@@ -304,7 +304,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Skoda_Karoq.jpg"
+    "image": "assets/images/cars_webp/Skoda_Karoq.webp"
   },
   {
     "id": "MG_GT",
@@ -321,7 +321,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/MG_GT.jpg"
+    "image": "assets/images/cars_webp/MG_GT.webp"
   },
   {
     "id": "MG_ZS",
@@ -338,7 +338,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/MG_ZS.jpg"
+    "image": "assets/images/cars_webp/MG_ZS.webp"
   },
   {
     "id": "MG_5",
@@ -355,7 +355,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/MG_5.jpg"
+    "image": "assets/images/cars_webp/MG_5.webp"
   },
   {
     "id": "MVM_X22",
@@ -372,7 +372,7 @@
     "sources": [
       "https://car.ir/m171-mvm-x22"
     ],
-    "image": "assets/images/cars/MVM_X22.jpg"
+    "image": "assets/images/cars_webp/MVM_X22.webp"
   },
   {
     "id": "MVM_X22_Pro",
@@ -390,7 +390,7 @@
       "https://iranev.net/importer/mvm/",
       "https://car.ir/prices/mvm"
     ],
-    "image": "assets/images/cars/MVM_X22_Pro.jpg"
+    "image": "assets/images/cars_webp/MVM_X22_Pro.webp"
   },
   {
     "id": "MVM_X33",
@@ -407,7 +407,7 @@
     "sources": [
       "https://digimachinemag.com/review-of-mvm-x33-cross-and-a-look-at-the-generations-of-this-car-produced-in-the-country/"
     ],
-    "image": "assets/images/cars/MVM_X33.jpg"
+    "image": "assets/images/cars_webp/MVM_X33.webp"
   },
   {
     "id": "MVM_X33_Cross",
@@ -425,7 +425,7 @@
       "https://iranev.net/importer/mvm/",
       "https://car.ir/prices/mvm"
     ],
-    "image": "assets/images/cars/MVM_X33_Cross.jpg"
+    "image": "assets/images/cars_webp/MVM_X33_Cross.webp"
   },
   {
     "id": "MVM_X33S",
@@ -442,7 +442,7 @@
     "sources": [
       "https://digimachinemag.com/review-of-mvm-x33-cross-and-a-look-at-the-generations-of-this-car-produced-in-the-country/"
     ],
-    "image": "assets/images/cars/MVM_X33S.jpg"
+    "image": "assets/images/cars_webp/MVM_X33S.webp"
   },
   {
     "id": "MVM_X55",
@@ -460,7 +460,7 @@
       "https://car.ir/766-mvm-x55-excellent-sport",
       "https://car.ir/807-mvm-x55-pro"
     ],
-    "image": "assets/images/cars/MVM_X55.jpg"
+    "image": "assets/images/cars_webp/MVM_X55.webp"
   },
   {
     "id": "MVM_X55_Pro",
@@ -478,7 +478,7 @@
       "https://iranev.net/importer/mvm/",
       "https://car.ir/prices/mvm"
     ],
-    "image": "assets/images/cars/MVM_X55_Pro.jpg"
+    "image": "assets/images/cars_webp/MVM_X55_Pro.webp"
   },
   {
     "id": "MVM_X77",
@@ -495,7 +495,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/MVM_X77.jpg"
+    "image": "assets/images/cars_webp/MVM_X77.webp"
   },
   {
     "id": "MVM_110",
@@ -512,7 +512,7 @@
     "sources": [
       "https://car.ir/prices/mvm"
     ],
-    "image": "assets/images/cars/MVM_110.jpg"
+    "image": "assets/images/cars_webp/MVM_110.webp"
   },
   {
     "id": "MVM_315",
@@ -529,7 +529,7 @@
     "sources": [
       "https://car.ir/prices/mvm"
     ],
-    "image": "assets/images/cars/MVM_315.jpg"
+    "image": "assets/images/cars_webp/MVM_315.webp"
   },
   {
     "id": "MVM_530",
@@ -546,7 +546,7 @@
     "sources": [
       "https://car.ir/prices/mvm"
     ],
-    "image": "assets/images/cars/MVM_530.jpg"
+    "image": "assets/images/cars_webp/MVM_530.webp"
   },
   {
     "id": "MVM_550",
@@ -563,7 +563,7 @@
     "sources": [
       "https://car.ir/prices/mvm"
     ],
-    "image": "assets/images/cars/MVM_550.jpg"
+    "image": "assets/images/cars_webp/MVM_550.webp"
   },
   {
     "id": "Opel_Mokka",
@@ -580,7 +580,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Opel_Mokka.jpg"
+    "image": "assets/images/cars_webp/Opel_Mokka.webp"
   },
   {
     "id": "Opel_Corsa",
@@ -597,7 +597,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Opel_Corsa.jpg"
+    "image": "assets/images/cars_webp/Opel_Corsa.webp"
   },
   {
     "id": "Opel_Grandland",
@@ -614,7 +614,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Opel_Grandland.jpg"
+    "image": "assets/images/cars_webp/Opel_Grandland.webp"
   },
   {
     "id": "Xtrim_LX",
@@ -632,7 +632,7 @@
       "https://car.ir/prices/m470-xtrim-tx",
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Xtrim_LX.jpg"
+    "image": "assets/images/cars_webp/Xtrim_LX.webp"
   },
   {
     "id": "Xtrim_TXL",
@@ -649,7 +649,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Xtrim_TXL.jpg"
+    "image": "assets/images/cars_webp/Xtrim_TXL.webp"
   },
   {
     "id": "Xtrim_VX",
@@ -666,7 +666,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Xtrim_VX.jpg"
+    "image": "assets/images/cars_webp/Xtrim_VX.webp"
   },
   {
     "id": "Iran_Khodro_K112",
@@ -683,7 +683,7 @@
     "sources": [
       "https://car.ir/iran-khodro"
     ],
-    "image": "assets/images/cars/Iran_Khodro_K112.jpg"
+    "image": "assets/images/cars_webp/Iran_Khodro_K112.webp"
   },
   {
     "id": "Iran_Khodro_Arisan",
@@ -701,7 +701,7 @@
       "https://saadatrent.com/mag/iran/iranian-cars/",
       "https://car.ir/prices/iran-khodro"
     ],
-    "image": "assets/images/cars/Iran_Khodro_Arisan.jpg"
+    "image": "assets/images/cars_webp/Iran_Khodro_Arisan.webp"
   },
   {
     "id": "Iran_Khodro_Arisan_2",
@@ -719,7 +719,7 @@
       "https://saadatrent.com/mag/iran/iranian-cars/",
       "https://car.ir/prices/iran-khodro"
     ],
-    "image": "assets/images/cars/Iran_Khodro_Arisan_2.jpg"
+    "image": "assets/images/cars_webp/Iran_Khodro_Arisan_2.webp"
   },
   {
     "id": "Iran_Khodro_Tara",
@@ -737,7 +737,7 @@
       "https://saadatrent.com/mag/iran/iranian-cars/",
       "https://car.ir/prices/iran-khodro"
     ],
-    "image": "assets/images/cars/Iran_Khodro_Tara.jpg"
+    "image": "assets/images/cars_webp/Iran_Khodro_Tara.webp"
   },
   {
     "id": "Iran_Khodro_Dena",
@@ -755,7 +755,7 @@
       "https://saadatrent.com/mag/iran/iranian-cars/",
       "https://car.ir/prices/iran-khodro"
     ],
-    "image": "assets/images/cars/Iran_Khodro_Dena.jpg"
+    "image": "assets/images/cars_webp/Iran_Khodro_Dena.webp"
   },
   {
     "id": "Iran_Khodro_Dena_Plus",
@@ -773,7 +773,7 @@
       "https://saadatrent.com/mag/iran/iranian-cars/",
       "https://car.ir/prices/iran-khodro"
     ],
-    "image": "assets/images/cars/Iran_Khodro_Dena_Plus.jpg"
+    "image": "assets/images/cars_webp/Iran_Khodro_Dena_Plus.webp"
   },
   {
     "id": "Iran_Khodro_Runna",
@@ -791,7 +791,7 @@
       "https://saadatrent.com/mag/iran/iranian-cars/",
       "https://car.ir/prices/iran-khodro"
     ],
-    "image": "assets/images/cars/Iran_Khodro_Runna.jpg"
+    "image": "assets/images/cars_webp/Iran_Khodro_Runna.webp"
   },
   {
     "id": "Iran_Khodro_Runna_Plus",
@@ -809,7 +809,7 @@
       "https://saadatrent.com/mag/iran/iranian-cars/",
       "https://car.ir/prices/iran-khodro"
     ],
-    "image": "assets/images/cars/Iran_Khodro_Runna_Plus.jpg"
+    "image": "assets/images/cars_webp/Iran_Khodro_Runna_Plus.webp"
   },
   {
     "id": "Iran_Khodro_Reera",
@@ -827,7 +827,7 @@
       "https://saadatrent.com/mag/iran/iranian-cars/",
       "https://bestsellingcarsblog.com/2026/01/iran-full-year-2025-market-up-to-1-2-million-units-saipa-atlas-and-iran-khodro-reera-land/"
     ],
-    "image": "assets/images/cars/Iran_Khodro_Reera.jpg"
+    "image": "assets/images/cars_webp/Iran_Khodro_Reera.webp"
   },
   {
     "id": "Iran_Khodro_Sefir_R7",
@@ -844,7 +844,7 @@
     "sources": [
       "https://car.ir/iran-khodro"
     ],
-    "image": "assets/images/cars/Iran_Khodro_Sefir_R7.jpg"
+    "image": "assets/images/cars_webp/Iran_Khodro_Sefir_R7.webp"
   },
   {
     "id": "Iran_Khodro_Samand",
@@ -861,7 +861,7 @@
     "sources": [
       "https://car.ir/iran-khodro"
     ],
-    "image": "assets/images/cars/Iran_Khodro_Samand.jpg"
+    "image": "assets/images/cars_webp/Iran_Khodro_Samand.webp"
   },
   {
     "id": "Iran_Khodro_Soren",
@@ -879,7 +879,7 @@
       "https://saadatrent.com/mag/iran/iranian-cars/",
       "https://car.ir/prices/iran-khodro"
     ],
-    "image": "assets/images/cars/Iran_Khodro_Soren.jpg"
+    "image": "assets/images/cars_webp/Iran_Khodro_Soren.webp"
   },
   {
     "id": "Iran_Khodro_Soren_Plus",
@@ -897,7 +897,7 @@
       "https://saadatrent.com/mag/iran/iranian-cars/",
       "https://car.ir/prices/iran-khodro"
     ],
-    "image": "assets/images/cars/Iran_Khodro_Soren_Plus.jpg"
+    "image": "assets/images/cars_webp/Iran_Khodro_Soren_Plus.webp"
   },
   {
     "id": "Iran_Khodro_Luna_GRE",
@@ -914,7 +914,7 @@
     "sources": [
       "https://car.ir/iran-khodro"
     ],
-    "image": "assets/images/cars/Iran_Khodro_Luna_GRE.jpg"
+    "image": "assets/images/cars_webp/Iran_Khodro_Luna_GRE.webp"
   },
   {
     "id": "Iran_Khodro_Peykan_Vant",
@@ -932,7 +932,7 @@
       "https://saadatrent.com/mag/iran/iranian-cars/",
       "https://car.ir/prices/iran-khodro"
     ],
-    "image": "assets/images/cars/Iran_Khodro_Peykan_Vant.jpg"
+    "image": "assets/images/cars_webp/Iran_Khodro_Peykan_Vant.webp"
   },
   {
     "id": "Bahman_Isuzu_DMax",
@@ -949,7 +949,7 @@
     "sources": [
       "https://car.ir/bahman"
     ],
-    "image": "assets/images/cars/Bahman_Isuzu_DMax.jpg"
+    "image": "assets/images/cars_webp/Bahman_Isuzu_DMax.webp"
   },
   {
     "id": "BAIC_BJ40",
@@ -966,7 +966,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/BAIC_BJ40.jpg"
+    "image": "assets/images/cars_webp/BAIC_BJ40.webp"
   },
   {
     "id": "BAIC_X25",
@@ -983,7 +983,7 @@
     "sources": [
       "https://saten.ir/167325/%D9%85%D9%88%D9%86%D8%AA%D8%A7%DA%98-%DB%8C%DA%A9-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%DB%8C-%DA%86%DB%8C%D9%86%DB%8C-%D8%A8%D8%A7%DB%8C%DA%A9-x25-%D8%AF%D8%B1-%DA%AF%D9%84%D9%BE%D8%A7%DB%8C%DA%AF%D8%A7%D9%86/"
     ],
-    "image": "assets/images/cars/BAIC_X25.jpg"
+    "image": "assets/images/cars_webp/BAIC_X25.webp"
   },
   {
     "id": "BAIC_X55",
@@ -1000,7 +1000,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/BAIC_X55.jpg"
+    "image": "assets/images/cars_webp/BAIC_X55.webp"
   },
   {
     "id": "BAIC_Sabrina",
@@ -1017,7 +1017,7 @@
     "sources": [
       "https://saten.ir/167325/%D9%85%D9%88%D9%86%D8%AA%D8%A7%DA%98-%DB%8C%DA%A9-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%DB%8C-%DA%86%DB%8C%D9%86%DB%8C-%D8%A8%D8%A7%DB%8C%DA%A9-x25-%D8%AF%D8%B1-%DA%AF%D9%84%D9%BE%D8%A7%DB%8C%DA%AF%D8%A7%D9%86/"
     ],
-    "image": "assets/images/cars/BAIC_Sabrina.jpg"
+    "image": "assets/images/cars_webp/BAIC_Sabrina.webp"
   },
   {
     "id": "BAIC_Senova",
@@ -1034,7 +1034,7 @@
     "sources": [
       "https://www.diarauto.ir/"
     ],
-    "image": "assets/images/cars/BAIC_Senova.jpg"
+    "image": "assets/images/cars_webp/BAIC_Senova.webp"
   },
   {
     "id": "Pars_Khodro_Brilliance_H220",
@@ -1051,7 +1051,7 @@
     "sources": [
       "https://car.ir/saipa"
     ],
-    "image": "assets/images/cars/Pars_Khodro_Brilliance_H220.jpg"
+    "image": "assets/images/cars_webp/Pars_Khodro_Brilliance_H220.webp"
   },
   {
     "id": "Pars_Khodro_Brilliance_H230",
@@ -1068,7 +1068,7 @@
     "sources": [
       "https://car.ir/saipa"
     ],
-    "image": "assets/images/cars/Pars_Khodro_Brilliance_H230.jpg"
+    "image": "assets/images/cars_webp/Pars_Khodro_Brilliance_H230.webp"
   },
   {
     "id": "Pars_Khodro_Brilliance_H320",
@@ -1085,7 +1085,7 @@
     "sources": [
       "https://car.ir/saipa"
     ],
-    "image": "assets/images/cars/Pars_Khodro_Brilliance_H320.jpg"
+    "image": "assets/images/cars_webp/Pars_Khodro_Brilliance_H320.webp"
   },
   {
     "id": "Pars_Khodro_Brilliance_H330",
@@ -1102,7 +1102,7 @@
     "sources": [
       "https://car.ir/saipa"
     ],
-    "image": "assets/images/cars/Pars_Khodro_Brilliance_H330.jpg"
+    "image": "assets/images/cars_webp/Pars_Khodro_Brilliance_H330.webp"
   },
   {
     "id": "Pars_Khodro_Brilliance_V5",
@@ -1119,7 +1119,7 @@
     "sources": [
       "https://car.ir/saipa"
     ],
-    "image": "assets/images/cars/Pars_Khodro_Brilliance_V5.jpg"
+    "image": "assets/images/cars_webp/Pars_Khodro_Brilliance_V5.webp"
   },
   {
     "id": "Bahman_Besturn_B30",
@@ -1136,7 +1136,7 @@
     "sources": [
       "https://car.ir/bahman"
     ],
-    "image": "assets/images/cars/Bahman_Besturn_B30.jpg"
+    "image": "assets/images/cars_webp/Bahman_Besturn_B30.webp"
   },
   {
     "id": "Bahman_Besturn_B50",
@@ -1153,7 +1153,7 @@
     "sources": [
       "https://car.ir/bahman"
     ],
-    "image": "assets/images/cars/Bahman_Besturn_B50.jpg"
+    "image": "assets/images/cars_webp/Bahman_Besturn_B50.webp"
   },
   {
     "id": "Bestune_B70",
@@ -1170,7 +1170,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Bestune_B70.jpg"
+    "image": "assets/images/cars_webp/Bestune_B70.webp"
   },
   {
     "id": "Bestune_NAT",
@@ -1187,7 +1187,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Bestune_NAT.jpg"
+    "image": "assets/images/cars_webp/Bestune_NAT.webp"
   },
   {
     "id": "Bestune_T77",
@@ -1204,7 +1204,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Bestune_T77.jpg"
+    "image": "assets/images/cars_webp/Bestune_T77.webp"
   },
   {
     "id": "Bahman_Inovi",
@@ -1221,7 +1221,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Bahman_Inovi.jpg"
+    "image": "assets/images/cars_webp/Bahman_Inovi.webp"
   },
   {
     "id": "Bahman_Inroads",
@@ -1239,7 +1239,7 @@
       "https://actgroup.ir/bahman-motor/",
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Bahman_Inroads.jpg"
+    "image": "assets/images/cars_webp/Bahman_Inroads.webp"
   },
   {
     "id": "Bahman_Dignity_Prime",
@@ -1257,7 +1257,7 @@
       "https://actgroup.ir/bahman-motor/",
       "https://iranev.net/importer/bahman-motor/"
     ],
-    "image": "assets/images/cars/Bahman_Dignity_Prime.jpg"
+    "image": "assets/images/cars_webp/Bahman_Dignity_Prime.webp"
   },
   {
     "id": "Bahman_Dignity_Prestige",
@@ -1275,7 +1275,7 @@
       "https://actgroup.ir/bahman-motor/",
       "https://iranev.net/importer/bahman-motor/"
     ],
-    "image": "assets/images/cars/Bahman_Dignity_Prestige.jpg"
+    "image": "assets/images/cars_webp/Bahman_Dignity_Prestige.webp"
   },
   {
     "id": "Bahman_Respect_2",
@@ -1293,7 +1293,7 @@
       "https://actgroup.ir/bahman-motor/",
       "https://iranev.net/importer/bahman-motor/"
     ],
-    "image": "assets/images/cars/Bahman_Respect_2.jpg"
+    "image": "assets/images/cars_webp/Bahman_Respect_2.webp"
   },
   {
     "id": "Bahman_Respect",
@@ -1310,7 +1310,7 @@
     "sources": [
       "https://car.ir/bahman"
     ],
-    "image": "assets/images/cars/Bahman_Respect.jpg"
+    "image": "assets/images/cars_webp/Bahman_Respect.webp"
   },
   {
     "id": "Bahman_Fidelity_Elite",
@@ -1328,7 +1328,7 @@
       "https://actgroup.ir/bahman-motor/",
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Bahman_Fidelity_Elite.jpg"
+    "image": "assets/images/cars_webp/Bahman_Fidelity_Elite.webp"
   },
   {
     "id": "Bahman_Landmark",
@@ -1345,7 +1345,7 @@
     "sources": [
       "https://car.ir/bahman"
     ],
-    "image": "assets/images/cars/Bahman_Landmark.jpg"
+    "image": "assets/images/cars_webp/Bahman_Landmark.webp"
   },
   {
     "id": "Bahman_Caro",
@@ -1362,7 +1362,7 @@
     "sources": [
       "https://car.ir/bahman"
     ],
-    "image": "assets/images/cars/Bahman_Caro.jpg"
+    "image": "assets/images/cars_webp/Bahman_Caro.webp"
   },
   {
     "id": "Bahman_Capra_U",
@@ -1380,7 +1380,7 @@
       "https://actgroup.ir/bahman-motor/",
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Bahman_Capra_U.jpg"
+    "image": "assets/images/cars_webp/Bahman_Capra_U.webp"
   },
   {
     "id": "Borgward_BX5",
@@ -1398,7 +1398,7 @@
       "https://www.1car.ir/ns-12506",
       "https://ilia.co/"
     ],
-    "image": "assets/images/cars/Borgward_BX5.jpg"
+    "image": "assets/images/cars_webp/Borgward_BX5.webp"
   },
   {
     "id": "Borgward_BX7",
@@ -1416,7 +1416,7 @@
       "https://www.1car.ir/ns-12506",
       "https://ilia.co/"
     ],
-    "image": "assets/images/cars/Borgward_BX7.jpg"
+    "image": "assets/images/cars_webp/Borgward_BX7.webp"
   },
   {
     "id": "Beijing_X7",
@@ -1433,7 +1433,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Beijing_X7.jpg"
+    "image": "assets/images/cars_webp/Beijing_X7.webp"
   },
   {
     "id": "Bisu_T3",
@@ -1450,7 +1450,7 @@
     "sources": [
       "https://www.seifkhodro.com/"
     ],
-    "image": "assets/images/cars/Bisu_T3.jpg"
+    "image": "assets/images/cars_webp/Bisu_T3.webp"
   },
   {
     "id": "Bisu_T5",
@@ -1467,7 +1467,7 @@
     "sources": [
       "https://www.seifkhodro.com/"
     ],
-    "image": "assets/images/cars/Bisu_T5.jpg"
+    "image": "assets/images/cars_webp/Bisu_T5.webp"
   },
   {
     "id": "Buick_Iran",
@@ -1485,7 +1485,7 @@
       "https://www.sarpoosh.com/car-news/car-terms/pars-khodro-company970323.html",
       "https://en.wikipedia.org/wiki/Pars_Khodro"
     ],
-    "image": "assets/images/cars/Buick_Iran.jpg"
+    "image": "assets/images/cars_webp/Buick_Iran.webp"
   },
   {
     "id": "BMW_3_Series",
@@ -1502,7 +1502,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/BMW_3_Series.jpg"
+    "image": "assets/images/cars_webp/BMW_3_Series.webp"
   },
   {
     "id": "BYD_Atto_3",
@@ -1519,7 +1519,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/BYD_Atto_3.jpg"
+    "image": "assets/images/cars_webp/BYD_Atto_3.webp"
   },
   {
     "id": "BYD_Dolphin",
@@ -1536,7 +1536,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/BYD_Dolphin.jpg"
+    "image": "assets/images/cars_webp/BYD_Dolphin.webp"
   },
   {
     "id": "BYD_Han",
@@ -1553,7 +1553,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/BYD_Han.jpg"
+    "image": "assets/images/cars_webp/BYD_Han.webp"
   },
   {
     "id": "BYD_Qin_Plus",
@@ -1570,7 +1570,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/BYD_Qin_Plus.jpg"
+    "image": "assets/images/cars_webp/BYD_Qin_Plus.webp"
   },
   {
     "id": "BYD_Seagull",
@@ -1587,7 +1587,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/BYD_Seagull.jpg"
+    "image": "assets/images/cars_webp/BYD_Seagull.webp"
   },
   {
     "id": "BYD_Song_Plus",
@@ -1604,7 +1604,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/BYD_Song_Plus.jpg"
+    "image": "assets/images/cars_webp/BYD_Song_Plus.webp"
   },
   {
     "id": "BYD_Tang",
@@ -1621,7 +1621,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/BYD_Tang.jpg"
+    "image": "assets/images/cars_webp/BYD_Tang.webp"
   },
   {
     "id": "Tank_300",
@@ -1638,7 +1638,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Tank_300.jpg"
+    "image": "assets/images/cars_webp/Tank_300.webp"
   },
   {
     "id": "Tank_700",
@@ -1655,7 +1655,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Tank_700.jpg"
+    "image": "assets/images/cars_webp/Tank_700.webp"
   },
   {
     "id": "Renault_Tondar_Pickup",
@@ -1672,7 +1672,7 @@
     "sources": [
       "https://car.ir/iran-khodro"
     ],
-    "image": "assets/images/cars/Renault_Tondar_Pickup.jpg"
+    "image": "assets/images/cars_webp/Renault_Tondar_Pickup.webp"
   },
   {
     "id": "Toyota_CHR",
@@ -1691,7 +1691,7 @@
       "https://car.ir/661-toyota-c-hr-hybrid",
       "https://car.ir/1092-toyota-c-hr-phev"
     ],
-    "image": "assets/images/cars/Toyota_CHR.jpg"
+    "image": "assets/images/cars_webp/Toyota_CHR.webp"
   },
   {
     "id": "Toyota_RAV4",
@@ -1708,7 +1708,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Toyota_RAV4.jpg"
+    "image": "assets/images/cars_webp/Toyota_RAV4.webp"
   },
   {
     "id": "Toyota_Arion",
@@ -1726,7 +1726,7 @@
       "https://car.ir/toyota",
       "https://car.ir/prices/toyota"
     ],
-    "image": "assets/images/cars/Toyota_Arion.jpg"
+    "image": "assets/images/cars_webp/Toyota_Arion.webp"
   },
   {
     "id": "Toyota_Fortuner",
@@ -1743,7 +1743,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Toyota_Fortuner.jpg"
+    "image": "assets/images/cars_webp/Toyota_Fortuner.webp"
   },
   {
     "id": "Toyota_Land_Cruiser",
@@ -1760,7 +1760,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Toyota_Land_Cruiser.jpg"
+    "image": "assets/images/cars_webp/Toyota_Land_Cruiser.webp"
   },
   {
     "id": "Toyota_Land_Cruiser_Prado",
@@ -1777,7 +1777,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Toyota_Land_Cruiser_Prado.jpg"
+    "image": "assets/images/cars_webp/Toyota_Land_Cruiser_Prado.webp"
   },
   {
     "id": "Toyota_Hiace",
@@ -1794,7 +1794,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Toyota_Hiace.jpg"
+    "image": "assets/images/cars_webp/Toyota_Hiace.webp"
   },
   {
     "id": "Toyota_Highlander",
@@ -1811,7 +1811,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Toyota_Highlander.jpg"
+    "image": "assets/images/cars_webp/Toyota_Highlander.webp"
   },
   {
     "id": "Toyota_Hilux",
@@ -1828,7 +1828,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Toyota_Hilux.jpg"
+    "image": "assets/images/cars_webp/Toyota_Hilux.webp"
   },
   {
     "id": "Toyota_Prius",
@@ -1846,7 +1846,7 @@
       "https://car.ir/toyota",
       "https://car.ir/prices/toyota"
     ],
-    "image": "assets/images/cars/Toyota_Prius.jpg"
+    "image": "assets/images/cars_webp/Toyota_Prius.webp"
   },
   {
     "id": "Toyota_Corolla",
@@ -1864,7 +1864,7 @@
       "https://car.ir/prices/toyota",
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Toyota_Corolla.jpg"
+    "image": "assets/images/cars_webp/Toyota_Corolla.webp"
   },
   {
     "id": "Toyota_Corolla_Cross",
@@ -1882,7 +1882,7 @@
       "https://car.ir/prices/toyota",
       "https://car.ir/news/32241-toyota-corolla-cross-nadin"
     ],
-    "image": "assets/images/cars/Toyota_Corolla_Cross.jpg"
+    "image": "assets/images/cars_webp/Toyota_Corolla_Cross.webp"
   },
   {
     "id": "Toyota_Camry",
@@ -1899,7 +1899,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Toyota_Camry.jpg"
+    "image": "assets/images/cars_webp/Toyota_Camry.webp"
   },
   {
     "id": "Toyota_Yaris",
@@ -1917,7 +1917,7 @@
       "https://car.ir/prices/toyota",
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Toyota_Yaris.jpg"
+    "image": "assets/images/cars_webp/Toyota_Yaris.webp"
   },
   {
     "id": "Saipa_Tiba_2",
@@ -1934,7 +1934,7 @@
     "sources": [
       "https://car.ir/saipa"
     ],
-    "image": "assets/images/cars/Saipa_Tiba_2.jpg"
+    "image": "assets/images/cars_webp/Saipa_Tiba_2.webp"
   },
   {
     "id": "Tigard_X35_Prime",
@@ -1951,7 +1951,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Tigard_X35_Prime.jpg"
+    "image": "assets/images/cars_webp/Tigard_X35_Prime.webp"
   },
   {
     "id": "Jetta_VS5",
@@ -1968,7 +1968,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Jetta_VS5.jpg"
+    "image": "assets/images/cars_webp/Jetta_VS5.webp"
   },
   {
     "id": "Jetta_VS7",
@@ -1985,7 +1985,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Jetta_VS7.jpg"
+    "image": "assets/images/cars_webp/Jetta_VS7.webp"
   },
   {
     "id": "JAC_J3",
@@ -2002,7 +2002,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/JAC_J3.jpg"
+    "image": "assets/images/cars_webp/JAC_J3.webp"
   },
   {
     "id": "JAC_J5",
@@ -2019,7 +2019,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/JAC_J5.jpg"
+    "image": "assets/images/cars_webp/JAC_J5.webp"
   },
   {
     "id": "JAC_JS4",
@@ -2036,7 +2036,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/JAC_JS4.jpg"
+    "image": "assets/images/cars_webp/JAC_JS4.webp"
   },
   {
     "id": "JAC_S3",
@@ -2053,7 +2053,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/JAC_S3.jpg"
+    "image": "assets/images/cars_webp/JAC_S3.webp"
   },
   {
     "id": "JAC_S5",
@@ -2070,7 +2070,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/JAC_S5.jpg"
+    "image": "assets/images/cars_webp/JAC_S5.webp"
   },
   {
     "id": "Geely_GC6",
@@ -2088,7 +2088,7 @@
       "https://car.ir/119-geely-gc6-automatic",
       "https://car.ir/kermanmotor-kmc"
     ],
-    "image": "assets/images/cars/Geely_GC6.jpg"
+    "image": "assets/images/cars_webp/Geely_GC6.webp"
   },
   {
     "id": "Geely_Azkarra",
@@ -2105,7 +2105,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Geely_Azkarra.jpg"
+    "image": "assets/images/cars_webp/Geely_Azkarra.webp"
   },
   {
     "id": "Geely_Emgrand",
@@ -2114,7 +2114,7 @@
     "brandRaw": "Geely",
     "body": "sedan",
     "bodyRaw": "سدان کامپکت/متوسط",
-    "market": "both",
+    "market": "discontinued",
     "statusRaw": "از مدل‌های وارداتی یا مونتاژی شناخته‌شده بازار ایران است.",
     "fuel": "petrol",
     "description": "Emgrand یک سدان خانوادگی با فضای مناسب، هزینه استفاده متعادل و طراحی به‌روز در نسل‌های جدید است.",
@@ -2122,7 +2122,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Geely_Emgrand.jpg"
+    "image": "assets/images/cars_webp/Geely_Emgrand.webp"
   },
   {
     "id": "Geely_Coolray",
@@ -2139,7 +2139,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Geely_Coolray.jpg"
+    "image": "assets/images/cars_webp/Geely_Coolray.webp"
   },
   {
     "id": "Jinbei_Haise_H2L",
@@ -2157,7 +2157,7 @@
       "https://safesanat.ir/%D9%85%D8%B4%D8%AA%D8%B1%DB%8C%D8%A7%D9%86-%D9%85%D8%A7/",
       "https://padidehkhodro.com/wp-content/uploads/2024/08/Owner-Sahand-1402-11-4.pdf"
     ],
-    "image": "assets/images/cars/Jinbei_Haise_H2L.jpg"
+    "image": "assets/images/cars_webp/Jinbei_Haise_H2L.webp"
   },
   {
     "id": "Jeep_Ahoo",
@@ -2174,7 +2174,7 @@
     "sources": [
       "https://www.sarpoosh.com/car-news/car-terms/pars-khodro-company970323.html"
     ],
-    "image": "assets/images/cars/Jeep_Ahoo.jpg"
+    "image": "assets/images/cars_webp/Jeep_Ahoo.webp"
   },
   {
     "id": "Jeep_Tosan",
@@ -2192,7 +2192,7 @@
       "https://akharinkhodro.ir/history/parskhodro-history/",
       "https://www.kianbattery.com/wp-content/uploads/2024/06/Sahand-Car-owners-manual1.pdf"
     ],
-    "image": "assets/images/cars/Jeep_Tosan.jpg"
+    "image": "assets/images/cars_webp/Jeep_Tosan.webp"
   },
   {
     "id": "Jeep_Shahbaz",
@@ -2210,7 +2210,7 @@
       "https://www.sarpoosh.com/car-news/car-terms/pars-khodro-company970323.html",
       "https://akharinkhodro.ir/history/parskhodro-history/"
     ],
-    "image": "assets/images/cars/Jeep_Shahbaz.jpg"
+    "image": "assets/images/cars_webp/Jeep_Shahbaz.webp"
   },
   {
     "id": "Jeep_Sahra",
@@ -2227,7 +2227,7 @@
     "sources": [
       "https://www.sarpoosh.com/car-news/car-terms/pars-khodro-company970323.html"
     ],
-    "image": "assets/images/cars/Jeep_Sahra.jpg"
+    "image": "assets/images/cars_webp/Jeep_Sahra.webp"
   },
   {
     "id": "Dongfeng_H30_Cross",
@@ -2244,7 +2244,7 @@
     "sources": [
       "https://car.ir/iran-khodro"
     ],
-    "image": "assets/images/cars/Dongfeng_H30_Cross.jpg"
+    "image": "assets/images/cars_webp/Dongfeng_H30_Cross.webp"
   },
   {
     "id": "Dongfeng_M5",
@@ -2261,7 +2261,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Dongfeng_M5.jpg"
+    "image": "assets/images/cars_webp/Dongfeng_M5.webp"
   },
   {
     "id": "Dongfeng_S30",
@@ -2278,7 +2278,7 @@
     "sources": [
       "https://car.ir/iran-khodro"
     ],
-    "image": "assets/images/cars/Dongfeng_S30.jpg"
+    "image": "assets/images/cars_webp/Dongfeng_S30.webp"
   },
   {
     "id": "Dongfeng_Shine",
@@ -2295,7 +2295,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Dongfeng_Shine.jpg"
+    "image": "assets/images/cars_webp/Dongfeng_Shine.webp"
   },
   {
     "id": "Dongfeng_T5_Evo",
@@ -2312,7 +2312,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Dongfeng_T5_Evo.jpg"
+    "image": "assets/images/cars_webp/Dongfeng_T5_Evo.webp"
   },
   {
     "id": "Dayun_Y5",
@@ -2329,7 +2329,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Dayun_Y5.jpg"
+    "image": "assets/images/cars_webp/Dayun_Y5.webp"
   },
   {
     "id": "Dayun_Y7",
@@ -2346,7 +2346,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Dayun_Y7.jpg"
+    "image": "assets/images/cars_webp/Dayun_Y7.webp"
   },
   {
     "id": "Daewoo_Espero",
@@ -2364,7 +2364,7 @@
       "https://akharinkhodro.ir/history/kermanmotor-history/",
       "https://www.sarpoosh.com/car-news/car-terms/kermanmotor-company970323.html"
     ],
-    "image": "assets/images/cars/Daewoo_Espero.jpg"
+    "image": "assets/images/cars_webp/Daewoo_Espero.webp"
   },
   {
     "id": "Daewoo_Racer",
@@ -2382,7 +2382,7 @@
       "https://akharinkhodro.ir/history/kermanmotor-history/",
       "https://www.sarpoosh.com/car-news/car-terms/kermanmotor-company970323.html"
     ],
-    "image": "assets/images/cars/Daewoo_Racer.jpg"
+    "image": "assets/images/cars_webp/Daewoo_Racer.webp"
   },
   {
     "id": "Daewoo_Cielo",
@@ -2399,7 +2399,7 @@
     "sources": [
       "https://akharinkhodro.ir/history/kermanmotor-history/"
     ],
-    "image": "assets/images/cars/Daewoo_Cielo.jpg"
+    "image": "assets/images/cars_webp/Daewoo_Cielo.webp"
   },
   {
     "id": "Daewoo_Matiz",
@@ -2416,7 +2416,7 @@
     "sources": [
       "https://akharinkhodro.ir/history/kermanmotor-history/"
     ],
-    "image": "assets/images/cars/Daewoo_Matiz.jpg"
+    "image": "assets/images/cars_webp/Daewoo_Matiz.webp"
   },
   {
     "id": "Renault_PK",
@@ -2433,7 +2433,7 @@
     "sources": [
       "https://car.ir/saipa"
     ],
-    "image": "assets/images/cars/Renault_PK.jpg"
+    "image": "assets/images/cars_webp/Renault_PK.webp"
   },
   {
     "id": "Renault_Arkana",
@@ -2450,7 +2450,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Renault_Arkana.jpg"
+    "image": "assets/images/cars_webp/Renault_Arkana.webp"
   },
   {
     "id": "Renault_Tondar_Plus",
@@ -2467,7 +2467,7 @@
     "sources": [
       "https://car.ir/iran-khodro"
     ],
-    "image": "assets/images/cars/Renault_Tondar_Plus.jpg"
+    "image": "assets/images/cars_webp/Renault_Tondar_Plus.webp"
   },
   {
     "id": "Renault_Tondar_90",
@@ -2484,7 +2484,7 @@
     "sources": [
       "https://car.ir/iran-khodro"
     ],
-    "image": "assets/images/cars/Renault_Tondar_90.jpg"
+    "image": "assets/images/cars_webp/Renault_Tondar_90.webp"
   },
   {
     "id": "Renault_Duster",
@@ -2501,7 +2501,7 @@
     "sources": [
       "https://car.ir/renault"
     ],
-    "image": "assets/images/cars/Renault_Duster.jpg"
+    "image": "assets/images/cars_webp/Renault_Duster.webp"
   },
   {
     "id": "Renault_Sandero",
@@ -2519,7 +2519,7 @@
       "https://car.ir/prices/renault",
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Renault_Sandero.jpg"
+    "image": "assets/images/cars_webp/Renault_Sandero.webp"
   },
   {
     "id": "Renault_Sepand",
@@ -2536,7 +2536,7 @@
     "sources": [
       "https://akharinkhodro.ir/history/parskhodro-history/"
     ],
-    "image": "assets/images/cars/Renault_Sepand.jpg"
+    "image": "assets/images/cars_webp/Renault_Sepand.webp"
   },
   {
     "id": "Renault_Megane",
@@ -2553,7 +2553,7 @@
     "sources": [
       "https://car.ir/saipa"
     ],
-    "image": "assets/images/cars/Renault_Megane.jpg"
+    "image": "assets/images/cars_webp/Renault_Megane.webp"
   },
   {
     "id": "Pars_Khodro_Renault_Megane",
@@ -2570,7 +2570,7 @@
     "sources": [
       "https://car.ir/saipa"
     ],
-    "image": "assets/images/cars/Pars_Khodro_Renault_Megane.jpg"
+    "image": "assets/images/cars_webp/Pars_Khodro_Renault_Megane.webp"
   },
   {
     "id": "Renault_Koleos",
@@ -2587,7 +2587,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Renault_Koleos.jpg"
+    "image": "assets/images/cars_webp/Renault_Koleos.webp"
   },
   {
     "id": "Renault_Captur",
@@ -2604,7 +2604,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Renault_Captur.jpg"
+    "image": "assets/images/cars_webp/Renault_Captur.webp"
   },
   {
     "id": "Renault_21",
@@ -2622,7 +2622,7 @@
       "https://car.ir/renault",
       "https://en.wikipedia.org/wiki/Renault_Pars"
     ],
-    "image": "assets/images/cars/Renault_21.jpg"
+    "image": "assets/images/cars_webp/Renault_21.webp"
   },
   {
     "id": "Rigan_Coupa_T210",
@@ -2639,7 +2639,7 @@
     "sources": [
       "https://www.khodrobank.com/testdrive/9688/"
     ],
-    "image": "assets/images/cars/Rigan_Coupa_T210.jpg"
+    "image": "assets/images/cars_webp/Rigan_Coupa_T210.webp"
   },
   {
     "id": "Zamyad_Z24",
@@ -2657,7 +2657,7 @@
       "https://car.ir/prices/saipa",
       "https://bestsellingcarsblog.com/2026/01/iran-full-year-2025-market-up-to-1-2-million-units-saipa-atlas-and-iran-khodro-reera-land/"
     ],
-    "image": "assets/images/cars/Zamyad_Z24.jpg"
+    "image": "assets/images/cars_webp/Zamyad_Z24.webp"
   },
   {
     "id": "Zamyad_Zagros",
@@ -2674,7 +2674,7 @@
     "sources": [
       "https://car.ir/saipa"
     ],
-    "image": "assets/images/cars/Zamyad_Zagros.jpg"
+    "image": "assets/images/cars_webp/Zamyad_Zagros.webp"
   },
   {
     "id": "Zamyad_Shooka",
@@ -2691,7 +2691,7 @@
     "sources": [
       "https://car.ir/saipa"
     ],
-    "image": "assets/images/cars/Zamyad_Shooka.jpg"
+    "image": "assets/images/cars_webp/Zamyad_Shooka.webp"
   },
   {
     "id": "Zamyad_Padra",
@@ -2709,7 +2709,7 @@
       "https://car.ir/prices/zamyad",
       "https://car.ir/prices/saipa"
     ],
-    "image": "assets/images/cars/Zamyad_Padra.jpg"
+    "image": "assets/images/cars_webp/Zamyad_Padra.webp"
   },
   {
     "id": "Zamyad_Padra_Plus",
@@ -2727,7 +2727,7 @@
       "https://car.ir/prices/saipa",
       "https://saadatrent.com/mag/iran/iranian-cars/"
     ],
-    "image": "assets/images/cars/Zamyad_Padra_Plus.jpg"
+    "image": "assets/images/cars_webp/Zamyad_Padra_Plus.webp"
   },
   {
     "id": "Zamyad_Karoon",
@@ -2745,7 +2745,7 @@
       "https://car.ir/prices/saipa",
       "https://saadatrent.com/mag/iran/iranian-cars/"
     ],
-    "image": "assets/images/cars/Zamyad_Karoon.jpg"
+    "image": "assets/images/cars_webp/Zamyad_Karoon.webp"
   },
   {
     "id": "Zotye_DL5",
@@ -2762,7 +2762,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Zotye_DL5.jpg"
+    "image": "assets/images/cars_webp/Zotye_DL5.webp"
   },
   {
     "id": "SsangYong_Actyon",
@@ -2779,7 +2779,7 @@
     "sources": [
       "https://car.ir/ssang-yong"
     ],
-    "image": "assets/images/cars/SsangYong_Actyon.jpg"
+    "image": "assets/images/cars_webp/SsangYong_Actyon.webp"
   },
   {
     "id": "SsangYong_Tivoli",
@@ -2796,7 +2796,7 @@
     "sources": [
       "https://car.ir/ssang-yong"
     ],
-    "image": "assets/images/cars/SsangYong_Tivoli.jpg"
+    "image": "assets/images/cars_webp/SsangYong_Tivoli.webp"
   },
   {
     "id": "SsangYong_Rexton",
@@ -2813,7 +2813,7 @@
     "sources": [
       "https://car.ir/ssang-yong"
     ],
-    "image": "assets/images/cars/SsangYong_Rexton.jpg"
+    "image": "assets/images/cars_webp/SsangYong_Rexton.webp"
   },
   {
     "id": "SsangYong_Musso",
@@ -2830,7 +2830,7 @@
     "sources": [
       "https://car.ir/ssang-yong"
     ],
-    "image": "assets/images/cars/SsangYong_Musso.jpg"
+    "image": "assets/images/cars_webp/SsangYong_Musso.webp"
   },
   {
     "id": "SsangYong_Chairman",
@@ -2847,7 +2847,7 @@
     "sources": [
       "https://car.ir/ssang-yong"
     ],
-    "image": "assets/images/cars/SsangYong_Chairman.jpg"
+    "image": "assets/images/cars_webp/SsangYong_Chairman.webp"
   },
   {
     "id": "SsangYong_Kyron",
@@ -2864,7 +2864,7 @@
     "sources": [
       "https://car.ir/ssang-yong"
     ],
-    "image": "assets/images/cars/SsangYong_Kyron.jpg"
+    "image": "assets/images/cars_webp/SsangYong_Kyron.webp"
   },
   {
     "id": "SsangYong_Korando",
@@ -2881,7 +2881,7 @@
     "sources": [
       "https://car.ir/ssang-yong"
     ],
-    "image": "assets/images/cars/SsangYong_Korando.jpg"
+    "image": "assets/images/cars_webp/SsangYong_Korando.webp"
   },
   {
     "id": "Saipa_P90_Cadila",
@@ -2898,7 +2898,7 @@
     "sources": [
       "https://car.ir/saipa"
     ],
-    "image": "assets/images/cars/Saipa_P90_Cadila.jpg"
+    "image": "assets/images/cars_webp/Saipa_P90_Cadila.webp"
   },
   {
     "id": "Saipa_SP0",
@@ -2915,7 +2915,7 @@
     "sources": [
       "https://car.ir/saipa"
     ],
-    "image": "assets/images/cars/Saipa_SP0.jpg"
+    "image": "assets/images/cars_webp/Saipa_SP0.webp"
   },
   {
     "id": "Saipa_Aria",
@@ -2932,7 +2932,7 @@
     "sources": [
       "https://car.ir/saipa"
     ],
-    "image": "assets/images/cars/Saipa_Aria.jpg"
+    "image": "assets/images/cars_webp/Saipa_Aria.webp"
   },
   {
     "id": "Saipa_Ario_S300",
@@ -2949,7 +2949,7 @@
     "sources": [
       "https://car.ir/saipa"
     ],
-    "image": "assets/images/cars/Saipa_Ario_S300.jpg"
+    "image": "assets/images/cars_webp/Saipa_Ario_S300.webp"
   },
   {
     "id": "Saipa_Atlas",
@@ -2967,7 +2967,7 @@
       "https://saadatrent.com/mag/iran/iranian-cars/",
       "https://car.ir/prices/saipa"
     ],
-    "image": "assets/images/cars/Saipa_Atlas.jpg"
+    "image": "assets/images/cars_webp/Saipa_Atlas.webp"
   },
   {
     "id": "Saipa_Tiba",
@@ -2985,7 +2985,7 @@
       "https://car.ir/prices/saipa",
       "https://bestsellingcarsblog.com/2026/01/iran-full-year-2025-market-up-to-1-2-million-units-saipa-atlas-and-iran-khodro-reera-land/"
     ],
-    "image": "assets/images/cars/Saipa_Tiba.jpg"
+    "image": "assets/images/cars_webp/Saipa_Tiba.webp"
   },
   {
     "id": "Saipa_Jyane_602",
@@ -3002,7 +3002,7 @@
     "sources": [
       "https://car.ir/prices/saipa"
     ],
-    "image": "assets/images/cars/Saipa_Jyane_602.jpg"
+    "image": "assets/images/cars_webp/Saipa_Jyane_602.webp"
   },
   {
     "id": "Saipa_Saina",
@@ -3019,7 +3019,7 @@
     "sources": [
       "https://car.ir/prices/saipa"
     ],
-    "image": "assets/images/cars/Saipa_Saina.jpg"
+    "image": "assets/images/cars_webp/Saipa_Saina.webp"
   },
   {
     "id": "Saipa_Saina_S",
@@ -3037,7 +3037,7 @@
       "https://saipagroup.co/saina/",
       "https://car.ir/prices/m233-saipa-saina"
     ],
-    "image": "assets/images/cars/Saipa_Saina_S.jpg"
+    "image": "assets/images/cars_webp/Saipa_Saina_S.webp"
   },
   {
     "id": "Saipa_Sahand",
@@ -3055,7 +3055,7 @@
       "https://saadatrent.com/mag/iran/iranian-cars/",
       "https://car.ir/prices/m344-saipa-sahand"
     ],
-    "image": "assets/images/cars/Saipa_Sahand.jpg"
+    "image": "assets/images/cars_webp/Saipa_Sahand.webp"
   },
   {
     "id": "Saipa_Sinogold_EV",
@@ -3072,7 +3072,7 @@
     "sources": [
       "https://car.ir/saipa"
     ],
-    "image": "assets/images/cars/Saipa_Sinogold_EV.jpg"
+    "image": "assets/images/cars_webp/Saipa_Sinogold_EV.webp"
   },
   {
     "id": "Saipa_Shahin",
@@ -3090,7 +3090,7 @@
       "https://car.ir/prices/m234-saipa-shahin",
       "https://saadatrent.com/mag/iran/iranian-cars/"
     ],
-    "image": "assets/images/cars/Saipa_Shahin.jpg"
+    "image": "assets/images/cars_webp/Saipa_Shahin.webp"
   },
   {
     "id": "Saipa_Shahin_Plus",
@@ -3108,7 +3108,7 @@
       "https://car.ir/news/31384-price-saipa-day-1404",
       "https://car.ir/prices/saipa"
     ],
-    "image": "assets/images/cars/Saipa_Shahin_Plus.jpg"
+    "image": "assets/images/cars_webp/Saipa_Shahin_Plus.webp"
   },
   {
     "id": "Saipa_Pride_Saba",
@@ -3125,7 +3125,7 @@
     "sources": [
       "https://car.ir/saipa"
     ],
-    "image": "assets/images/cars/Saipa_Pride_Saba.jpg"
+    "image": "assets/images/cars_webp/Saipa_Pride_Saba.webp"
   },
   {
     "id": "Saipa_Pride_111",
@@ -3142,7 +3142,7 @@
     "sources": [
       "https://car.ir/saipa"
     ],
-    "image": "assets/images/cars/Saipa_Pride_111.jpg"
+    "image": "assets/images/cars_webp/Saipa_Pride_111.webp"
   },
   {
     "id": "Saipa_Pride_131",
@@ -3160,7 +3160,7 @@
       "https://car.ir/prices/saipa",
       "https://bestsellingcarsblog.com/2026/01/iran-full-year-2025-market-up-to-1-2-million-units-saipa-atlas-and-iran-khodro-reera-land/"
     ],
-    "image": "assets/images/cars/Saipa_Pride_131.jpg"
+    "image": "assets/images/cars_webp/Saipa_Pride_131.webp"
   },
   {
     "id": "Saipa_Pride_132",
@@ -3177,7 +3177,7 @@
     "sources": [
       "https://car.ir/saipa"
     ],
-    "image": "assets/images/cars/Saipa_Pride_132.jpg"
+    "image": "assets/images/cars_webp/Saipa_Pride_132.webp"
   },
   {
     "id": "Saipa_Pride_141",
@@ -3194,7 +3194,7 @@
     "sources": [
       "https://car.ir/saipa"
     ],
-    "image": "assets/images/cars/Saipa_Pride_141.jpg"
+    "image": "assets/images/cars_webp/Saipa_Pride_141.webp"
   },
   {
     "id": "Saipa_Pride_151",
@@ -3212,7 +3212,7 @@
       "https://car.ir/prices/saipa",
       "https://saadatrent.com/mag/iran/iranian-cars/"
     ],
-    "image": "assets/images/cars/Saipa_Pride_151.jpg"
+    "image": "assets/images/cars_webp/Saipa_Pride_151.webp"
   },
   {
     "id": "Saipa_701_Caravan",
@@ -3229,7 +3229,7 @@
     "sources": [
       "https://car.ir/prices/saipa"
     ],
-    "image": "assets/images/cars/Saipa_701_Caravan.jpg"
+    "image": "assets/images/cars_webp/Saipa_701_Caravan.webp"
   },
   {
     "id": "Saipa_Quick",
@@ -3247,7 +3247,7 @@
       "https://car.ir/prices/saipa",
       "https://car.ir/prices/m232-saipa-quick"
     ],
-    "image": "assets/images/cars/Saipa_Quick.jpg"
+    "image": "assets/images/cars_webp/Saipa_Quick.webp"
   },
   {
     "id": "Saipa_Quick_S",
@@ -3264,7 +3264,7 @@
     "sources": [
       "https://car.ir/prices/saipa"
     ],
-    "image": "assets/images/cars/Saipa_Quick_S.jpg"
+    "image": "assets/images/cars_webp/Saipa_Quick_S.webp"
   },
   {
     "id": "Suba_M4",
@@ -3282,7 +3282,7 @@
       "https://actgroup.ir/farda-motors/",
       "https://car.ir/prices?page=1"
     ],
-    "image": "assets/images/cars/Suba_M4.jpg"
+    "image": "assets/images/cars_webp/Suba_M4.webp"
   },
   {
     "id": "Suzuki_Kizashi",
@@ -3299,7 +3299,7 @@
     "sources": [
       "https://car.ir/iran-khodro"
     ],
-    "image": "assets/images/cars/Suzuki_Kizashi.jpg"
+    "image": "assets/images/cars_webp/Suzuki_Kizashi.webp"
   },
   {
     "id": "Suzuki_Grand_Vitara",
@@ -3317,7 +3317,7 @@
       "https://car.ir/prices",
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Suzuki_Grand_Vitara.jpg"
+    "image": "assets/images/cars_webp/Suzuki_Grand_Vitara.webp"
   },
   {
     "id": "Citroen_C3",
@@ -3334,7 +3334,7 @@
     "sources": [
       "https://car.ir/saipa"
     ],
-    "image": "assets/images/cars/Citroen_C3.jpg"
+    "image": "assets/images/cars_webp/Citroen_C3.webp"
   },
   {
     "id": "Citroen_C5",
@@ -3351,7 +3351,7 @@
     "sources": [
       "https://car.ir/saipa"
     ],
-    "image": "assets/images/cars/Citroen_C5.jpg"
+    "image": "assets/images/cars_webp/Citroen_C5.webp"
   },
   {
     "id": "Citroen_Xantia",
@@ -3368,7 +3368,7 @@
     "sources": [
       "https://car.ir/saipa"
     ],
-    "image": "assets/images/cars/Citroen_Xantia.jpg"
+    "image": "assets/images/cars_webp/Citroen_Xantia.webp"
   },
   {
     "id": "Chevrolet_Royale",
@@ -3386,7 +3386,7 @@
       "https://www.sarpoosh.com/car-news/car-terms/pars-khodro-company970323.html",
       "https://www.kianbattery.com/wp-content/uploads/2024/06/Sahand-Car-owners-manual1.pdf"
     ],
-    "image": "assets/images/cars/Chevrolet_Royale.jpg"
+    "image": "assets/images/cars_webp/Chevrolet_Royale.webp"
   },
   {
     "id": "Chevrolet_Nova",
@@ -3404,7 +3404,7 @@
       "https://www.sarpoosh.com/car-news/car-terms/pars-khodro-company970323.html",
       "https://en.wikipedia.org/wiki/Pars_Khodro"
     ],
-    "image": "assets/images/cars/Chevrolet_Nova.jpg"
+    "image": "assets/images/cars_webp/Chevrolet_Nova.webp"
   },
   {
     "id": "Farda_SX5",
@@ -3422,7 +3422,7 @@
       "https://actgroup.ir/farda-motors/",
       "https://car.ir/prices?page=1"
     ],
-    "image": "assets/images/cars/Farda_SX5.jpg"
+    "image": "assets/images/cars_webp/Farda_SX5.webp"
   },
   {
     "id": "Farda_SX6",
@@ -3439,7 +3439,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Farda_SX6.jpg"
+    "image": "assets/images/cars_webp/Farda_SX6.webp"
   },
   {
     "id": "Farda_T5",
@@ -3457,7 +3457,7 @@
       "https://actgroup.ir/farda-motors/",
       "https://car.ir/prices?page=1"
     ],
-    "image": "assets/images/cars/Farda_T5.jpg"
+    "image": "assets/images/cars_webp/Farda_T5.webp"
   },
   {
     "id": "Farda_511",
@@ -3475,7 +3475,7 @@
       "https://actgroup.ir/farda-motors/",
       "https://car.ir/prices?page=1"
     ],
-    "image": "assets/images/cars/Farda_511.jpg"
+    "image": "assets/images/cars_webp/Farda_511.webp"
   },
   {
     "id": "Foton_Tunland_G7",
@@ -3492,7 +3492,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Foton_Tunland_G7.jpg"
+    "image": "assets/images/cars_webp/Foton_Tunland_G7.webp"
   },
   {
     "id": "Foton_Tunland_G9",
@@ -3509,7 +3509,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Foton_Tunland_G9.jpg"
+    "image": "assets/images/cars_webp/Foton_Tunland_G9.webp"
   },
   {
     "id": "Foton_Sauvana",
@@ -3526,7 +3526,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Foton_Sauvana.jpg"
+    "image": "assets/images/cars_webp/Foton_Sauvana.webp"
   },
   {
     "id": "Volkswagen_ID4",
@@ -3543,7 +3543,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Volkswagen_ID4.jpg"
+    "image": "assets/images/cars_webp/Volkswagen_ID4.webp"
   },
   {
     "id": "Volkswagen_Tiguan",
@@ -3560,7 +3560,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Volkswagen_Tiguan.jpg"
+    "image": "assets/images/cars_webp/Volkswagen_Tiguan.webp"
   },
   {
     "id": "Volkswagen_Passat",
@@ -3577,7 +3577,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Volkswagen_Passat.jpg"
+    "image": "assets/images/cars_webp/Volkswagen_Passat.webp"
   },
   {
     "id": "Volkswagen_Gol",
@@ -3594,7 +3594,7 @@
     "sources": [
       "https://www.kermanmotor.com/"
     ],
-    "image": "assets/images/cars/Volkswagen_Gol.jpg"
+    "image": "assets/images/cars_webp/Volkswagen_Gol.webp"
   },
   {
     "id": "Fownix_F9",
@@ -3611,7 +3611,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Fownix_F9.jpg"
+    "image": "assets/images/cars_webp/Fownix_F9.webp"
   },
   {
     "id": "Fownix_FX",
@@ -3629,7 +3629,7 @@
       "https://iranev.net/importer/mvm/",
       "https://car.ir/prices/mvm"
     ],
-    "image": "assets/images/cars/Fownix_FX.jpg"
+    "image": "assets/images/cars_webp/Fownix_FX.webp"
   },
   {
     "id": "Fownix_Arrizo_6_GT",
@@ -3646,7 +3646,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Fownix_Arrizo_6_GT.jpg"
+    "image": "assets/images/cars_webp/Fownix_Arrizo_6_GT.webp"
   },
   {
     "id": "Fownix_Arrizo_8",
@@ -3664,7 +3664,7 @@
       "https://iranev.net/importer/mvm/",
       "https://car.ir/prices/mvm"
     ],
-    "image": "assets/images/cars/Fownix_Arrizo_8.jpg"
+    "image": "assets/images/cars_webp/Fownix_Arrizo_8.webp"
   },
   {
     "id": "Fownix_Tiggo_7_Pro_Max",
@@ -3682,7 +3682,7 @@
       "https://iranev.net/importer/mvm/",
       "https://car.ir/prices/mvm"
     ],
-    "image": "assets/images/cars/Fownix_Tiggo_7_Pro_Max.jpg"
+    "image": "assets/images/cars_webp/Fownix_Tiggo_7_Pro_Max.webp"
   },
   {
     "id": "Fownix_Tiggo_8_Pro_Max",
@@ -3700,7 +3700,7 @@
       "https://iranev.net/importer/mvm/",
       "https://car.ir/prices/mvm"
     ],
-    "image": "assets/images/cars/Fownix_Tiggo_8_Pro_Max.jpg"
+    "image": "assets/images/cars_webp/Fownix_Tiggo_8_Pro_Max.webp"
   },
   {
     "id": "Fiat_Tipo",
@@ -3717,7 +3717,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Fiat_Tipo.jpg"
+    "image": "assets/images/cars_webp/Fiat_Tipo.webp"
   },
   {
     "id": "Fiat_Siena",
@@ -3734,7 +3734,7 @@
     "sources": [
       "https://www.media.stellantis.com/em-en/fiat/press/fiat-auto-and-pidf-announce-agreement-to-manufacture-fiat-cars-in-iran"
     ],
-    "image": "assets/images/cars/Fiat_Siena.jpg"
+    "image": "assets/images/cars_webp/Fiat_Siena.webp"
   },
   {
     "id": "Fiat_Palio",
@@ -3751,7 +3751,7 @@
     "sources": [
       "https://www.media.stellantis.com/em-en/fiat/press/fiat-auto-and-pidf-announce-agreement-to-manufacture-fiat-cars-in-iran"
     ],
-    "image": "assets/images/cars/Fiat_Palio.jpg"
+    "image": "assets/images/cars_webp/Fiat_Palio.webp"
   },
   {
     "id": "Fiat_500",
@@ -3768,7 +3768,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Fiat_500.jpg"
+    "image": "assets/images/cars_webp/Fiat_500.webp"
   },
   {
     "id": "Lamari_Echo",
@@ -3785,7 +3785,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Lamari_Echo.jpg"
+    "image": "assets/images/cars_webp/Lamari_Echo.webp"
   },
   {
     "id": "Lamari_Eama",
@@ -3803,7 +3803,7 @@
       "https://car.ir/prices",
       "https://forthing.com.tr/t5-evo/"
     ],
-    "image": "assets/images/cars/Lamari_Eama.jpg"
+    "image": "assets/images/cars_webp/Lamari_Eama.webp"
   },
   {
     "id": "Lamari_Eama_HEV",
@@ -3821,7 +3821,7 @@
       "https://car.ir/prices",
       "https://bestsellingcarsblog.com/2026/01/iran-full-year-2025-market-up-to-1-2-million-units-saipa-atlas-and-iran-khodro-reera-land/"
     ],
-    "image": "assets/images/cars/Lamari_Eama_HEV.jpg"
+    "image": "assets/images/cars_webp/Lamari_Eama_HEV.webp"
   },
   {
     "id": "Lamaco_Flo",
@@ -3838,7 +3838,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Lamaco_Flo.jpg"
+    "image": "assets/images/cars_webp/Lamaco_Flo.webp"
   },
   {
     "id": "Lucano_L7",
@@ -3856,7 +3856,7 @@
       "https://car.ir/prices?page=1",
       "https://bestsellingcarsblog.com/2026/01/iran-full-year-2025-market-up-to-1-2-million-units-saipa-atlas-and-iran-khodro-reera-land/"
     ],
-    "image": "assets/images/cars/Lucano_L7.jpg"
+    "image": "assets/images/cars_webp/Lucano_L7.webp"
   },
   {
     "id": "Lucano_L8",
@@ -3873,7 +3873,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Lucano_L8.jpg"
+    "image": "assets/images/cars_webp/Lucano_L8.webp"
   },
   {
     "id": "Lifan_X50",
@@ -3890,7 +3890,7 @@
     "sources": [
       "https://www.khodrobank.com/Cars/%D9%84%DB%8C%D9%81%D8%A7%D9%86"
     ],
-    "image": "assets/images/cars/Lifan_X50.jpg"
+    "image": "assets/images/cars_webp/Lifan_X50.webp"
   },
   {
     "id": "Lifan_X60",
@@ -3907,7 +3907,7 @@
     "sources": [
       "https://www.khodrobank.com/Cars/%D9%84%DB%8C%D9%81%D8%A7%D9%86"
     ],
-    "image": "assets/images/cars/Lifan_X60.jpg"
+    "image": "assets/images/cars_webp/Lifan_X60.webp"
   },
   {
     "id": "Lifan_520",
@@ -3924,7 +3924,7 @@
     "sources": [
       "https://www.khodrobank.com/Cars/%D9%84%DB%8C%D9%81%D8%A7%D9%86"
     ],
-    "image": "assets/images/cars/Lifan_520.jpg"
+    "image": "assets/images/cars_webp/Lifan_520.webp"
   },
   {
     "id": "Lifan_620",
@@ -3941,7 +3941,7 @@
     "sources": [
       "https://www.khodrobank.com/Cars/%D9%84%DB%8C%D9%81%D8%A7%D9%86"
     ],
-    "image": "assets/images/cars/Lifan_620.jpg"
+    "image": "assets/images/cars_webp/Lifan_620.webp"
   },
   {
     "id": "Lifan_820",
@@ -3958,7 +3958,7 @@
     "sources": [
       "https://www.khodrobank.com/Cars/%D9%84%DB%8C%D9%81%D8%A7%D9%86"
     ],
-    "image": "assets/images/cars/Lifan_820.jpg"
+    "image": "assets/images/cars_webp/Lifan_820.webp"
   },
   {
     "id": "Leapmotor_T03",
@@ -3975,7 +3975,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Leapmotor_T03.jpg"
+    "image": "assets/images/cars_webp/Leapmotor_T03.webp"
   },
   {
     "id": "Manyan_Terra",
@@ -3992,7 +3992,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Manyan_Terra.jpg"
+    "image": "assets/images/cars_webp/Manyan_Terra.webp"
   },
   {
     "id": "Morattab_Pazhan",
@@ -4009,7 +4009,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Morattab_Pazhan.jpg"
+    "image": "assets/images/cars_webp/Morattab_Pazhan.webp"
   },
   {
     "id": "Mercedes_Benz_C_Class",
@@ -4026,7 +4026,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Mercedes_Benz_C_Class.jpg"
+    "image": "assets/images/cars_webp/Mercedes_Benz_C_Class.webp"
   },
   {
     "id": "Bahman_Mazda_2",
@@ -4043,7 +4043,7 @@
     "sources": [
       "https://car.ir/bahman"
     ],
-    "image": "assets/images/cars/Bahman_Mazda_2.jpg"
+    "image": "assets/images/cars_webp/Bahman_Mazda_2.webp"
   },
   {
     "id": "Mazda_3",
@@ -4061,7 +4061,7 @@
       "https://www.saadatrent.com/mag/iran/imported-cars-list/",
       "https://car.ir/prices?page=1"
     ],
-    "image": "assets/images/cars/Mazda_3.jpg"
+    "image": "assets/images/cars_webp/Mazda_3.webp"
   },
   {
     "id": "Bahman_Mazda_323",
@@ -4078,7 +4078,7 @@
     "sources": [
       "https://car.ir/bahman"
     ],
-    "image": "assets/images/cars/Bahman_Mazda_323.jpg"
+    "image": "assets/images/cars_webp/Bahman_Mazda_323.webp"
   },
   {
     "id": "Bahman_Mazda_626",
@@ -4095,7 +4095,7 @@
     "sources": [
       "https://car.ir/bahman"
     ],
-    "image": "assets/images/cars/Bahman_Mazda_626.jpg"
+    "image": "assets/images/cars_webp/Bahman_Mazda_626.webp"
   },
   {
     "id": "Mazda_929",
@@ -4112,7 +4112,7 @@
     "sources": [
       "https://car.ir/mazda"
     ],
-    "image": "assets/images/cars/Mazda_929.jpg"
+    "image": "assets/images/cars_webp/Mazda_929.webp"
   },
   {
     "id": "Maxus_Clout",
@@ -4129,7 +4129,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Maxus_Clout.jpg"
+    "image": "assets/images/cars_webp/Maxus_Clout.webp"
   },
   {
     "id": "Maxus_Star_H",
@@ -4146,7 +4146,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Maxus_Star_H.jpg"
+    "image": "assets/images/cars_webp/Maxus_Star_H.webp"
   },
   {
     "id": "Maxus_Tiarra",
@@ -4163,7 +4163,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Maxus_Tiarra.jpg"
+    "image": "assets/images/cars_webp/Maxus_Tiarra.webp"
   },
   {
     "id": "Mitsubishi_ASX",
@@ -4180,7 +4180,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Mitsubishi_ASX.jpg"
+    "image": "assets/images/cars_webp/Mitsubishi_ASX.webp"
   },
   {
     "id": "Mitsubishi_Outlander",
@@ -4197,7 +4197,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Mitsubishi_Outlander.jpg"
+    "image": "assets/images/cars_webp/Mitsubishi_Outlander.webp"
   },
   {
     "id": "Mitsubishi_Eclipse_Cross",
@@ -4214,7 +4214,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Mitsubishi_Eclipse_Cross.jpg"
+    "image": "assets/images/cars_webp/Mitsubishi_Eclipse_Cross.webp"
   },
   {
     "id": "Mitsubishi_Lancer",
@@ -4232,24 +4232,24 @@
       "https://www.forsatnet.ir/images/pdf/13961009_all.pdf",
       "https://www.digiato.com/car-news/mitsubishi-outlander-and-kia-sportage-are-most-popular-imported-cars"
     ],
-    "image": "assets/images/cars/Mitsubishi_Lancer.jpg"
+    "image": "assets/images/cars_webp/Mitsubishi_Lancer.webp"
   },
   {
     "id": "Mitsubishi_Pajero",
     "name": "میتسوبیشی پاجرو",
-    "brand": "Bahman",
-    "brandRaw": "میتسوبیشی/بهمن",
+    "brand": "Mitsubishi",
+    "brandRaw": "Mitsubishi؛ وارداتی و مونتاژ گروه بهمن",
     "body": "suv",
     "bodyRaw": "شاسی‌بلند آفرودی بنزینی",
     "market": "discontinued",
-    "statusRaw": "مونتاژ گروه بهمن در ایران متوقف شده و در بازار کارکرده حضور دارد.",
+    "statusRaw": "نمونه‌های وارداتی قدیمی و نسل دوم مونتاژی گروه بهمن؛ تولید و مونتاژ متوقف شده و خودرو در بازار کارکرده حضور دارد.",
     "fuel": "petrol",
-    "description": "پاجرو شاسی‌بلند آفرودی شناخته‌شده‌ای است که نمونه‌های مونتاژی آن در ایران به توانایی خارج جاده، دوام و کابین جادار شهرت دارند.",
-    "note": "نسل، موتور و سیستم انتقال نیرو تفاوت‌های مهم نمونه‌های وارداتی و مونتاژی هستند.",
+    "description": "پاجرو شاسی‌بلند آفرودی میتسوبیشی است؛ نسل دوم آن در ایران محبوب شد و نمونه‌هایی نیز توسط گروه بهمن مونتاژ شدند.",
+    "note": "نسل، موتور و سیستم انتقال نیرو تفاوت‌های مهم نمونه‌های وارداتی و مونتاژی هستند؛ تصویر نمایی از نسل دوم است.",
     "sources": [
       "https://car.ir/400-mitsubishi-pajero-bahmanmotor"
     ],
-    "image": "assets/images/cars/Mitsubishi_Pajero.jpg"
+    "image": "assets/images/cars_webp/Mitsubishi_Pajero.webp"
   },
   {
     "id": "Nissan_Altima",
@@ -4266,7 +4266,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Nissan_Altima.jpg"
+    "image": "assets/images/cars_webp/Nissan_Altima.webp"
   },
   {
     "id": "Nissan_XTrail",
@@ -4284,7 +4284,7 @@
       "https://car.ir/prices",
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Nissan_XTrail.jpg"
+    "image": "assets/images/cars_webp/Nissan_XTrail.webp"
   },
   {
     "id": "Nissan_Teana",
@@ -4301,7 +4301,7 @@
     "sources": [
       "https://akharinkhodro.ir/cars/nissan/nissan-teana/"
     ],
-    "image": "assets/images/cars/Nissan_Teana.jpg"
+    "image": "assets/images/cars_webp/Nissan_Teana.webp"
   },
   {
     "id": "Nissan_Juke",
@@ -4319,7 +4319,7 @@
       "https://car.ir/nissan",
       "https://gadgetnews.net/551027/nissan-products-in-iran-car-market/"
     ],
-    "image": "assets/images/cars/Nissan_Juke.jpg"
+    "image": "assets/images/cars_webp/Nissan_Juke.webp"
   },
   {
     "id": "Nissan_Sunny",
@@ -4337,7 +4337,7 @@
       "https://car.ir/nissan",
       "https://car.ir/prices/nissan"
     ],
-    "image": "assets/images/cars/Nissan_Sunny.jpg"
+    "image": "assets/images/cars_webp/Nissan_Sunny.webp"
   },
   {
     "id": "Nissan_Seranza",
@@ -4355,7 +4355,7 @@
       "https://akharinkhodro.ir/history/parskhodro-history/",
       "https://parscampers.ir/product/%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%86%DB%8C%D8%B3%D8%A7%D9%86-seranza-%D8%AF%D9%86%D8%AF%D9%87-%D8%A7%DB%8C-%D8%B3%D8%A7%D9%84-2000/"
     ],
-    "image": "assets/images/cars/Nissan_Seranza.jpg"
+    "image": "assets/images/cars_webp/Nissan_Seranza.webp"
   },
   {
     "id": "Nissan_Sentra",
@@ -4372,7 +4372,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Nissan_Sentra.jpg"
+    "image": "assets/images/cars_webp/Nissan_Sentra.webp"
   },
   {
     "id": "Nissan_Sylphy",
@@ -4390,7 +4390,7 @@
       "https://car.ir/prices",
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Nissan_Sylphy.jpg"
+    "image": "assets/images/cars_webp/Nissan_Sylphy.webp"
   },
   {
     "id": "Nissan_Qashqai",
@@ -4407,7 +4407,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Nissan_Qashqai.jpg"
+    "image": "assets/images/cars_webp/Nissan_Qashqai.webp"
   },
   {
     "id": "Nissan_Maxima",
@@ -4424,7 +4424,7 @@
     "sources": [
       "https://car.ir/nissan-maxima"
     ],
-    "image": "assets/images/cars/Nissan_Maxima.jpg"
+    "image": "assets/images/cars_webp/Nissan_Maxima.webp"
   },
   {
     "id": "Nissan_Murano",
@@ -4442,7 +4442,7 @@
       "https://car.ir/nissan",
       "https://www.mashin3.com/car/nissan/murano-2012"
     ],
-    "image": "assets/images/cars/Nissan_Murano.jpg"
+    "image": "assets/images/cars_webp/Nissan_Murano.webp"
   },
   {
     "id": "Nissan_Patrol",
@@ -4459,7 +4459,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Nissan_Patrol.jpg"
+    "image": "assets/images/cars_webp/Nissan_Patrol.webp"
   },
   {
     "id": "Nissan_Pickup_D22",
@@ -4476,7 +4476,7 @@
     "sources": [
       "https://1car.ir/ns-15589"
     ],
-    "image": "assets/images/cars/Nissan_Pickup_D22.jpg"
+    "image": "assets/images/cars_webp/Nissan_Pickup_D22.webp"
   },
   {
     "id": "Nissan_Kicks",
@@ -4494,7 +4494,7 @@
       "https://car.ir/prices/nissan",
       "https://car.ir/nissan"
     ],
-    "image": "assets/images/cars/Nissan_Kicks.jpg"
+    "image": "assets/images/cars_webp/Nissan_Kicks.webp"
   },
   {
     "id": "Hafei_Lobo_1100",
@@ -4511,7 +4511,7 @@
     "sources": [
       "https://car.ir/kermanmotor-kmc"
     ],
-    "image": "assets/images/cars/Hafei_Lobo_1100.jpg"
+    "image": "assets/images/cars_webp/Hafei_Lobo_1100.webp"
   },
   {
     "id": "Bahman_Haval_H2",
@@ -4528,7 +4528,7 @@
     "sources": [
       "https://car.ir/bahman"
     ],
-    "image": "assets/images/cars/Bahman_Haval_H2.jpg"
+    "image": "assets/images/cars_webp/Bahman_Haval_H2.webp"
   },
   {
     "id": "Haval_H6_HEV",
@@ -4545,7 +4545,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Haval_H6_HEV.jpg"
+    "image": "assets/images/cars_webp/Haval_H6_HEV.webp"
   },
   {
     "id": "Bahman_Haval_H9",
@@ -4562,7 +4562,7 @@
     "sources": [
       "https://car.ir/bahman"
     ],
-    "image": "assets/images/cars/Bahman_Haval_H9.jpg"
+    "image": "assets/images/cars_webp/Bahman_Haval_H9.webp"
   },
   {
     "id": "Haima_7X",
@@ -4580,7 +4580,7 @@
       "https://car.ir/prices/iran-khodro",
       "https://saadatrent.com/mag/iran/iranian-cars/"
     ],
-    "image": "assets/images/cars/Haima_7X.jpg"
+    "image": "assets/images/cars_webp/Haima_7X.webp"
   },
   {
     "id": "Haima_8S",
@@ -4598,7 +4598,7 @@
       "https://car.ir/prices/iran-khodro",
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Haima_8S.jpg"
+    "image": "assets/images/cars_webp/Haima_8S.webp"
   },
   {
     "id": "Haima_S5",
@@ -4616,7 +4616,7 @@
       "https://car.ir/prices/iran-khodro",
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Haima_S5.jpg"
+    "image": "assets/images/cars_webp/Haima_S5.webp"
   },
   {
     "id": "Haima_S7",
@@ -4634,7 +4634,7 @@
       "https://car.ir/prices/iran-khodro",
       "https://saadatrent.com/mag/iran/iranian-cars/"
     ],
-    "image": "assets/images/cars/Haima_S7.jpg"
+    "image": "assets/images/cars_webp/Haima_S7.webp"
   },
   {
     "id": "Honda_CRV",
@@ -4651,7 +4651,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Honda_CRV.jpg"
+    "image": "assets/images/cars_webp/Honda_CRV.webp"
   },
   {
     "id": "Honda_HR_V",
@@ -4668,7 +4668,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Honda_HR_V.jpg"
+    "image": "assets/images/cars_webp/Honda_HR_V.webp"
   },
   {
     "id": "Honda_ZR_V",
@@ -4685,7 +4685,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Honda_ZR_V.jpg"
+    "image": "assets/images/cars_webp/Honda_ZR_V.webp"
   },
   {
     "id": "Honda_Civic",
@@ -4702,7 +4702,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Honda_Civic.jpg"
+    "image": "assets/images/cars_webp/Honda_Civic.webp"
   },
   {
     "id": "Hongqi_E_QM5",
@@ -4719,7 +4719,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Hongqi_E_QM5.jpg"
+    "image": "assets/images/cars_webp/Hongqi_E_QM5.webp"
   },
   {
     "id": "Hongqi_H5",
@@ -4736,7 +4736,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Hongqi_H5.jpg"
+    "image": "assets/images/cars_webp/Hongqi_H5.webp"
   },
   {
     "id": "Hyundai_H1",
@@ -4754,7 +4754,7 @@
       "https://car.ir/hyundai",
       "https://www.yadakkia.com/kinds-of-hyundai-cars-in-iran/"
     ],
-    "image": "assets/images/cars/Hyundai_H1.jpg"
+    "image": "assets/images/cars_webp/Hyundai_H1.webp"
   },
   {
     "id": "Hyundai_i10",
@@ -4771,7 +4771,7 @@
     "sources": [
       "https://www.digiato.com/article/2017/01/03/%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D9%82%DB%8C%D9%85%D8%AA-%D9%87%DB%8C%D9%88%D9%86%D8%AF%D8%A7%DB%8C-i10-%D9%88-%D9%87%DB%8C%D9%88%D9%86%D8%AF%D8%A7%DB%8C-i20-%D9%85%D9%88%D9%86%D8%AA%D8%A7%DA%98%DB%8C"
     ],
-    "image": "assets/images/cars/Hyundai_i10.jpg"
+    "image": "assets/images/cars_webp/Hyundai_i10.webp"
   },
   {
     "id": "Hyundai_i20",
@@ -4788,7 +4788,7 @@
     "sources": [
       "https://car.ir/156-hyundai-i20-kermanmotor"
     ],
-    "image": "assets/images/cars/Hyundai_i20.jpg"
+    "image": "assets/images/cars_webp/Hyundai_i20.webp"
   },
   {
     "id": "Hyundai_i30",
@@ -4806,7 +4806,7 @@
       "https://car.ir/hyundai",
       "https://www.yadakkia.com/kinds-of-hyundai-cars-in-iran/"
     ],
-    "image": "assets/images/cars/Hyundai_i30.jpg"
+    "image": "assets/images/cars_webp/Hyundai_i30.webp"
   },
   {
     "id": "Hyundai_i40",
@@ -4824,7 +4824,7 @@
       "https://car.ir/hyundai",
       "https://www.yadakkia.com/kinds-of-hyundai-cars-in-iran/"
     ],
-    "image": "assets/images/cars/Hyundai_i40.jpg"
+    "image": "assets/images/cars_webp/Hyundai_i40.webp"
   },
   {
     "id": "Hyundai_Azera",
@@ -4842,7 +4842,7 @@
       "https://car.ir/news/32214-hyundai-azera-return",
       "https://car.ir/hyundai"
     ],
-    "image": "assets/images/cars/Hyundai_Azera.jpg"
+    "image": "assets/images/cars_webp/Hyundai_Azera.webp"
   },
   {
     "id": "Hyundai_Avante",
@@ -4859,7 +4859,7 @@
     "sources": [
       "https://www.kermanmotor.com/"
     ],
-    "image": "assets/images/cars/Hyundai_Avante.jpg"
+    "image": "assets/images/cars_webp/Hyundai_Avante.webp"
   },
   {
     "id": "Hyundai_Ioniq_5",
@@ -4876,7 +4876,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Hyundai_Ioniq_5.jpg"
+    "image": "assets/images/cars_webp/Hyundai_Ioniq_5.webp"
   },
   {
     "id": "Hyundai_Elantra",
@@ -4894,7 +4894,7 @@
       "https://car.ir/prices/hyundai",
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Hyundai_Elantra.jpg"
+    "image": "assets/images/cars_webp/Hyundai_Elantra.webp"
   },
   {
     "id": "Hyundai_Accent",
@@ -4911,7 +4911,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Hyundai_Accent.jpg"
+    "image": "assets/images/cars_webp/Hyundai_Accent.webp"
   },
   {
     "id": "Hyundai_Tucson",
@@ -4929,7 +4929,7 @@
       "https://car.ir/news/30865-hyundai-tucson-kia-sportage-price",
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Hyundai_Tucson.jpg"
+    "image": "assets/images/cars_webp/Hyundai_Tucson.webp"
   },
   {
     "id": "Hyundai_Genesis",
@@ -4946,7 +4946,7 @@
     "sources": [
       "https://car.ir/hyundai"
     ],
-    "image": "assets/images/cars/Hyundai_Genesis.jpg"
+    "image": "assets/images/cars_webp/Hyundai_Genesis.webp"
   },
   {
     "id": "Hyundai_Genesis_Coupe",
@@ -4964,7 +4964,7 @@
       "https://car.ir/hyundai",
       "https://z4car.com/price/hyundai/%D9%82%DB%8C%D9%85%D8%AA-%D9%87%DB%8C%D9%88%D9%86%D8%AF%D8%A7%DB%8C-%D8%AC%D9%86%D8%B3%DB%8C%D8%B3-%DA%A9%D9%88%D9%BE%D9%87-%D9%85%D8%AF%D9%84-%DB%B2%DB%B0%DB%B1%DB%B0-%DB%B2%DB%B0%DB%B1%DB%B2"
     ],
-    "image": "assets/images/cars/Hyundai_Genesis_Coupe.jpg"
+    "image": "assets/images/cars_webp/Hyundai_Genesis_Coupe.webp"
   },
   {
     "id": "Hyundai_Santa_Fe",
@@ -4981,7 +4981,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Hyundai_Santa_Fe.jpg"
+    "image": "assets/images/cars_webp/Hyundai_Santa_Fe.webp"
   },
   {
     "id": "Hyundai_Sonata",
@@ -4998,7 +4998,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Hyundai_Sonata.jpg"
+    "image": "assets/images/cars_webp/Hyundai_Sonata.webp"
   },
   {
     "id": "Hyundai_Veracruz",
@@ -5016,7 +5016,7 @@
       "https://car.ir/hyundai",
       "https://www.yadakkia.com/kinds-of-hyundai-cars-in-iran/"
     ],
-    "image": "assets/images/cars/Hyundai_Veracruz.jpg"
+    "image": "assets/images/cars_webp/Hyundai_Veracruz.webp"
   },
   {
     "id": "Hyundai_Verna",
@@ -5033,7 +5033,7 @@
     "sources": [
       "https://www.kermanmotor.com/"
     ],
-    "image": "assets/images/cars/Hyundai_Verna.jpg"
+    "image": "assets/images/cars_webp/Hyundai_Verna.webp"
   },
   {
     "id": "Hyundai_Veloster",
@@ -5051,7 +5051,7 @@
       "https://car.ir/hyundai",
       "https://www.yadakkia.com/kinds-of-hyundai-cars-in-iran/"
     ],
-    "image": "assets/images/cars/Hyundai_Veloster.jpg"
+    "image": "assets/images/cars_webp/Hyundai_Veloster.webp"
   },
   {
     "id": "Hyundai_Palisade",
@@ -5068,7 +5068,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Hyundai_Palisade.jpg"
+    "image": "assets/images/cars_webp/Hyundai_Palisade.webp"
   },
   {
     "id": "Hyundai_Kona",
@@ -5085,7 +5085,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Hyundai_Kona.jpg"
+    "image": "assets/images/cars_webp/Hyundai_Kona.webp"
   },
   {
     "id": "Jeep_Simorgh",
@@ -5103,7 +5103,7 @@
       "https://www.sarpoosh.com/car-news/car-terms/pars-khodro-company970323.html",
       "https://akharinkhodro.ir/history/parskhodro-history/"
     ],
-    "image": "assets/images/cars/Jeep_Simorgh.jpg"
+    "image": "assets/images/cars_webp/Jeep_Simorgh.webp"
   },
   {
     "id": "Mazda_1000",
@@ -5121,7 +5121,7 @@
       "https://car.ir/mazda",
       "https://car.ir/bahman"
     ],
-    "image": "assets/images/cars/Mazda_1000.jpg"
+    "image": "assets/images/cars_webp/Mazda_1000.webp"
   },
   {
     "id": "Mazda_Pickup_1600",
@@ -5138,7 +5138,7 @@
     "sources": [
       "https://www.bahman.ir/"
     ],
-    "image": "assets/images/cars/Mazda_Pickup_1600.jpg"
+    "image": "assets/images/cars_webp/Mazda_Pickup_1600.webp"
   },
   {
     "id": "Mazda_Pickup_2000",
@@ -5155,7 +5155,7 @@
     "sources": [
       "https://hpmirdamadi.blogfa.com/post/96"
     ],
-    "image": "assets/images/cars/Mazda_Pickup_2000.jpg"
+    "image": "assets/images/cars_webp/Mazda_Pickup_2000.webp"
   },
   {
     "id": "Venucia_D60_Plus",
@@ -5172,7 +5172,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Venucia_D60_Plus.jpg"
+    "image": "assets/images/cars_webp/Venucia_D60_Plus.webp"
   },
   {
     "id": "Venucia_Star",
@@ -5189,7 +5189,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Venucia_Star.jpg"
+    "image": "assets/images/cars_webp/Venucia_Star.webp"
   },
   {
     "id": "Venucia_V_Online",
@@ -5206,7 +5206,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Venucia_V_Online.jpg"
+    "image": "assets/images/cars_webp/Venucia_V_Online.webp"
   },
   {
     "id": "Venucia_V_Online_Hybrid",
@@ -5223,7 +5223,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Venucia_V_Online_Hybrid.jpg"
+    "image": "assets/images/cars_webp/Venucia_V_Online_Hybrid.webp"
   },
   {
     "id": "Pars_Khodro_Roniz",
@@ -5240,7 +5240,7 @@
     "sources": [
       "https://car.ir/saipa"
     ],
-    "image": "assets/images/cars/Pars_Khodro_Roniz.jpg"
+    "image": "assets/images/cars_webp/Pars_Khodro_Roniz.webp"
   },
   {
     "id": "Proton_Gen2",
@@ -5258,7 +5258,7 @@
       "https://www.iranproton.com/proton?orderby=5",
       "https://en.wikipedia.org/wiki/Zagross_Khodro"
     ],
-    "image": "assets/images/cars/Proton_Gen2.jpg"
+    "image": "assets/images/cars_webp/Proton_Gen2.webp"
   },
   {
     "id": "Proton_Impian",
@@ -5276,7 +5276,7 @@
       "https://car.ir/510-proton-impian-manual",
       "https://www.iranproton.com/proton?orderby=5"
     ],
-    "image": "assets/images/cars/Proton_Impian.jpg"
+    "image": "assets/images/cars_webp/Proton_Impian.webp"
   },
   {
     "id": "Proton_Wira",
@@ -5294,7 +5294,7 @@
       "https://www.iranproton.com/proton?orderby=5",
       "https://en.wikipedia.org/wiki/Zagross_Khodro"
     ],
-    "image": "assets/images/cars/Proton_Wira.jpg"
+    "image": "assets/images/cars_webp/Proton_Wira.webp"
   },
   {
     "id": "Peugeot_RD",
@@ -5311,7 +5311,7 @@
     "sources": [
       "https://car.ir/iran-khodro"
     ],
-    "image": "assets/images/cars/Peugeot_RD.jpg"
+    "image": "assets/images/cars_webp/Peugeot_RD.webp"
   },
   {
     "id": "Peugeot_Roa",
@@ -5328,7 +5328,7 @@
     "sources": [
       "https://car.ir/iran-khodro"
     ],
-    "image": "assets/images/cars/Peugeot_Roa.jpg"
+    "image": "assets/images/cars_webp/Peugeot_Roa.webp"
   },
   {
     "id": "Peugeot_Pars",
@@ -5346,7 +5346,7 @@
       "https://bestsellingcarsblog.com/2026/01/iran-full-year-2025-market-up-to-1-2-million-units-saipa-atlas-and-iran-khodro-reera-land/",
       "https://car.ir/prices/iran-khodro"
     ],
-    "image": "assets/images/cars/Peugeot_Pars.jpg"
+    "image": "assets/images/cars_webp/Peugeot_Pars.webp"
   },
   {
     "id": "Peugeot_2008",
@@ -5363,7 +5363,7 @@
     "sources": [
       "https://car.ir/iran-khodro"
     ],
-    "image": "assets/images/cars/Peugeot_2008.jpg"
+    "image": "assets/images/cars_webp/Peugeot_2008.webp"
   },
   {
     "id": "Peugeot_205",
@@ -5380,7 +5380,7 @@
     "sources": [
       "https://ru.wikipedia.org/wiki/Iran_Khodro"
     ],
-    "image": "assets/images/cars/Peugeot_205.jpg"
+    "image": "assets/images/cars_webp/Peugeot_205.webp"
   },
   {
     "id": "Peugeot_206",
@@ -5398,7 +5398,7 @@
       "https://bestsellingcarsblog.com/2026/01/iran-full-year-2025-market-up-to-1-2-million-units-saipa-atlas-and-iran-khodro-reera-land/",
       "https://car.ir/prices/iran-khodro"
     ],
-    "image": "assets/images/cars/Peugeot_206.jpg"
+    "image": "assets/images/cars_webp/Peugeot_206.webp"
   },
   {
     "id": "Peugeot_206_Sedan",
@@ -5415,7 +5415,7 @@
     "sources": [
       "https://car.ir/iran-khodro"
     ],
-    "image": "assets/images/cars/Peugeot_206_Sedan.jpg"
+    "image": "assets/images/cars_webp/Peugeot_206_Sedan.webp"
   },
   {
     "id": "Peugeot_207i",
@@ -5433,7 +5433,7 @@
       "https://saadatrent.com/mag/iran/iranian-cars/",
       "https://car.ir/prices/iran-khodro"
     ],
-    "image": "assets/images/cars/Peugeot_207i.jpg"
+    "image": "assets/images/cars_webp/Peugeot_207i.webp"
   },
   {
     "id": "Peugeot_301",
@@ -5450,7 +5450,7 @@
     "sources": [
       "https://car.ir/iran-khodro"
     ],
-    "image": "assets/images/cars/Peugeot_301.jpg"
+    "image": "assets/images/cars_webp/Peugeot_301.webp"
   },
   {
     "id": "Peugeot_404",
@@ -5468,7 +5468,7 @@
       "https://car.ir/peugeot",
       "https://www.sarpoosh.com/car-news/car-automobile/car-automobile980904241.html"
     ],
-    "image": "assets/images/cars/Peugeot_404.jpg"
+    "image": "assets/images/cars_webp/Peugeot_404.webp"
   },
   {
     "id": "Peugeot_405",
@@ -5486,7 +5486,7 @@
       "https://bestsellingcarsblog.com/2026/01/iran-full-year-2025-market-up-to-1-2-million-units-saipa-atlas-and-iran-khodro-reera-land/",
       "https://car.ir/prices/iran-khodro"
     ],
-    "image": "assets/images/cars/Peugeot_405.jpg"
+    "image": "assets/images/cars_webp/Peugeot_405.webp"
   },
   {
     "id": "Peugeot_407",
@@ -5503,7 +5503,7 @@
     "sources": [
       "https://car.ir/iran-khodro"
     ],
-    "image": "assets/images/cars/Peugeot_407.jpg"
+    "image": "assets/images/cars_webp/Peugeot_407.webp"
   },
   {
     "id": "Peugeot_504",
@@ -5521,7 +5521,7 @@
       "https://car.ir/peugeot",
       "https://www.sarpoosh.com/car-news/car-automobile/car-automobile980904241.html"
     ],
-    "image": "assets/images/cars/Peugeot_504.jpg"
+    "image": "assets/images/cars_webp/Peugeot_504.webp"
   },
   {
     "id": "Iran_Khodro_Peykan",
@@ -5538,7 +5538,7 @@
     "sources": [
       "https://car.ir/iran-khodro"
     ],
-    "image": "assets/images/cars/Iran_Khodro_Peykan.jpg"
+    "image": "assets/images/cars_webp/Iran_Khodro_Peykan.webp"
   },
   {
     "id": "Pars_Khodro_Rich",
@@ -5555,7 +5555,7 @@
     "sources": [
       "https://www.parskhodro.ir/"
     ],
-    "image": "assets/images/cars/Pars_Khodro_Rich.jpg"
+    "image": "assets/images/cars_webp/Pars_Khodro_Rich.webp"
   },
   {
     "id": "Changan_Alsvin",
@@ -5572,7 +5572,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Changan_Alsvin.jpg"
+    "image": "assets/images/cars_webp/Changan_Alsvin.webp"
   },
   {
     "id": "Changan_CS15",
@@ -5589,7 +5589,7 @@
     "sources": [
       "https://car.ir/saipa"
     ],
-    "image": "assets/images/cars/Changan_CS15.jpg"
+    "image": "assets/images/cars_webp/Changan_CS15.webp"
   },
   {
     "id": "Changan_CS35",
@@ -5606,7 +5606,7 @@
     "sources": [
       "https://car.ir/saipa"
     ],
-    "image": "assets/images/cars/Changan_CS35.jpg"
+    "image": "assets/images/cars_webp/Changan_CS35.webp"
   },
   {
     "id": "Changan_CS35_Plus",
@@ -5623,7 +5623,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Changan_CS35_Plus.jpg"
+    "image": "assets/images/cars_webp/Changan_CS35_Plus.webp"
   },
   {
     "id": "Changan_CS55_Plus",
@@ -5640,7 +5640,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Changan_CS55_Plus.jpg"
+    "image": "assets/images/cars_webp/Changan_CS55_Plus.webp"
   },
   {
     "id": "Changan_CS75_Plus",
@@ -5657,7 +5657,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Changan_CS75_Plus.jpg"
+    "image": "assets/images/cars_webp/Changan_CS75_Plus.webp"
   },
   {
     "id": "Changan_Uni_K",
@@ -5674,7 +5674,7 @@
     "sources": [
       "https://car.ir/saipa"
     ],
-    "image": "assets/images/cars/Changan_Uni_K.jpg"
+    "image": "assets/images/cars_webp/Changan_Uni_K.webp"
   },
   {
     "id": "Changan_Eado",
@@ -5691,7 +5691,7 @@
     "sources": [
       "https://car.ir/saipa"
     ],
-    "image": "assets/images/cars/Changan_Eado.jpg"
+    "image": "assets/images/cars_webp/Changan_Eado.webp"
   },
   {
     "id": "Chery_Arrizo_5",
@@ -5708,7 +5708,7 @@
     "sources": [
       "https://shirazmvm.com/"
     ],
-    "image": "assets/images/cars/Chery_Arrizo_5.jpg"
+    "image": "assets/images/cars_webp/Chery_Arrizo_5.webp"
   },
   {
     "id": "Chery_Arrizo_5_Sport",
@@ -5726,7 +5726,7 @@
       "https://iranev.net/importer/mvm/",
       "https://car.ir/prices/mvm"
     ],
-    "image": "assets/images/cars/Chery_Arrizo_5_Sport.jpg"
+    "image": "assets/images/cars_webp/Chery_Arrizo_5_Sport.webp"
   },
   {
     "id": "Chery_Arrizo_6",
@@ -5743,7 +5743,7 @@
     "sources": [
       "https://shirazmvm.com/"
     ],
-    "image": "assets/images/cars/Chery_Arrizo_6.jpg"
+    "image": "assets/images/cars_webp/Chery_Arrizo_6.webp"
   },
   {
     "id": "Chery_Tiggo_4_Pro",
@@ -5760,7 +5760,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Chery_Tiggo_4_Pro.jpg"
+    "image": "assets/images/cars_webp/Chery_Tiggo_4_Pro.webp"
   },
   {
     "id": "Chery_Tiggo_5",
@@ -5777,7 +5777,7 @@
     "sources": [
       "https://car.ir/prices/mvm"
     ],
-    "image": "assets/images/cars/Chery_Tiggo_5.jpg"
+    "image": "assets/images/cars_webp/Chery_Tiggo_5.webp"
   },
   {
     "id": "Chery_Tiggo_7",
@@ -5794,7 +5794,7 @@
     "sources": [
       "https://car.ir/prices/mvm"
     ],
-    "image": "assets/images/cars/Chery_Tiggo_7.jpg"
+    "image": "assets/images/cars_webp/Chery_Tiggo_7.webp"
   },
   {
     "id": "Chery_Tiggo_8_Pro",
@@ -5811,7 +5811,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Chery_Tiggo_8_Pro.jpg"
+    "image": "assets/images/cars_webp/Chery_Tiggo_8_Pro.webp"
   },
   {
     "id": "Chery_Tiggo_8_Pro_e+",
@@ -5828,7 +5828,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Chery_Tiggo_8_Pro_e+.jpg"
+    "image": "assets/images/cars_webp/Chery_Tiggo_8_Pro_e+.webp"
   },
   {
     "id": "Chery_Arrizo_6_Pro",
@@ -5846,7 +5846,7 @@
       "https://iranev.net/importer/mvm/",
       "https://car.ir/prices/mvm"
     ],
-    "image": "assets/images/cars/Chery_Arrizo_6_Pro.jpg"
+    "image": "assets/images/cars_webp/Chery_Arrizo_6_Pro.webp"
   },
   {
     "id": "Chery_Tiggo_7_Pro",
@@ -5864,7 +5864,7 @@
       "https://car.ir/prices/mvm",
       "https://car.ir/iran-khodro"
     ],
-    "image": "assets/images/cars/Chery_Tiggo_7_Pro.jpg"
+    "image": "assets/images/cars_webp/Chery_Tiggo_7_Pro.webp"
   },
   {
     "id": "Cadillac_Iran",
@@ -5882,7 +5882,7 @@
       "https://www.sarpoosh.com/car-news/car-terms/pars-khodro-company970323.html",
       "https://en.wikipedia.org/wiki/Pars_Khodro"
     ],
-    "image": "assets/images/cars/Cadillac_Iran.jpg"
+    "image": "assets/images/cars_webp/Cadillac_Iran.webp"
   },
   {
     "id": "Bahman_Capra_2",
@@ -5899,7 +5899,7 @@
     "sources": [
       "https://car.ir/bahman"
     ],
-    "image": "assets/images/cars/Bahman_Capra_2.jpg"
+    "image": "assets/images/cars_webp/Bahman_Capra_2.webp"
   },
   {
     "id": "Kia_K5",
@@ -5916,7 +5916,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Kia_K5.jpg"
+    "image": "assets/images/cars_webp/Kia_K5.webp"
   },
   {
     "id": "Kia_Sportage",
@@ -5934,7 +5934,7 @@
       "https://car.ir/news/30865-hyundai-tucson-kia-sportage-price",
       "https://car.ir/prices/kia"
     ],
-    "image": "assets/images/cars/Kia_Sportage.jpg"
+    "image": "assets/images/cars_webp/Kia_Sportage.webp"
   },
   {
     "id": "Kia_Optima",
@@ -5952,7 +5952,7 @@
       "https://www.samatak.com/news/car/%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D9%BE%D8%B1%D8%B7%D8%B1%D9%81%D8%AF%D8%A7%D8%B1-%D8%AC%D9%87%D8%A7%D9%86.html",
       "https://www.forsatnet.ir/images/pdf/13961009_all.pdf"
     ],
-    "image": "assets/images/cars/Kia_Optima.jpg"
+    "image": "assets/images/cars_webp/Kia_Optima.webp"
   },
   {
     "id": "Kia_Opirus",
@@ -5970,7 +5970,7 @@
       "https://car.ir/kia",
       "https://car.ir/prices/kia"
     ],
-    "image": "assets/images/cars/Kia_Opirus.jpg"
+    "image": "assets/images/cars_webp/Kia_Opirus.webp"
   },
   {
     "id": "Kia_Telluride",
@@ -5987,7 +5987,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Kia_Telluride.jpg"
+    "image": "assets/images/cars_webp/Kia_Telluride.webp"
   },
   {
     "id": "Saipa_Rio",
@@ -6004,7 +6004,7 @@
     "sources": [
       "https://car.ir/saipa"
     ],
-    "image": "assets/images/cars/Saipa_Rio.jpg"
+    "image": "assets/images/cars_webp/Saipa_Rio.webp"
   },
   {
     "id": "Kia_Cerato",
@@ -6022,7 +6022,7 @@
       "https://car.ir/prices/kia",
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Kia_Cerato.jpg"
+    "image": "assets/images/cars_webp/Kia_Cerato.webp"
   },
   {
     "id": "Kia_Seltos",
@@ -6039,7 +6039,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Kia_Seltos.jpg"
+    "image": "assets/images/cars_webp/Kia_Seltos.webp"
   },
   {
     "id": "Kia_Sorento",
@@ -6056,7 +6056,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Kia_Sorento.jpg"
+    "image": "assets/images/cars_webp/Kia_Sorento.webp"
   },
   {
     "id": "Kia_Soul",
@@ -6074,7 +6074,7 @@
       "https://car.ir/kia",
       "https://car.ir/prices/kia"
     ],
-    "image": "assets/images/cars/Kia_Soul.jpg"
+    "image": "assets/images/cars_webp/Kia_Soul.webp"
   },
   {
     "id": "Kia_Mohave",
@@ -6092,7 +6092,7 @@
       "https://car.ir/kia",
       "https://car.ir/prices/kia"
     ],
-    "image": "assets/images/cars/Kia_Mohave.jpg"
+    "image": "assets/images/cars_webp/Kia_Mohave.webp"
   },
   {
     "id": "Kia_Picanto",
@@ -6110,7 +6110,7 @@
       "https://www.forsatnet.ir/images/pdf/13950519_all.pdf",
       "https://www.kia.com/ir/"
     ],
-    "image": "assets/images/cars/Kia_Picanto.jpg"
+    "image": "assets/images/cars_webp/Kia_Picanto.webp"
   },
   {
     "id": "Kia_Cadenza",
@@ -6128,7 +6128,7 @@
       "https://car.ir/kia",
       "https://car.ir/prices/kia"
     ],
-    "image": "assets/images/cars/Kia_Cadenza.jpg"
+    "image": "assets/images/cars_webp/Kia_Cadenza.webp"
   },
   {
     "id": "Kia_Carens",
@@ -6146,7 +6146,7 @@
       "https://car.ir/kia",
       "https://car.ir/prices/kia"
     ],
-    "image": "assets/images/cars/Kia_Carens.jpg"
+    "image": "assets/images/cars_webp/Kia_Carens.webp"
   },
   {
     "id": "Kia_Carnival",
@@ -6163,7 +6163,7 @@
     "sources": [
       "https://www.saadatrent.com/mag/iran/imported-cars-list/"
     ],
-    "image": "assets/images/cars/Kia_Carnival.jpg"
+    "image": "assets/images/cars_webp/Kia_Carnival.webp"
   },
   {
     "id": "Kish_Khodro_Sinad",
@@ -6181,7 +6181,7 @@
       "https://autocade.net/index.php/Kish_Khodro_Sinad",
       "https://digiato.com/article/2019/05/30/%D8%B3%D8%B1%DA%AF%D8%B0%D8%B4%D8%AA-%D8%AE%D9%88%D8%A7%D9%86%D8%AF%D9%86%DB%8C-%D8%B3%DB%8C%D9%86%D8%A7%D8%AF-%D9%88-%DA%A9%DB%8C%D8%B4-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D8%9B-%D8%B9%D9%85%D8%B1-%DA%A9"
     ],
-    "image": "assets/images/cars/Kish_Khodro_Sinad.jpg"
+    "image": "assets/images/cars_webp/Kish_Khodro_Sinad.webp"
   },
   {
     "id": "KMC_A5",
@@ -6199,7 +6199,7 @@
       "https://www.kermanmotorzibaie.ir/",
       "https://bestsellingcarsblog.com/2026/01/iran-full-year-2025-market-up-to-1-2-million-units-saipa-atlas-and-iran-khodro-reera-land/"
     ],
-    "image": "assets/images/cars/KMC_A5.jpg"
+    "image": "assets/images/cars_webp/KMC_A5.webp"
   },
   {
     "id": "KMC_EJ7",
@@ -6217,7 +6217,7 @@
       "https://hoseinikhodro.com/cars/",
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/KMC_EJ7.jpg"
+    "image": "assets/images/cars_webp/KMC_EJ7.webp"
   },
   {
     "id": "KMC_J4",
@@ -6235,7 +6235,7 @@
       "https://actgroup.ir/kerman-motor/",
       "https://car.ir/prices?page=1"
     ],
-    "image": "assets/images/cars/KMC_J4.jpg"
+    "image": "assets/images/cars_webp/KMC_J4.webp"
   },
   {
     "id": "KMC_J7",
@@ -6253,7 +6253,7 @@
       "https://actgroup.ir/kerman-motor/",
       "https://www.kermanmotorzibaie.ir/"
     ],
-    "image": "assets/images/cars/KMC_J7.jpg"
+    "image": "assets/images/cars_webp/KMC_J7.webp"
   },
   {
     "id": "KMC_K7",
@@ -6271,7 +6271,7 @@
       "https://actgroup.ir/kerman-motor/",
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/KMC_K7.jpg"
+    "image": "assets/images/cars_webp/KMC_K7.webp"
   },
   {
     "id": "KMC_SR3",
@@ -6289,7 +6289,7 @@
       "https://www.kermanmotorzibaie.ir/",
       "https://car.ir/prices?page=1"
     ],
-    "image": "assets/images/cars/KMC_SR3.jpg"
+    "image": "assets/images/cars_webp/KMC_SR3.webp"
   },
   {
     "id": "KMC_T8",
@@ -6307,7 +6307,7 @@
       "https://actgroup.ir/kerman-motor/",
       "https://www.kermanmotorzibaie.ir/"
     ],
-    "image": "assets/images/cars/KMC_T8.jpg"
+    "image": "assets/images/cars_webp/KMC_T8.webp"
   },
   {
     "id": "KMC_T9",
@@ -6325,7 +6325,7 @@
       "https://www.kermanmotorzibaie.ir/",
       "https://car.ir/prices?page=1"
     ],
-    "image": "assets/images/cars/KMC_T9.jpg"
+    "image": "assets/images/cars_webp/KMC_T9.webp"
   },
   {
     "id": "KMC_X5",
@@ -6343,7 +6343,7 @@
       "https://www.kermanmotorzibaie.ir/",
       "https://car.ir/prices?page=1"
     ],
-    "image": "assets/images/cars/KMC_X5.jpg"
+    "image": "assets/images/cars_webp/KMC_X5.webp"
   },
   {
     "id": "KMC_Eagle",
@@ -6361,7 +6361,7 @@
       "https://www.kermanmotorzibaie.ir/",
       "https://bestsellingcarsblog.com/2026/01/iran-full-year-2025-market-up-to-1-2-million-units-saipa-atlas-and-iran-khodro-reera-land/"
     ],
-    "image": "assets/images/cars/KMC_Eagle.jpg"
+    "image": "assets/images/cars_webp/KMC_Eagle.webp"
   },
   {
     "id": "Great_Wall_Poer",
@@ -6378,7 +6378,7 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Great_Wall_Poer.jpg"
+    "image": "assets/images/cars_webp/Great_Wall_Poer.webp"
   },
   {
     "id": "Great_Wall_M4",
@@ -6395,7 +6395,7 @@
     "sources": [
       "https://www.mashin3.com/car/great-wall/%DA%AF%D8%B1%DB%8C%D8%AA-%D9%88%D8%A7%D9%84-m4.html"
     ],
-    "image": "assets/images/cars/Great_Wall_M4.jpg"
+    "image": "assets/images/cars_webp/Great_Wall_M4.webp"
   },
   {
     "id": "Great_Wall_C20",
@@ -6412,7 +6412,7 @@
     "sources": [
       "https://www.diarauto.ir/"
     ],
-    "image": "assets/images/cars/Great_Wall_C20.jpg"
+    "image": "assets/images/cars_webp/Great_Wall_C20.webp"
   },
   {
     "id": "Great_Wall_Voleex_C30",
@@ -6429,7 +6429,7 @@
     "sources": [
       "https://www.diarauto.ir/"
     ],
-    "image": "assets/images/cars/Great_Wall_Voleex_C30.jpg"
+    "image": "assets/images/cars_webp/Great_Wall_Voleex_C30.webp"
   },
   {
     "id": "Great_Wall_Wingle_5",
@@ -6446,7 +6446,7 @@
     "sources": [
       "https://www.diarauto.ir/"
     ],
-    "image": "assets/images/cars/Great_Wall_Wingle_5.jpg"
+    "image": "assets/images/cars_webp/Great_Wall_Wingle_5.webp"
   },
   {
     "id": "Great_Wall_Wingle_7",
@@ -6463,6 +6463,1256 @@
     "sources": [
       "https://car.ir/prices"
     ],
-    "image": "assets/images/cars/Great_Wall_Wingle_7.jpg"
+    "image": "assets/images/cars_webp/Great_Wall_Wingle_7.webp"
+  },
+  {
+    "id": "Suzuki_Ciaz",
+    "name": "سوزوکی سیاز",
+    "brand": "Suzuki",
+    "brandRaw": "Suzuki",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت",
+    "market": "imported",
+    "statusRaw": "مدل‌های ۲۰۲۴ و ۲۰۲۵ در فهرست قیمت خودروهای وارداتی بازار ایران ثبت شده‌اند.",
+    "fuel": "petrol",
+    "description": "سیاز یک سدان جمع‌وجور سوزوکی با کابین جادار، صندوق مناسب و کاربری روزمره خانوادگی است.",
+    "note": "مشخصات موتور و تجهیزات با سال ساخت و نسخه وارداتی تفاوت دارد.",
+    "sources": [
+      "https://1car.ir/price"
+    ],
+    "image": "assets/images/cars_webp/Suzuki_Ciaz.webp"
+  },
+  {
+    "id": "Suzuki_Baleno",
+    "name": "سوزوکی بالنو",
+    "brand": "Suzuki",
+    "brandRaw": "Suzuki",
+    "body": "hatchback",
+    "bodyRaw": "هاچ‌بک پنج‌در کامپکت",
+    "market": "imported",
+    "statusRaw": "مدل‌های ۲۰۲۴ و ۲۰۲۵ در فهرست قیمت خودروهای وارداتی بازار ایران ثبت شده‌اند.",
+    "fuel": "petrol",
+    "description": "بالنو هاچ‌بکی شهری با ابعاد جمع‌وجور، کابین کاربردی و فضای بار مناسب برای کلاس خود است.",
+    "note": "نسل و سطح تجهیزات خودروهای واردشده ممکن است متفاوت باشد.",
+    "sources": [
+      "https://1car.ir/price"
+    ],
+    "image": "assets/images/cars_webp/Suzuki_Baleno.webp"
+  },
+  {
+    "id": "Suzuki_Swift",
+    "name": "سوزوکی سوییفت",
+    "brand": "Suzuki",
+    "brandRaw": "Suzuki؛ راسا موتور خاورمیانه",
+    "body": "hatchback",
+    "bodyRaw": "هاچ‌بک پنج‌در شهری",
+    "market": "imported",
+    "statusRaw": "در فهرست قیمت و بخشنامه فروش خودروهای وارداتی ایران دیده می‌شود.",
+    "fuel": "petrol",
+    "description": "سوییفت هاچ‌بک کوچک و چابک سوزوکی است که برای رفت‌وآمد شهری و مصرف روزمره طراحی شده است.",
+    "note": "سال ساخت و تجهیزات به سری وارداتی بستگی دارد.",
+    "sources": [
+      "https://1car.ir/price",
+      "https://gadgetnews.net/1124532/sales-conditions-suzuki-jimny-swift-and-emco-hybrid-rasa-motor-february-1404/"
+    ],
+    "image": "assets/images/cars_webp/Suzuki_Swift.webp"
+  },
+  {
+    "id": "Suzuki_Fronx_Hybrid",
+    "name": "سوزوکی فرانکس هیبرید",
+    "brand": "Suzuki",
+    "brandRaw": "Suzuki",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت هیبریدی",
+    "market": "imported",
+    "statusRaw": "مدل هیبریدی فرانکس در فهرست قیمت خودروهای وارداتی بازار ایران درج شده است.",
+    "fuel": "hybrid",
+    "description": "فرانکس کراس‌اووری جمع‌وجور با ارتفاع بیشتر از هاچ‌بک‌ها و طراحی سقف متمایل به عقب است؛ نسخه ثبت‌شده از نوع هیبریدی است.",
+    "note": "جزئیات سامانه هیبریدی و تجهیزات را باید با مشخصات نسخه وارداتی تطبیق داد.",
+    "sources": [
+      "https://1car.ir/price"
+    ],
+    "image": "assets/images/cars_webp/Suzuki_Fronx.webp"
+  },
+  {
+    "id": "Suzuki_Grand_Vitara_Hybrid",
+    "name": "سوزوکی گرند ویتارا هیبرید",
+    "brand": "Suzuki",
+    "brandRaw": "Suzuki",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت هیبریدی",
+    "market": "imported",
+    "statusRaw": "نسل جدید هیبریدی مدل‌های ۲۰۲۵ و ۲۰۲۶ در فهرست قیمت خودروهای وارداتی ایران ثبت شده است.",
+    "fuel": "hybrid",
+    "description": "نسل جدید گرند ویتارا کراس‌اووری کامپکت با سامانه هیبریدی و کابین خانوادگی است.",
+    "note": "این مدل از گرند ویتارای قدیمی مونتاژ ایران‌خودرو متفاوت است؛ مشخصات سامانه هیبریدی به تیپ وارداتی بستگی دارد.",
+    "sources": [
+      "https://1car.ir/price"
+    ],
+    "image": "assets/images/cars_webp/Suzuki_Grand_Vitara_Hybrid.webp"
+  },
+  {
+    "id": "Suzuki_Jimny",
+    "name": "سوزوکی جیمنی",
+    "brand": "Suzuki",
+    "brandRaw": "Suzuki؛ راسا موتور خاورمیانه",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند کوچک آفرودی؛ سه‌در و پنج‌در",
+    "market": "imported",
+    "statusRaw": "نسخه‌های سه‌در و پنج‌در در فهرست قیمت و عرضه خودروهای وارداتی بازار ایران دیده می‌شوند.",
+    "fuel": "petrol",
+    "description": "جیمنی شاسی‌بلند کوچک و جعبه‌ای سوزوکی است که به ابعاد جمع‌وجور و توانایی مسیرهای خارج جاده شناخته می‌شود.",
+    "note": "تصویر نمونه پنج‌در است؛ تعداد درها، موتور و تجهیزات به نسخه وارداتی بستگی دارد.",
+    "sources": [
+      "https://1car.ir/price",
+      "https://gadgetnews.net/1124532/sales-conditions-suzuki-jimny-swift-and-emco-hybrid-rasa-motor-february-1404/"
+    ],
+    "image": "assets/images/cars_webp/Suzuki_Jimny.webp"
+  },
+  {
+    "id": "Toyota_Levin",
+    "name": "تویوتا لوین",
+    "brand": "Toyota",
+    "brandRaw": "Toyota",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت",
+    "market": "imported",
+    "statusRaw": "نسخه بنزینی مدل‌های ۲۰۲۴ و ۲۰۲۵ در فهرست قیمت خودروهای وارداتی ایران ثبت شده است.",
+    "fuel": "petrol",
+    "description": "لوین سدان کامپکت تویوتا و از مدل‌های وارداتی هم‌کلاس کرولا است.",
+    "note": "نسخه بنزینی با نسخه هیبریدی لوین از نظر قوای محرکه تفاوت دارد.",
+    "sources": [
+      "https://1car.ir/price"
+    ],
+    "image": "assets/images/cars_webp/Toyota_Levin.webp"
+  },
+  {
+    "id": "Toyota_Levin_Hybrid",
+    "name": "تویوتا لوین هیبرید",
+    "brand": "Toyota",
+    "brandRaw": "Toyota",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت هیبریدی",
+    "market": "imported",
+    "statusRaw": "نسخه هیبریدی مدل‌های ۲۰۲۴ و ۲۰۲۵ در فهرست قیمت و عرضه وارداتی بازار ایران ثبت شده است.",
+    "fuel": "hybrid",
+    "description": "لوین هیبرید سدان کامپکت تویوتا با قوای محرکه بنزینی-برقی است.",
+    "note": "مشخصات باتری، موتور و تجهیزات به تیپ وارداتی بستگی دارد.",
+    "sources": [
+      "https://1car.ir/price"
+    ],
+    "image": "assets/images/cars_webp/Toyota_Levin.webp"
+  },
+  {
+    "id": "Volkswagen_T_Roc",
+    "name": "فولکس‌واگن T‑Roc",
+    "brand": "Volkswagen",
+    "brandRaw": "Volkswagen",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت",
+    "market": "imported",
+    "statusRaw": "مدل‌های ۲۰۲۴ و ۲۰۲۵ در فهرست قیمت خودروهای وارداتی بازار ایران دیده می‌شوند.",
+    "fuel": "petrol",
+    "description": "T‑Roc کراس‌اوور کامپکت فولکس‌واگن با ابعاد شهری و کابین پنج‌نفره است.",
+    "note": "موتور و سطح تجهیزات با تیپ و سال ساخت وارداتی تغییر می‌کند.",
+    "sources": [
+      "https://1car.ir/price"
+    ],
+    "image": "assets/images/cars_webp/Volkswagen_T_Roc.webp"
+  },
+  {
+    "id": "Mazda_CX30",
+    "name": "مزدا CX‑30",
+    "brand": "Mazda",
+    "brandRaw": "Mazda؛ آفتاب خودرو",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت",
+    "market": "imported",
+    "statusRaw": "نسخه‌های ۲۰۲۴ و ۲۰۲۵ در فهرست قیمت و شرایط فروش خودروهای وارداتی ایران ثبت شده‌اند.",
+    "fuel": "petrol",
+    "description": "CX‑30 کراس‌اوور کامپکت مزدا با طراحی بدنه متمایز، کابین پنج‌نفره و کاربری شهری و خانوادگی است.",
+    "note": "موتور و امکانات نسخه وارداتی را با کاتالوگ همان تیپ بررسی کنید.",
+    "sources": [
+      "https://1car.ir/price",
+      "https://gadgetnews.net/1018960/mazda-3-and-cx30-sales-conditions-aftab-khodro-mordad-1404/"
+    ],
+    "image": "assets/images/cars_webp/Mazda_CX30.webp"
+  },
+  {
+    "id": "Kia_K3",
+    "name": "کیا K3",
+    "brand": "Kia",
+    "brandRaw": "Kia",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت",
+    "market": "imported",
+    "statusRaw": "نسخه‌های ۲۰۲۴ تا ۲۰۲۶ در فهرست قیمت و عرضه خودروهای وارداتی ایران دیده می‌شوند.",
+    "fuel": "petrol",
+    "description": "K3 سدان کامپکت کیا با طراحی جدیدتر و کابین پنج‌نفره است؛ این نام در برخی بازارها جایگزین سراتو شده است.",
+    "note": "نام‌گذاری و مشخصات فنی با بازار مقصد و تیپ وارداتی تفاوت دارد.",
+    "sources": [
+      "https://1car.ir/price",
+      "https://www.khodrobank.com/cars/%D9%83%DB%8C%D8%A7/732/%DA%A9%DB%8C%D8%A7-K3"
+    ],
+    "image": "assets/images/cars_webp/Kia_K3.webp"
+  },
+  {
+    "id": "GAC_Emkoo_Hybrid",
+    "name": "جی‌ای‌سی امکو هیبرید",
+    "brand": "GAC",
+    "brandRaw": "GAC؛ راسا موتور خاورمیانه",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور متوسط هیبریدی",
+    "market": "imported",
+    "statusRaw": "نسخه هیبریدی امکو در فهرست قیمت و شرایط فروش وارداتی ایران ثبت شده است.",
+    "fuel": "hybrid",
+    "description": "امکو هیبرید نسخه بنزینی-برقی کراس‌اوور امکو است که برای استفاده خانوادگی و شهری عرضه شده است.",
+    "note": "این رکورد از امکوی بنزینی جداست؛ تجهیزات و جزئیات سامانه به تیپ وارداتی بستگی دارد.",
+    "sources": [
+      "https://1car.ir/price",
+      "https://gadgetnews.net/1124532/sales-conditions-suzuki-jimny-swift-and-emco-hybrid-rasa-motor-february-1404/"
+    ],
+    "image": "assets/images/cars_webp/GAC_Emkoo.webp"
+  },
+  {
+    "id": "Nissan_Sylphy_ePower",
+    "name": "نیسان سیلفی e‑POWER",
+    "brand": "Nissan",
+    "brandRaw": "Nissan",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت هیبریدی",
+    "market": "imported",
+    "statusRaw": "نسخه e‑POWER مدل‌های ۲۰۲۴ و ۲۰۲۵ در فهرست قیمت بازار وارداتی ایران ثبت شده است.",
+    "fuel": "hybrid",
+    "description": "سیلفی e‑POWER سدان کامپکت نیسان با موتور برقی محرک و موتور بنزینی برای تولید برق است.",
+    "note": "این نسخه از سیلفی بنزینی موجود در برنامه جداست؛ مشخصات و مصرف واقعی به تیپ و شرایط استفاده بستگی دارد.",
+    "sources": [
+      "https://1car.ir/price"
+    ],
+    "image": "assets/images/cars_webp/Nissan_Sylphy.webp"
+  },
+  {
+    "id": "BYD_Destroyer_05",
+    "name": "بی‌وای‌دی Destroyer 05",
+    "brand": "BYD",
+    "brandRaw": "BYD؛ وارداتی",
+    "body": "sedan",
+    "bodyRaw": "سدان خانوادگی پلاگین‌هیبریدی",
+    "market": "imported",
+    "statusRaw": "برای فروش در بازار ایران اعلام شده و در طرح فروش وارداتی ۱۴۰۵ قرار گرفته است.",
+    "fuel": "hybrid",
+    "description": "Destroyer 05 یک سدان خانوادگی BYD با سامانه پلاگین‌هیبریدی است؛ موتور بنزینی و موتور برقی در کنار هم کار می‌کنند و خودرو امکان شارژ بیرونی دارد.",
+    "note": "در این فهرست، پلاگین‌هیبرید زیر گروه هیبرید قرار می‌گیرد؛ جزئیات تیپ و تجهیزات به محموله وارداتی بستگی دارد.",
+    "sources": [
+      "https://car.ir/news/32295-byd-destroyer-05-sale-6-1405",
+      "https://1car.ir/price"
+    ],
+    "image": "assets/images/cars_webp/BYD_Destroyer_05.webp"
+  },
+  {
+    "id": "Toyota_Frontlander_Hybrid",
+    "name": "تویوتا فرانت‌لندر هیبرید",
+    "brand": "Toyota",
+    "brandRaw": "Toyota؛ وارداتی",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت هیبریدی",
+    "market": "imported",
+    "statusRaw": "مدل‌های ۲۰۲۵ و ۲۰۲۶ در فهرست قیمت و فروش نمایندگی‌های وارداتی ایران ثبت شده‌اند.",
+    "fuel": "hybrid",
+    "description": "فرانت‌لندر هیبرید کراس‌اووری جمع‌وجور برای رفت‌وآمد شهری و استفاده خانوادگی است که سامانه بنزینی-برقی دارد.",
+    "note": "تیپ، سال مدل و جزئیات قوای محرکه را با نسخه واردشده تطبیق دهید؛ این مدل با کرولا کراس یکی نیست.",
+    "sources": [
+      "https://1car.ir/price",
+      "https://www.mashin3.com/news/%D8%B4%D8%B1%D8%A7%DB%8C%D8%B7-%D9%81%D8%B1%D9%88%D8%B4-%D8%AA%D9%88%DB%8C%D9%88%D8%AA%D8%A7-%D9%81%D8%B1%D8%A7%D9%86%D8%AA%D9%84%D9%86%D8%AF%D8%B1"
+    ],
+    "image": "assets/images/cars_webp/Toyota_Frontlander_Hybrid.webp"
+  },
+  {
+    "id": "Dacia_Duster_Hybrid",
+    "name": "داچیا داستر هیبرید",
+    "brand": "Dacia",
+    "brandRaw": "Dacia؛ پارسا موتور سامان",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور جمع‌وجور هیبریدی",
+    "market": "imported",
+    "statusRaw": "نسخه مدل ۲۰۲۵ در فهرست قیمت و عرضه وارداتی ایران ثبت شده است.",
+    "fuel": "hybrid",
+    "description": "نسل جدید داستر یک کراس‌اوور جمع‌وجور با ظاهر کاربردی و ارتفاع مناسب برای مسیرهای شهری و جاده‌ای است؛ این نسخه با سامانه هیبریدی عرضه شده است.",
+    "note": "این نسل جدید داستر است و با رنو داستر نسل‌های قبلیِ موجود در بازار کارکرده تفاوت دارد.",
+    "sources": [
+      "https://1car.ir/price",
+      "https://1car.ir/ci-11395"
+    ],
+    "image": "assets/images/cars_webp/Dacia_Duster_Hybrid.webp"
+  },
+  {
+    "id": "Dacia_Sandero_Stepway",
+    "name": "داچیا ساندرو استپ‌وی",
+    "brand": "Dacia",
+    "brandRaw": "Dacia؛ پارسا موتور سامان",
+    "body": "hatchback",
+    "bodyRaw": "هاچ‌بک کراس‌مانند وارداتی",
+    "market": "imported",
+    "statusRaw": "نسخه مدل ۲۰۲۵ برای عرضه وارداتی در ایران قیمت‌گذاری و معرفی شده است.",
+    "fuel": "petrol",
+    "description": "ساندرو استپ‌وی هاچ‌بکی جمع‌وجور با ارتفاع بیشتر از زمین و تریم بدنهٔ کراس‌مانند است که برای استفاده شهری و خانوادگی طراحی شده است.",
+    "note": "این مدل جدید داچیا را با ساندروهای قدیمی‌ترِ مونتاژ پارس‌خودرو یکی نگیرید؛ زمان و مشخصات تحویل تابع نسخه وارداتی است.",
+    "sources": [
+      "https://1car.ir/price",
+      "https://www.cm8.ir/2608/360/2zxh4/%D9%82%DB%8C%D9%85%D8%AA-%D8%A7%D9%88%D9%84%DB%8C%D9%86-%D8%B3%D8%A7%D9%86%D8%AF%D8%B1%D9%88-%D8%A7%D8%B3%D8%AA%D9%BE-%D9%88%DB%8C-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA%DB%8C-%D8%A7%D8%B2-%D8%A8%D8%B1%D9%86%D8%AF-%D8%AF%D8%A7%DA%86%DB%8C%D8%A7-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF-%D8%B4%D9%87%D8%B1%DB%8C%D9%88%D8%B1-1405"
+    ],
+    "image": "assets/images/cars_webp/Dacia_Sandero_Stepway.webp"
+  },
+  {
+    "id": "Nissan_Navara",
+    "name": "نیسان ناوارا",
+    "brand": "Nissan",
+    "brandRaw": "Nissan؛ وارداتی",
+    "body": "pickup",
+    "bodyRaw": "پیکاپ متوسط دوکابین",
+    "market": "imported",
+    "statusRaw": "مدل‌های ۲۰۲۵ و ۲۰۲۶ در فهرست قیمت بازار و نمایندگی‌های وارداتی ایران دیده می‌شوند.",
+    "fuel": "petrol",
+    "description": "ناوارا پیکاپی دوکابین برای حمل بار و استفاده روزمره است که نسخه‌های مختلف آن در بازارهای گوناگون عرضه شده‌اند.",
+    "note": "موتور، انتقال نیرو، تیپ و پیکربندی نمونه‌های وارداتی ممکن است با هم تفاوت داشته باشند.",
+    "sources": [
+      "https://1car.ir/price",
+      "https://1car.ir/ci-11124"
+    ],
+    "image": "assets/images/cars_webp/Nissan_Navara.webp"
+  },
+  {
+    "id": "Nissan_XTrail_ePower",
+    "name": "نیسان ایکس‌تریل e‑POWER",
+    "brand": "Nissan",
+    "brandRaw": "Nissan",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور خانوادگی هیبریدی",
+    "market": "imported",
+    "statusRaw": "نسخه e‑POWER مدل ۲۰۲۵ در فهرست قیمت خودروهای وارداتی ایران ثبت شده است.",
+    "fuel": "hybrid",
+    "description": "ایکس‌تریل e‑POWER کراس‌اوور خانوادگی نیسان با چرخ‌های محرک برقی و موتور بنزینیِ مولد برق است.",
+    "note": "این نسخهٔ هیبریدی از ایکس‌تریل بنزینی جداست؛ سال مدل، تیپ و تجهیزات نمونه وارداتی را بررسی کنید.",
+    "sources": [
+      "https://1car.ir/price",
+      "https://1car.ir/ci-11135"
+    ],
+    "image": "assets/images/cars_webp/Nissan_XTrail.webp"
+  },
+  {
+    "id": "MVM_Arrizo_5_EV",
+    "name": "ام‌وی‌ام آریزو ۵ برقی",
+    "brand": "MVM",
+    "brandRaw": "MVM؛ عرضه و مونتاژ مدیران خودرو",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت تمام‌برقی",
+    "market": "imported",
+    "statusRaw": "نسخه برقی آریزو ۵ در فهرست قیمت و عرضه مدیران خودرو در ایران ثبت شده است.",
+    "fuel": "electric",
+    "description": "آریزو ۵ برقی نسخه تمام‌برقی سدان کامپکت آریزو ۵ است و ظاهر کلی بدنه آن با خانواده بنزینی آریزو ۵ اشتراک دارد.",
+    "note": "عکس کارت از بدنه مشترک خانواده آریزو ۵ است؛ مشخصات باتری، پیمایش و تجهیزات را با تیپ برقی تطبیق دهید.",
+    "sources": [
+      "https://car.ir/prices/mvm",
+      "https://akharinkhodro.ir/cars/mvm/arrizo-5-ev/",
+      "https://mvm.sotoodeh.ir/car/ARRIZO5-EV"
+    ],
+    "image": "assets/images/cars_webp/Chery_Arrizo_5.webp"
+  },
+  {
+    "id": "MVM_M5_Pro",
+    "name": "ام‌وی‌ام M5 پرو",
+    "brand": "MVM",
+    "brandRaw": "MVM؛ مدیران خودرو",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت بنزینی",
+    "market": "domestic",
+    "statusRaw": "مدل ۱۴۰۴ در فهرست قیمت بازار و طرح فروش مدیران خودرو در شهریور ۱۴۰۵ ثبت شده است.",
+    "fuel": "petrol",
+    "description": "M5 پرو سدان کامپکت مدیران خودرو با طراحی به‌روزتر نسبت به آریزو ۵ نسل‌های قبلی است که برای رفت‌وآمد شهری و استفاده خانوادگی عرضه شده است.",
+    "note": "نام‌گذاری، تیپ و مشخصات فنی آریزو ۵ و M5 پرو یکسان نیست؛ جزئیات را با مدل و سال خودرو تطبیق دهید.",
+    "sources": [
+      "https://1car.ir/price",
+      "https://car.ir/news/32364-modiran-khodro-sale-6-1405"
+    ],
+    "image": "assets/images/cars_webp/MVM_M5_Pro.webp"
+  },
+  {
+    "id": "MVM_X5",
+    "name": "ام‌وی‌ام X5",
+    "brand": "MVM",
+    "brandRaw": "MVM؛ مدیران خودرو",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کامپکت بنزینی",
+    "market": "domestic",
+    "statusRaw": "مدل ۱۴۰۴ در طرح فروش مدیران خودرو در شهریور ۱۴۰۵ عرضه شده است.",
+    "fuel": "petrol",
+    "description": "X5 کراس‌اوور جمع‌وجور جدیدتر مدیران خودرو است که با نام‌گذاری و طراحی تازه در کنار محصولات قبلی خانواده MVM عرضه شده است.",
+    "note": "با X55 و X55 پرو یکی نیست؛ موتور، امکانات و جزئیات نسخه عرضه‌شده را از کاتالوگ همان سال بررسی کنید.",
+    "sources": [
+      "https://car.ir/news/32364-modiran-khodro-sale-6-1405",
+      "https://1car.ir/price"
+    ],
+    "image": "assets/images/cars_webp/MVM_X5.webp"
+  },
+  {
+    "id": "Nissan_N6",
+    "name": "نیسان N6 پلاگین‌هیبرید",
+    "brand": "Nissan",
+    "brandRaw": "Nissan؛ عرضه نامی خودرو",
+    "body": "sedan",
+    "bodyRaw": "سدان متوسط پلاگین‌هیبریدی",
+    "market": "imported",
+    "statusRaw": "برای عرضه در سامانه فروش خودروهای وارداتی ایران با مدل ۲۰۲۶ قیمت‌گذاری شده است.",
+    "fuel": "hybrid",
+    "description": "N6 سدان متوسط نیسان با قوای محرکه پلاگین‌هیبریدی است و می‌تواند در شرایط مناسب بخشی از مسیر را با نیروی باتری طی کند.",
+    "note": "در این فهرست PHEV زیر گروه هیبرید قرار می‌گیرد؛ برد برقی و تجهیزات به تیپ وارداتی وابسته است.",
+    "sources": [
+      "https://car.ir/news/32206-nami-khodro-nissan-sale-5-1405",
+      "https://car.ir/videos/711-nissan-n6-phev-carology"
+    ],
+    "image": "assets/images/cars_webp/Nissan_N6.webp"
+  },
+  {
+    "id": "Nissan_N7",
+    "name": "نیسان N7 برقی",
+    "brand": "Nissan",
+    "brandRaw": "Nissan؛ عرضه نامی خودرو",
+    "body": "sedan",
+    "bodyRaw": "سدان متوسط تمام‌برقی",
+    "market": "imported",
+    "statusRaw": "برای عرضه در سامانه فروش خودروهای وارداتی ایران با مدل ۲۰۲۵ قیمت‌گذاری شده است.",
+    "fuel": "electric",
+    "description": "N7 یک سدان متوسط تمام‌برقی از همکاری دانگ‌فنگ و نیسان است که برای بازار ایران نیز معرفی و عرضه شده است.",
+    "note": "این مدل با N6 پلاگین‌هیبرید متفاوت است؛ ظرفیت باتری و برد به نسخه وارداتی بستگی دارد.",
+    "sources": [
+      "https://car.ir/news/32206-nami-khodro-nissan-sale-5-1405",
+      "https://www.dongfeng-nissan.com.cn/about/news/brand/2025/04/20250428"
+    ],
+    "image": "assets/images/cars_webp/Nissan_N7.webp"
+  },
+  {
+    "id": "Fiat_1100",
+    "name": "فیات ۱۱۰۰",
+    "brand": "Fiat",
+    "brandRaw": "Fiat؛ مونتاژ تاریخی در ایران",
+    "body": "sedan",
+    "bodyRaw": "سدان کوچک کلاسیک",
+    "market": "discontinued",
+    "statusRaw": "از خودروهای مونتاژشدهٔ قدیمی ایران؛ تولید آن متوقف شده و نمونه‌های بازمانده کلاسیک هستند.",
+    "fuel": "petrol",
+    "description": "فیات ۱۱۰۰ از نخستین سدان‌های مونتاژشده در ایران بود و در دههٔ ۱۳۴۰ به‌ویژه به‌عنوان تاکسی شناخته می‌شد.",
+    "note": "سال ساخت و نسخهٔ بازار مبدأ روی جزئیات بدنه و مشخصات نمونه‌ها اثر دارد.",
+    "sources": ["https://www.tribuneeghtesad.ir/%D8%B3%D8%B1%DA%AF%D8%B0%D8%B4%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D9%85%D9%88%D9%86%D8%AA%D8%A7%DA%98%DB%8C-%D8%AF%D8%B1-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%D8%9B-%D8%A7%D8%B2-%D9%81/25746"],
+    "image": "assets/images/cars_webp/Fiat_1100.webp"
+  },
+  {
+    "id": "Rambler_Aria",
+    "name": "رامبلر آریا",
+    "brand": "Rambler",
+    "brandRaw": "Rambler؛ مونتاژ تاریخی شرکت سهامی جیپ/پارس‌خودرو",
+    "body": "sedan",
+    "bodyRaw": "سدان کلاسیک چهاردر",
+    "market": "discontinued",
+    "statusRaw": "مونتاژ آن در ایران متوقف شده و نمونه‌های باقی‌مانده در بازار خودروهای کلاسیک هستند.",
+    "fuel": "petrol",
+    "description": "رامبلر آریا نام سدان چهاردر Rambler American بود که پیش از انقلاب در ایران مونتاژ شد.",
+    "note": "با مدل کوپهٔ رامبلر شاهین تفاوت بدنه دارد.",
+    "sources": ["https://www.tribuneeghtesad.ir/%D8%B3%D8%B1%DA%AF%D8%B0%D8%B4%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D9%85%D9%88%D9%86%D8%AA%D8%A7%DA%98%DB%8C-%D8%AF%D8%B1-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%D8%9B-%D8%A7%D8%B2-%D9%81/25746"],
+    "image": "assets/images/cars_webp/Rambler_Aria.webp"
+  },
+  {
+    "id": "Rambler_Shahin",
+    "name": "رامبلر شاهین",
+    "brand": "Rambler",
+    "brandRaw": "Rambler؛ مونتاژ تاریخی شرکت سهامی جیپ/پارس‌خودرو",
+    "body": "sedan",
+    "bodyRaw": "کوپهٔ کلاسیک دودر",
+    "market": "discontinued",
+    "statusRaw": "مونتاژ آن در ایران متوقف شده و نمونه‌های باقی‌مانده در بازار خودروهای کلاسیک هستند.",
+    "fuel": "petrol",
+    "description": "رامبلر شاهین نام نسخهٔ دودر Rambler American بود که در کنار آریا در ایران عرضه و مونتاژ می‌شد.",
+    "note": "با سایپا شاهین جدید اشتباه نشود؛ شاهین رامبلر یک کوپهٔ کلاسیک دودر است.",
+    "sources": ["https://www.tribuneeghtesad.ir/%D8%B3%D8%B1%DA%AF%D8%B0%D8%B4%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D9%85%D9%88%D9%86%D8%AA%D8%A7%DA%98%DB%8C-%D8%AF%D8%B1-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%D8%9B-%D8%A7%D8%B2-%D9%81/25746"],
+    "image": "assets/images/cars_webp/Rambler_Shahin.webp"
+  },
+  {
+    "id": "Volkswagen_Golf",
+    "name": "فولکس‌واگن گلف",
+    "brand": "Volkswagen",
+    "brandRaw": "Volkswagen",
+    "body": "hatchback",
+    "bodyRaw": "هاچ‌بک کلاسیک و مدرن",
+    "market": "imported",
+    "statusRaw": "نسل‌های قدیمی و جدید آن در بازار ایران حضور داشته‌اند؛ عرضهٔ هر نسل و تیپ متفاوت است.",
+    "fuel": "petrol",
+    "description": "گلف از هاچ‌بک‌های شناخته‌شدهٔ فولکس‌واگن است و نسل اول آن نیز در میان خودروهای کلاسیک موجود در ایران دیده می‌شود.",
+    "note": "با فولکس‌واگن گل مونتاژ کرمان‌موتور یکی نیست.",
+    "sources": ["https://www.saadatrent.com/mag/iran/about-classic-cars/"],
+    "image": "assets/images/cars_webp/Volkswagen_Golf.webp"
+  },
+  {
+    "id": "Toyota_Celica",
+    "name": "تویوتا سلیکا",
+    "brand": "Toyota",
+    "brandRaw": "Toyota",
+    "body": "sedan",
+    "bodyRaw": "کوپهٔ اسپرت کلاسیک",
+    "market": "imported",
+    "statusRaw": "نمونه‌های کلاسیک و کارکردهٔ وارداتی در ایران وجود دارند؛ تولید این خانواده متوقف شده است.",
+    "fuel": "petrol",
+    "description": "سلیکا کوپهٔ اسپرت تویوتاست و چند نسل کلاسیک آن در ایران میان علاقه‌مندان خودرو شناخته شده است.",
+    "note": "نسل و مشخصات فنی نمونه‌های واردشده متفاوت است.",
+    "sources": ["https://www.saadatrent.com/mag/iran/about-classic-cars/"],
+    "image": "assets/images/cars_webp/Toyota_Celica.webp"
+  },
+  {
+    "id": "BMW_2002",
+    "name": "بی‌ام‌و ۲۰۰۲",
+    "brand": "BMW",
+    "brandRaw": "BMW",
+    "body": "sedan",
+    "bodyRaw": "سدان کلاسیک دودر",
+    "market": "imported",
+    "statusRaw": "نمونه‌های کلاسیک وارداتی در ایران باقی مانده‌اند و بیشتر در بازار علاقه‌مندان دیده می‌شوند.",
+    "fuel": "petrol",
+    "description": "BMW 2002 سدان دودر کلاسیکی از خانوادهٔ Neue Klasse است که در دهه‌های گذشته در ایران نیز طرفدار داشته است.",
+    "note": "تیپ‌های 2002 و 2002 ti/turbo از نظر مشخصات متفاوت‌اند.",
+    "sources": ["https://www.saadatrent.com/mag/iran/about-classic-cars/"],
+    "image": "assets/images/cars_webp/BMW_2002.webp"
+  },
+  {
+    "id": "Pontiac_GTO",
+    "name": "پونتیاک GTO",
+    "brand": "Pontiac",
+    "brandRaw": "Pontiac؛ نمونه‌های کلاسیک وارداتی",
+    "body": "sedan",
+    "bodyRaw": "کوپهٔ اسپرت کلاسیک",
+    "market": "imported",
+    "statusRaw": "عرضهٔ جدیدی در ایران ندارد؛ نمونه‌های کلاسیک آن در میان خودروهای کلکسیونی دیده می‌شوند.",
+    "fuel": "petrol",
+    "description": "GTO از خودروهای اسپرت کلاسیک آمریکایی است که نمونه‌های آن در بازار خودروهای کلاسیک ایران نیز دیده می‌شود.",
+    "note": "سال ساخت و نسل روی بدنه، موتور و ارزش کلکسیونی اثر زیادی دارد.",
+    "sources": ["https://www.saadatrent.com/mag/iran/about-classic-cars/"],
+    "image": "assets/images/cars_webp/Pontiac_GTO.webp"
+  },
+  {
+    "id": "Mercedes_Benz_S_Class",
+    "name": "مرسدس‌بنز کلاس S",
+    "brand": "Mercedes-Benz",
+    "brandRaw": "Mercedes-Benz؛ وارداتی",
+    "body": "sedan",
+    "bodyRaw": "سدان لوکس بزرگ",
+    "market": "imported",
+    "statusRaw": "نسل‌های قدیمی و جدید آن به‌صورت وارداتی در ایران حضور داشته‌اند.",
+    "fuel": "petrol",
+    "description": "کلاس S پرچم‌دار سدان‌های لوکس مرسدس‌بنز است و نسل‌های کلاسیک آن نیز از خودروهای شناخته‌شده در ایران هستند.",
+    "note": "موتور، تجهیزات و قوای محرکه با نسل و سال ساخت تفاوت دارد.",
+    "sources": ["https://www.saadatrent.com/mag/iran/about-classic-cars/"],
+    "image": "assets/images/cars_webp/Mercedes_Benz_S_Class.webp"
+  },
+  {
+    "id": "Mercedes_Benz_E_Class",
+    "name": "مرسدس‌بنز کلاس E",
+    "brand": "Mercedes-Benz",
+    "brandRaw": "Mercedes-Benz؛ مونتاژ محدود و واردات",
+    "body": "sedan",
+    "bodyRaw": "سدان اجرایی لوکس",
+    "market": "both",
+    "statusRaw": "مونتاژ محدود داخلی در گذشته متوقف شده؛ نسل‌های وارداتی و کارکرده همچنان در بازار ایران حضور دارند.",
+    "fuel": "petrol",
+    "description": "کلاس E یکی از سدان‌های اجرایی شناخته‌شدهٔ مرسدس‌بنز است و در اوایل دههٔ ۱۳۸۰ نیز مونتاژ محدودی در ایران داشت.",
+    "note": "نسل W212 فقط برای تصویر نماینده انتخاب شده؛ خودروهای موجود از نسل‌ها و موتورهای مختلف‌اند.",
+    "sources": ["https://www.tribuneeghtesad.ir/%D8%B3%D8%B1%DA%AF%D8%B0%D8%B4%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D9%85%D9%88%D9%86%D8%AA%D8%A7%DA%98%DB%8C-%D8%AF%D8%B1-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%D8%9B-%D8%A7%D8%B2-%D9%81/25746", "https://www.saadatrent.com/mag/iran/about-classic-cars/"],
+    "image": "assets/images/cars_webp/Mercedes_Benz_E_Class.webp"
+  },
+  {
+    "id": "Buick_Century",
+    "name": "بیوک سنچری",
+    "brand": "Buick",
+    "brandRaw": "Buick؛ نمونه‌های کلاسیک وارداتی",
+    "body": "sedan",
+    "bodyRaw": "سدان/کوپهٔ کلاسیک آمریکایی",
+    "market": "imported",
+    "statusRaw": "تولید آن متوقف شده و نمونه‌های کلاسیک در ایران باقی مانده‌اند.",
+    "fuel": "petrol",
+    "description": "بیوک سنچری از خودروهای کلاسیک آمریکایی است که در ایران نیز در بازار کلکسیونی شناخته می‌شود.",
+    "note": "با بیوک ایرانِ مونتاژشده در پارس‌خودرو یکی نیست.",
+    "sources": ["https://www.saadatrent.com/mag/iran/about-classic-cars/"],
+    "image": "assets/images/cars_webp/Buick_Century.webp"
+  },
+  {
+    "id": "Cadillac_Fleetwood",
+    "name": "کادیلاک فلیت‌وود",
+    "brand": "Cadillac",
+    "brandRaw": "Cadillac؛ نمونه‌های کلاسیک وارداتی",
+    "body": "sedan",
+    "bodyRaw": "سدان لوکس فول‌سایز کلاسیک",
+    "market": "imported",
+    "statusRaw": "تولید آن متوقف شده؛ نمونه‌های کلاسیک و کلکسیونی در ایران وجود دارند.",
+    "fuel": "petrol",
+    "description": "Fleetwood سدان لوکس بزرگ کادیلاک است و در کنار کادیلاک ایرانِ مونتاژی، نسل‌های وارداتی آن نیز در بازار کلاسیک کشور دیده می‌شوند.",
+    "note": "با کادیلاک ایرانِ مونتاژ پارس‌خودرو یکی نیست.",
+    "sources": ["https://www.saadatrent.com/mag/iran/about-classic-cars/"],
+    "image": "assets/images/cars_webp/Cadillac_Fleetwood.webp"
+  },
+  {
+    "id": "Jaguar_XJ",
+    "name": "جگوار XJ",
+    "brand": "Jaguar",
+    "brandRaw": "Jaguar؛ نمونه‌های کلاسیک وارداتی",
+    "body": "sedan",
+    "bodyRaw": "سدان لوکس کلاسیک",
+    "market": "imported",
+    "statusRaw": "نسل‌های کلاسیک آن به‌صورت محدود در ایران حضور دارند و عرضهٔ نو فعال نیست.",
+    "fuel": "petrol",
+    "description": "XJ سدان لوکس کلاسیک جگوار است و نمونه‌های قدیمی آن در میان خودروهای کلکسیونی ایران شناخته می‌شوند.",
+    "note": "نسل‌های مختلف XJ از نظر اندازه، موتور و تجهیزات تفاوت دارند.",
+    "sources": ["https://www.saadatrent.com/mag/iran/about-classic-cars/"],
+    "image": "assets/images/cars_webp/Jaguar_XJ.webp"
+  },
+  {
+    "id": "Ford_Mustang",
+    "name": "فورد موستانگ",
+    "brand": "Ford",
+    "brandRaw": "Ford؛ نمونه‌های کلاسیک وارداتی",
+    "body": "sedan",
+    "bodyRaw": "کوپه/فست‌بک اسپرت کلاسیک",
+    "market": "imported",
+    "statusRaw": "نمونه‌های کلاسیک و کلکسیونی آن در ایران وجود دارند؛ عرضهٔ نسل‌های جدید به شرایط واردات وابسته است.",
+    "fuel": "petrol",
+    "description": "موستانگ کوپهٔ اسپرت آمریکایی است و نسل‌های کلاسیک آن در ایران میان علاقه‌مندان خودرو حضور دارند.",
+    "note": "تصویر نماینده از نسل Mach 1 حدود سال ۱۹۷۰ است؛ مشخصات با نسل و تیپ تغییر می‌کند.",
+    "sources": ["https://www.saadatrent.com/mag/iran/about-classic-cars/"],
+    "image": "assets/images/cars_webp/Ford_Mustang.webp"
+  },
+  {
+    "id": "Lexus_ES",
+    "name": "لکسوس ES",
+    "brand": "Lexus",
+    "brandRaw": "Lexus؛ وارداتی",
+    "body": "sedan",
+    "bodyRaw": "سدان اجرایی لوکس",
+    "market": "imported",
+    "statusRaw": "از مدل‌های دارای قیمت بازار و عرضهٔ وارداتی در ایران است.",
+    "fuel": "petrol",
+    "description": "ES سدان اجرایی لکسوس است که در نسل‌ها و پیشرانه‌های مختلف در بازار ایران حضور دارد.",
+    "note": "نسل، تیپ و قوای محرکه—از جمله نسخه‌های هیبریدی در بعضی بازارها—متفاوت است.",
+    "sources": ["https://1car.ir/price", "https://car.ir/lexus"],
+    "image": "assets/images/cars_webp/Lexus_ES.webp"
+  },
+  {
+    "id": "Lexus_IS",
+    "name": "لکسوس IS",
+    "brand": "Lexus",
+    "brandRaw": "Lexus؛ وارداتی",
+    "body": "sedan",
+    "bodyRaw": "سدان اسپرت کامپکت لوکس",
+    "market": "imported",
+    "statusRaw": "از مدل‌های لکسوس حاضر در فهرست بازار ایران است.",
+    "fuel": "petrol",
+    "description": "IS سدان اسپرت و جمع‌وجور لکسوس است و نمونه‌های وارداتی آن در بازار ایران دیده می‌شوند.",
+    "note": "مشخصات فنی به نسل و تیپ واردشده وابسته است.",
+    "sources": ["https://1car.ir/price", "https://car.ir/lexus"],
+    "image": "assets/images/cars_webp/Lexus_IS.webp"
+  },
+  {
+    "id": "Lexus_NX",
+    "name": "لکسوس NX",
+    "brand": "Lexus",
+    "brandRaw": "Lexus؛ وارداتی",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور لوکس متوسط",
+    "market": "imported",
+    "statusRaw": "نسخه‌های بنزینی و هیبرید آن در فهرست عرضه و قیمت بازار ایران دیده می‌شوند.",
+    "fuel": "petrol",
+    "description": "NX کراس‌اوور لوکس لکسوس است و یکی از مدل‌های پرتکرار این برند در بازار ایران محسوب می‌شود.",
+    "note": "نسخهٔ هیبریدی به‌عنوان رکورد جداگانه آمده است؛ نسل و تیپ روی تجهیزات اثر دارد.",
+    "sources": ["https://1car.ir/price", "https://car.ir/lexus"],
+    "image": "assets/images/cars_webp/Lexus_NX.webp"
+  },
+  {
+    "id": "Lexus_NX_Hybrid",
+    "name": "لکسوس NX هیبرید",
+    "brand": "Lexus",
+    "brandRaw": "Lexus؛ وارداتی",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور لوکس هیبریدی",
+    "market": "imported",
+    "statusRaw": "نسخهٔ هیبریدی NX در فهرست قیمت بازار ایران ثبت شده است.",
+    "fuel": "hybrid",
+    "description": "نسخهٔ هیبریدی NX قوای بنزینی و برقی را در یک کراس‌اوور لوکس ترکیب می‌کند.",
+    "note": "این رکورد به نسخهٔ هیبریدی اشاره دارد؛ عکس بدنه با NX هم‌خانواده است.",
+    "sources": ["https://1car.ir/price", "https://car.ir/lexus"],
+    "image": "assets/images/cars_webp/Lexus_NX.webp"
+  },
+  {
+    "id": "Lexus_RX",
+    "name": "لکسوس RX",
+    "brand": "Lexus",
+    "brandRaw": "Lexus؛ وارداتی",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور لوکس متوسط",
+    "market": "imported",
+    "statusRaw": "نسخه‌های بنزینی و هیبرید RX در بازار ایران حضور دارند.",
+    "fuel": "petrol",
+    "description": "RX از کراس‌اوورهای لوکس شناخته‌شدهٔ لکسوس است و چندین نسل آن در ایران خریدوفروش شده‌اند.",
+    "note": "نسخهٔ هیبریدی به‌عنوان رکورد جداگانه آمده است؛ سال و تیپ باید برای هر خودرو مشخص شود.",
+    "sources": ["https://1car.ir/price", "https://car.ir/lexus"],
+    "image": "assets/images/cars_webp/Lexus_RX.webp"
+  },
+  {
+    "id": "Lexus_RX_Hybrid",
+    "name": "لکسوس RX هیبرید",
+    "brand": "Lexus",
+    "brandRaw": "Lexus؛ وارداتی",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور لوکس هیبریدی",
+    "market": "imported",
+    "statusRaw": "نسخهٔ هیبریدی RX در فهرست قیمت بازار ایران ثبت شده است.",
+    "fuel": "hybrid",
+    "description": "RX هیبرید نسخهٔ بنزینی-برقی این کراس‌اوور لوکس است و در عرضه‌های جدید بازار ایران نیز دیده می‌شود.",
+    "note": "این رکورد به قوای محرکهٔ هیبریدی اختصاص دارد؛ عکس بدنه با RX هم‌خانواده است.",
+    "sources": ["https://1car.ir/price", "https://car.ir/lexus"],
+    "image": "assets/images/cars_webp/Lexus_RX.webp"
+  },
+  {
+    "id": "Lexus_LX",
+    "name": "لکسوس LX",
+    "brand": "Lexus",
+    "brandRaw": "Lexus؛ وارداتی",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند لوکس فول‌سایز آفرودی",
+    "market": "imported",
+    "statusRaw": "نسل‌های مختلف LX، از جمله مدل‌های جدید، در بازار وارداتی ایران حضور دارند.",
+    "fuel": "petrol",
+    "description": "LX شاسی‌بلند لوکس بزرگ لکسوس و هم‌خانوادهٔ فنی تویوتا لندکروزر است.",
+    "note": "موتور، سامانهٔ انتقال نیرو و تجهیزات با نسل و مدل سال تفاوت دارد.",
+    "sources": ["https://1car.ir/price", "https://car.ir/lexus"],
+    "image": "assets/images/cars_webp/Lexus_LX.webp"
+  },
+  {
+    "id": "Land_Rover_Discovery_Sport",
+    "name": "لندروور دیسکاوری اسپرت",
+    "brand": "Land Rover",
+    "brandRaw": "Land Rover؛ وارداتی",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور لوکس جمع‌وجور",
+    "market": "imported",
+    "statusRaw": "برای مدل‌های جدید آن قیمت بازار ایران درج شده است.",
+    "fuel": "petrol",
+    "description": "Discovery Sport کراس‌اوور لوکس لندروور با تمرکز بر کاربرد خانوادگی و توانایی مسیرهای دشوار است.",
+    "note": "چیدمان صندلی، موتور و تجهیزات با نسخهٔ وارداتی تغییر می‌کند.",
+    "sources": ["https://1car.ir/price"],
+    "image": "assets/images/cars_webp/Land_Rover_Discovery_Sport.webp"
+  },
+  {
+    "id": "Land_Rover_Defender",
+    "name": "لندروور دیفندر",
+    "brand": "Land Rover",
+    "brandRaw": "Land Rover؛ وارداتی",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند آفرودی لوکس",
+    "market": "imported",
+    "statusRaw": "نسخه‌های سه‌در و پنج‌در جدید در فهرست قیمت بازار ایران آمده‌اند.",
+    "fuel": "petrol",
+    "description": "Defender شاسی‌بلند آفرودی لندروور است که نسل جدید آن در کنار نمونه‌های قدیمی‌تر در ایران شناخته می‌شود.",
+    "note": "بدنه، موتور و تجهیزات بین نسخه‌های کوتاه و بلند متفاوت است.",
+    "sources": ["https://1car.ir/price"],
+    "image": "assets/images/cars_webp/Land_Rover_Defender.webp"
+  },
+  {
+    "id": "Range_Rover_Evoque_L",
+    "name": "رنج‌روور ایووک L",
+    "brand": "Land Rover",
+    "brandRaw": "Range Rover؛ زیرمجموعهٔ Land Rover و وارداتی",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور لوکس با فاصلهٔ محوری بلند",
+    "market": "imported",
+    "statusRaw": "نسخهٔ Evoque L مدل ۲۰۲۵ در فهرست قیمت بازار ایران ثبت شده است.",
+    "fuel": "petrol",
+    "description": "Evoque L نسخهٔ کشیده‌تر رنج‌روور ایووک برای بازارهای منتخب است و در فهرست وارداتی ایران نیز دیده می‌شود.",
+    "note": "این خودرو با رنج‌روور ایووک استاندارد از نظر فاصلهٔ محوری تفاوت دارد.",
+    "sources": ["https://1car.ir/price"],
+    "image": "assets/images/cars_webp/Range_Rover_Evoque_L.webp"
+  },
+  {
+    "id": "Range_Rover_Velar",
+    "name": "رنج‌روور ولار",
+    "brand": "Land Rover",
+    "brandRaw": "Range Rover؛ زیرمجموعهٔ Land Rover و وارداتی",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند لوکس متوسط",
+    "market": "imported",
+    "statusRaw": "مدل‌های جدید Velar در فهرست قیمت بازار ایران دیده می‌شوند.",
+    "fuel": "petrol",
+    "description": "Velar شاسی‌بلند لوکس میان‌اندازهٔ رنج‌روور با طراحی ساده و فناوری‌های رفاهی مدرن است.",
+    "note": "موتور و سطح تجهیزات به نمونهٔ واردشده وابسته است.",
+    "sources": ["https://1car.ir/price"],
+    "image": "assets/images/cars_webp/Range_Rover_Velar.webp"
+  },
+  {
+    "id": "Mazda_CX50",
+    "name": "مزدا CX-50",
+    "brand": "Mazda",
+    "brandRaw": "Mazda؛ وارداتی",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور جمع‌وجور",
+    "market": "imported",
+    "statusRaw": "مدل‌های ۲۰۲۴ و ۲۰۲۵ آن برای بازار ایران قیمت‌گذاری شده‌اند.",
+    "fuel": "petrol",
+    "description": "CX-50 کراس‌اوور مزدا با طراحی متمایل به استفادهٔ بیرون‌شهری و کابین خانوادگی است.",
+    "note": "موتور و تجهیزات نمونه‌های وارداتی با بازار مبدأ تفاوت دارد.",
+    "sources": ["https://1car.ir/price"],
+    "image": "assets/images/cars_webp/Mazda_CX50.webp"
+  },
+  {
+    "id": "Mazda_EZ6",
+    "name": "مزدا EZ-6",
+    "brand": "Mazda",
+    "brandRaw": "Mazda؛ وارداتی",
+    "body": "sedan",
+    "bodyRaw": "سدان فست‌بک برقی بردافزا",
+    "market": "imported",
+    "fuel": "hybrid",
+    "statusRaw": "مدل ۲۰۲۵ آن هم قیمت بازار و هم قیمت عرضهٔ نمایندگی دارد.",
+    "description": "EZ-6 سدان مدرن مزداست که در نسخهٔ بردافزا از موتور بنزینی برای پشتیبانی از سامانهٔ برقی استفاده می‌کند.",
+    "note": "نسخهٔ تمام‌برقی نیز در بعضی بازارها وجود دارد؛ این رکورد نسخهٔ بردافزای عرضه‌شده را نمایندگی می‌کند.",
+    "sources": ["https://1car.ir/price"],
+    "image": "assets/images/cars_webp/Mazda_EZ6.webp"
+  },
+  {
+    "id": "Mazda_EZ60",
+    "name": "مزدا EZ-60 EREV",
+    "brand": "Mazda",
+    "brandRaw": "Mazda؛ وارداتی",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور برقی بردافزا",
+    "market": "imported",
+    "fuel": "hybrid",
+    "statusRaw": "نسخه‌های ۲۰۲۵ و ۲۰۲۶ آن در فهرست قیمت بازار و نمایندگی ایران آمده‌اند.",
+    "description": "EZ-60 EREV کراس‌اوور برقی مزدا با افزایش‌دهندهٔ برد بنزینی است.",
+    "note": "این نسخه هیبرید بردافزاست، نه خودروی تمام‌برقی؛ مشخصات باتری به تیپ وارداتی وابسته است.",
+    "sources": ["https://1car.ir/price"],
+    "image": "assets/images/cars_webp/Mazda_EZ60.webp"
+  },
+  {
+    "id": "Kia_EV5",
+    "name": "کیا EV5",
+    "brand": "Kia",
+    "brandRaw": "Kia؛ وارداتی",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور خانوادگی تمام‌برقی",
+    "market": "imported",
+    "fuel": "electric",
+    "statusRaw": "مدل ۲۰۲۵ آن در فهرست قیمت بازار ایران ثبت شده است.",
+    "description": "EV5 کراس‌اوور تمام‌برقی کیا با کابین خانوادگی و فضای بار کاربردی است.",
+    "note": "ظرفیت باتری، برد و توان شارژ به نسخهٔ واردشده وابسته است.",
+    "sources": ["https://1car.ir/price"],
+    "image": "assets/images/cars_webp/Kia_EV5.webp"
+  },
+  {
+    "id": "Kia_K4",
+    "name": "کیا K4",
+    "brand": "Kia",
+    "brandRaw": "Kia؛ وارداتی",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت",
+    "market": "imported",
+    "fuel": "petrol",
+    "statusRaw": "عرضهٔ نمایندگی مدل ۲۰۲۶ آن در فهرست بازار ایران ثبت شده است.",
+    "description": "K4 سدان کامپکت نسل جدید کیاست که در رده‌ای بالاتر از خودروهای اقتصادی این برند قرار می‌گیرد.",
+    "note": "موتور و سطح تجهیزات با تیپ و بازار مبدأ تغییر می‌کند.",
+    "sources": ["https://1car.ir/price"],
+    "image": "assets/images/cars_webp/Kia_K4.webp"
+  },
+  {
+    "id": "Kia_Stonic",
+    "name": "کیا استونیک",
+    "brand": "Kia",
+    "brandRaw": "Kia؛ وارداتی",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور شهری کوچک",
+    "market": "imported",
+    "fuel": "petrol",
+    "statusRaw": "عرضهٔ نمایندگی مدل ۲۰۲۶ آن در فهرست بازار ایران ثبت شده است.",
+    "description": "Stonic کراس‌اوور کوچک و شهری کیا با ابعاد مناسب رفت‌وآمد روزانه است.",
+    "note": "پیشرانه و تجهیزات به تیپ وارداتی وابسته است.",
+    "sources": ["https://1car.ir/price"],
+    "image": "assets/images/cars_webp/Kia_Stonic.webp"
+  },
+  {
+    "id": "BAW_212",
+    "name": "بائو ۲۱۲",
+    "brand": "BAW",
+    "brandRaw": "BAW؛ وارداتی",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند آفرودی کلاسیک‌سبک",
+    "market": "imported",
+    "fuel": "petrol",
+    "statusRaw": "مدل ۱۴۰۵ آن در فهرست خودروهای قیمت‌گذاری‌شدهٔ بازار ایران آمده است.",
+    "description": "212 شاسی‌بلند آفرودی بائو با طرح جعبه‌ای و جزئیات الهام‌گرفته از خودروهای نظامی کلاسیک است.",
+    "note": "نسخه‌ها و مشخصات فنی با سال ساخت و بازار مقصد فرق می‌کنند.",
+    "sources": ["https://1car.ir/price"],
+    "image": "assets/images/cars_webp/BAW_212.webp"
+  },
+  {
+    "id": "Changan_Eado_EV460",
+    "name": "چانگان ایدو EV460",
+    "brand": "Changan",
+    "brandRaw": "Changan؛ وارداتی",
+    "body": "sedan",
+    "bodyRaw": "سدان تمام‌برقی",
+    "market": "imported",
+    "fuel": "electric",
+    "statusRaw": "مدل ۲۰۲۴ آن در فهرست قیمت خودروهای بازار ایران ثبت شده است.",
+    "description": "Eado EV460 نسخهٔ تمام‌برقی سدان ایدو است و از مدل بنزینی ایدو قوای محرکهٔ متفاوتی دارد.",
+    "note": "این رکورد با چانگان ایدو بنزینی موجود در فهرست تفاوت دارد.",
+    "sources": ["https://1car.ir/price"],
+    "image": "assets/images/cars_webp/Changan_Eado_EV460.webp"
+  },
+  {
+    "id": "Toyota_bZ5",
+    "name": "تویوتا bZ5",
+    "brand": "Toyota",
+    "brandRaw": "Toyota؛ وارداتی",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور کوپهٔ تمام‌برقی",
+    "market": "imported",
+    "fuel": "electric",
+    "statusRaw": "عرضهٔ نمایندگی مدل ۲۰۲۵ آن در فهرست قیمت بازار ایران ثبت شده است.",
+    "description": "bZ5 یک کراس‌اوور تمام‌برقی تویوتاست که در فهرست عرضهٔ وارداتی ایران نیز دیده می‌شود.",
+    "note": "برد و تجهیزات به تیپ و نسخهٔ واردشده وابسته است.",
+    "sources": ["https://1car.ir/price"],
+    "image": "assets/images/cars_webp/Toyota_bZ5.webp"
+  },
+  {
+    "id": "Toyota_Avalon",
+    "name": "تویوتا آوالون",
+    "brand": "Toyota",
+    "brandRaw": "Toyota؛ وارداتی",
+    "body": "sedan",
+    "bodyRaw": "سدان بزرگ و لوکس",
+    "market": "imported",
+    "fuel": "petrol",
+    "statusRaw": "مدل ۲۰۲۵ آن در فهرست قیمت بازار ایران ثبت شده است.",
+    "description": "Avalon سدان بزرگ و راحت تویوتاست که در کنار کمری و آریون در بازار ایران شناخته می‌شود.",
+    "note": "نسل و تیپ وارداتی روی موتور و تجهیزات اثر دارد؛ بعضی بازارها نسخهٔ هیبرید نیز داشته‌اند.",
+    "sources": ["https://1car.ir/price"],
+    "image": "assets/images/cars_webp/Toyota_Avalon.webp"
+  },
+  {
+    "id": "Toyota_Corolla_Hybrid",
+    "name": "تویوتا کرولا هیبرید",
+    "brand": "Toyota",
+    "brandRaw": "Toyota؛ وارداتی",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت هیبریدی",
+    "market": "imported",
+    "fuel": "hybrid",
+    "statusRaw": "نسخهٔ هیبرید مدل ۲۰۲۶ در فهرست عرضه و قیمت بازار ایران ثبت شده است.",
+    "description": "کرولا هیبرید نسخهٔ بنزینی-برقی سدان پرتیراژ تویوتاست که برای مصرف کمتر طراحی شده است.",
+    "note": "تصویر از خانوادهٔ کرولا است؛ نسل، تجهیزات و جزئیات بدنه با نسخهٔ بازار تفاوت دارد.",
+    "sources": ["https://1car.ir/price"],
+    "image": "assets/images/cars_webp/Toyota_Corolla.webp"
+  },
+  {
+    "id": "Toyota_Highlander_Hybrid",
+    "name": "تویوتا هایلندر هیبرید",
+    "brand": "Toyota",
+    "brandRaw": "Toyota؛ وارداتی",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند خانوادگی هیبریدی",
+    "market": "imported",
+    "fuel": "hybrid",
+    "statusRaw": "نسخهٔ هیبرید مدل ۲۰۲۵ آن در فهرست قیمت بازار ایران آمده است.",
+    "description": "Highlander Hybrid شاسی‌بلند خانوادگی تویوتا با سامانهٔ بنزینی-برقی است.",
+    "note": "تصویر از خانوادهٔ Highlander است؛ تعداد صندلی و تجهیزات با نسخهٔ وارداتی تغییر می‌کند.",
+    "sources": ["https://1car.ir/price"],
+    "image": "assets/images/cars_webp/Toyota_Highlander.webp"
+  },
+  {
+    "id": "Toyota_Land_Cruiser_Hybrid",
+    "name": "تویوتا لندکروزر هیبرید",
+    "brand": "Toyota",
+    "brandRaw": "Toyota؛ وارداتی",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند بزرگ آفرودی هیبریدی",
+    "market": "imported",
+    "fuel": "hybrid",
+    "statusRaw": "نسخه‌های هیبرید مدل‌های ۲۰۲۵ و ۲۰۲۶ آن در فهرست قیمت بازار ایران ثبت شده‌اند.",
+    "description": "لندکروزر هیبرید نسخهٔ بنزینی-برقی شاسی‌بلند بزرگ تویوتاست.",
+    "note": "تصویر از خانوادهٔ Land Cruiser است؛ پیشرانه و امکانات با نسل و تیپ متفاوت است.",
+    "sources": ["https://1car.ir/price"],
+    "image": "assets/images/cars_webp/Toyota_Land_Cruiser.webp"
+  },
+  {
+    "id": "MARS_C300",
+    "name": "مارس C300",
+    "brand": "Arsham Motor",
+    "brandRaw": "MARS؛ عرضه و مونتاژ آرشام موتور",
+    "body": "crossover",
+    "bodyRaw": "کراس‌اوور بنزینی متوسط",
+    "market": "both",
+    "fuel": "petrol",
+    "statusRaw": "نسخهٔ C300 Eco برای فروش در ایران اعلام شده و خانوادهٔ MARS در برنامهٔ مونتاژ آرشام موتور قرار دارد.",
+    "description": "C300 کراس‌اوور برند MARS است که توسط آرشام موتور برای بازار ایران عرضه می‌شود.",
+    "note": "نسخه‌های Eco و Pro از نظر تجهیزات تفاوت دارند؛ وضعیت ساخت هر محموله ممکن است متفاوت باشد.",
+    "sources": ["https://car.ir/news/32388-autonovin-new-sale-7-1405", "https://www.arsham-motor.com/mars/", "https://iranev.net/importer/arsham-motor/"],
+    "image": "assets/images/cars_webp/MARS_C300.webp"
+  },
+  {
+    "id": "Volkswagen_Beetle",
+    "name": "فولکس‌واگن بیتل",
+    "brand": "Volkswagen",
+    "brandRaw": "Volkswagen؛ واردات قدیمی",
+    "body": "other",
+    "bodyRaw": "خودروی کلاسیک دو در شهری",
+    "market": "imported",
+    "fuel": "petrol",
+    "statusRaw": "از خودروهای وارداتی قدیمی و شناخته‌شده در ایران؛ عرضهٔ رسمی فعلی ندارد.",
+    "description": "بیتل از خودروهای کلاسیک فولکس‌واگن است که نمونه‌های قدیمی آن در ایران نیز دیده می‌شوند.",
+    "note": "سال ساخت و جزئیات فنی نمونه‌های موجود در ایران متفاوت است؛ تصویر بازسازی تصویری یک بیتل کلاسیک است.",
+    "sources": ["https://www.radiofarda.com/a/f4_vw_returns_iran_car_sale/28596013.html", "https://www.saadatrent.com/mag/iran/old-cars/"],
+    "image": "assets/images/cars_webp/Volkswagen_Beetle.webp"
+  },
+  {
+    "id": "Volkswagen_Transporter_T2",
+    "name": "فولکس‌واگن ترنسپورتر T2 (بولی)",
+    "brand": "Volkswagen",
+    "brandRaw": "Volkswagen؛ واردات قدیمی",
+    "body": "van",
+    "bodyRaw": "ون کلاسیک",
+    "market": "imported",
+    "fuel": "petrol",
+    "statusRaw": "نسخه‌های کلاسیک بولی از دههٔ ۱۳۴۰ به ایران وارد شدند و امروزه بیشتر به‌صورت خودروهای قدیمی و کلکسیونی دیده می‌شوند.",
+    "description": "ترنسپورتر T2 نسل کلاسیک ون فولکس‌واگن است که با نام بولی نیز شناخته می‌شود.",
+    "note": "نمونه‌های موجود ممکن است از نظر سال، سقف، کاربری و تغییرات بازسازی با هم تفاوت داشته باشند.",
+    "sources": ["https://www.radiofarda.com/a/f4_vw_returns_iran_car_sale/28596013.html"],
+    "image": "assets/images/cars_webp/Volkswagen_Transporter_T2.webp"
+  },
+  {
+    "id": "Mitsubishi_Galant",
+    "name": "میتسوبیشی گالانت",
+    "brand": "Mitsubishi",
+    "brandRaw": "Mitsubishi؛ وارداتی",
+    "body": "sedan",
+    "bodyRaw": "سدان خانوادگی کلاسیک",
+    "market": "imported",
+    "fuel": "petrol",
+    "statusRaw": "نسل‌های قدیمی آن در دهه‌های ۱۳۷۰ و ۱۳۸۰ وارد ایران شدند و اکنون در بازار خودروهای کارکرده و کلاسیک حضور دارند.",
+    "description": "گالانت سدان خانوادگی میتسوبیشی است که نسل‌های قدیمی آن میان خودروهای ژاپنی شناخته‌شدهٔ ایران قرار می‌گیرند.",
+    "note": "نسل، موتور و تیپ خودروهای موجود در ایران متفاوت است؛ تصویر، نمایی از یک نسل کلاسیک است.",
+    "sources": ["https://www.sarpoosh.com/car-news/car-automobile/car-automobile980904241.html"],
+    "image": "assets/images/cars_webp/Mitsubishi_Galant.webp"
+  },
+  {
+    "id": "Fiat_131",
+    "name": "فیات ۱۳۱",
+    "brand": "Fiat",
+    "brandRaw": "Fiat؛ وارداتی قدیمی",
+    "body": "sedan",
+    "bodyRaw": "سدان کلاسیک خانوادگی",
+    "market": "imported",
+    "fuel": "petrol",
+    "statusRaw": "از فیات‌های واردشده به ایران در دههٔ ۱۳۵۰؛ نمونه‌های باقی‌مانده بیشتر در بازار خودروهای کلاسیک دیده می‌شوند.",
+    "description": "فیات ۱۳۱ سدان خانوادگی ایتالیایی دههٔ ۱۹۷۰ است که در کنار فیات ۱۳۲ در ایران شناخته می‌شد.",
+    "note": "نسل و تیپ نمونه‌های باقی‌مانده متفاوت است؛ تصویر، بازسازی تصویری یک فیات ۱۳۱ کلاسیک است.",
+    "sources": ["https://vaajeh.blogfa.com/post/392", "https://www.saadatrent.com/mag/iran/old-cars/"],
+    "image": "assets/images/cars_webp/Fiat_131.webp"
+  },
+  {
+    "id": "Fiat_132",
+    "name": "فیات ۱۳۲",
+    "brand": "Fiat",
+    "brandRaw": "Fiat؛ وارداتی قدیمی",
+    "body": "sedan",
+    "bodyRaw": "سدان کلاسیک خانوادگی",
+    "market": "imported",
+    "fuel": "petrol",
+    "statusRaw": "از خودروهای ایتالیایی واردشده به ایران در دههٔ ۱۳۵۰؛ اکنون بیشتر نمونه‌های کلاسیک آن باقی مانده‌اند.",
+    "description": "فیات ۱۳۲ سدان خانوادگی بزرگ‌تری از ۱۳۱ بود و از مدل‌های شاخص فیات در بازار ایرانِ دههٔ ۱۳۵۰ به‌شمار می‌رفت.",
+    "note": "سال تولید و جزئیات فنی نمونه‌ها متفاوت است؛ تصویر، بازسازی تصویری یک فیات ۱۳۲ کلاسیک است.",
+    "sources": ["https://vaajeh.blogfa.com/post/392"],
+    "image": "assets/images/cars_webp/Fiat_132.webp"
+  },
+  {
+    "id": "Opel_Astra",
+    "name": "اوپل آسترا",
+    "brand": "Opel",
+    "brandRaw": "Opel؛ وارداتی",
+    "body": "hatchback",
+    "bodyRaw": "هاچ‌بک کامپکت",
+    "market": "imported",
+    "fuel": "petrol",
+    "statusRaw": "نسل‌های قدیمی آن در دههٔ ۱۳۷۰ و پس از آن به ایران وارد شدند؛ امروز بیشتر در بازار خودروهای کارکرده دیده می‌شود.",
+    "description": "آسترا هاچ‌بک/خودروی کامپکت اوپل است که در کنار کورسا و وکترا در بازار ایران شناخته می‌شود.",
+    "note": "این رکورد نمایندهٔ خانوادهٔ آستراست؛ نسل و نوع بدنهٔ نمونه‌ها ممکن است متفاوت باشد.",
+    "sources": ["https://car.ir/opel"],
+    "image": "assets/images/cars_webp/Opel_Astra.webp"
+  },
+  {
+    "id": "Opel_Vectra",
+    "name": "اوپل وکترا",
+    "brand": "Opel",
+    "brandRaw": "Opel؛ وارداتی قدیمی",
+    "body": "sedan",
+    "bodyRaw": "سدان خانوادگی متوسط",
+    "market": "imported",
+    "fuel": "petrol",
+    "statusRaw": "نسل‌های قدیمی وکترا در دههٔ ۱۳۷۰ و ۱۳۸۰ وارد ایران شدند؛ اکنون بیشتر در بازار کارکرده حضور دارد.",
+    "description": "وکترا سدان خانوادگی اوپل است که در دههٔ ۱۳۷۰ در کنار آسترا و کورسا در بازار ایران شناخته شد.",
+    "note": "نسل و موتور نمونه‌های موجود متفاوت است؛ تصویر، نمایی از یک نسل قدیمی وکتراست.",
+    "sources": ["https://car.ir/opel"],
+    "image": "assets/images/cars_webp/Opel_Vectra.webp"
+  },
+  {
+    "id": "Opel_Omega",
+    "name": "اوپل امگا",
+    "brand": "Opel",
+    "brandRaw": "Opel؛ وارداتی قدیمی",
+    "body": "sedan",
+    "bodyRaw": "سدان بزرگ خانوادگی",
+    "market": "imported",
+    "fuel": "petrol",
+    "statusRaw": "نسخه‌های قدیمی امگا به‌صورت وارداتی در ایران حضور داشته‌اند و امروز در بازار خودروهای کارکرده و کلاسیک دیده می‌شوند.",
+    "description": "امگا سدان بزرگ اوپل بود که در دههٔ ۱۳۷۰ در میان خودروهای اروپایی بازار ایران شناخته شد.",
+    "note": "سال ساخت و پیشرانهٔ نمونه‌های واردشده یکسان نیست؛ تصویر نمایندهٔ یک نسل کلاسیک است.",
+    "sources": ["https://car.ir/opel"],
+    "image": "assets/images/cars_webp/Opel_Omega.webp"
+  },
+  {
+    "id": "Renault_Fluence",
+    "name": "رنو فلوئنس",
+    "brand": "Renault",
+    "brandRaw": "Renault؛ وارداتی",
+    "body": "sedan",
+    "bodyRaw": "سدان خانوادگی متوسط",
+    "market": "imported",
+    "fuel": "petrol",
+    "statusRaw": "در دههٔ ۱۳۹۰ به‌صورت وارداتی در ایران عرضه شد؛ اکنون عمدتاً در بازار خودروهای کارکرده حضور دارد.",
+    "description": "فلوئنس سدان خانوادگی رنو است که در چند تیپ و سال ساخت وارد بازار ایران شد.",
+    "note": "نسخهٔ موتور، گیربکس و تجهیزات با سال ساخت و تیپ تفاوت دارد.",
+    "sources": ["https://www.mashin3.com/car/renault/fluence-2016-2017"],
+    "image": "assets/images/cars_webp/Renault_Fluence.webp"
+  },
+  {
+    "id": "Renault_Symbol",
+    "name": "رنو سیمبل",
+    "brand": "Renault",
+    "brandRaw": "Renault؛ وارداتی",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت",
+    "market": "imported",
+    "fuel": "petrol",
+    "statusRaw": "از سال ۱۳۹۴ به‌صورت وارداتی در بازار ایران عرضه شد؛ نمونه‌های آن اکنون در بازار کارکرده دیده می‌شوند.",
+    "description": "سیمبل سدان کامپکت رنو است که به‌عنوان خودروی وارداتی در ایران عرضه شد.",
+    "note": "نسل، تیپ و سطح تجهیزات خودروهای موجود در ایران متفاوت است.",
+    "sources": ["https://digiato.com/article/2018/06/01/review-renault-symbol-specifications-options-price"],
+    "image": "assets/images/cars_webp/Renault_Symbol.webp"
+  },
+  {
+    "id": "Lada_Granta",
+    "name": "لادا گرانتا",
+    "brand": "Lada",
+    "brandRaw": "Lada؛ مدل معرفی‌شده برای بازار ایران",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت",
+    "market": "imported",
+    "fuel": "petrol",
+    "statusRaw": "در کنار چند مدل لادا برای عرضه به بازار ایران معرفی شد؛ زمان و گسترهٔ عرضه ممکن است تغییر کند.",
+    "description": "گرانتا سدان اقتصادی لادا است که در فهرست مدل‌های معرفی‌شده برای بازار ایران قرار گرفت.",
+    "note": "معرفی یا برنامهٔ عرضه لزوماً به معنی موجودی پایدار در بازار نیست.",
+    "sources": ["https://www.autonews.ru/news/656ecafd9a794712a150e22a", "https://www.nika-group.ir/nika-motor"],
+    "image": "assets/images/cars_webp/Lada_Granta.webp"
+  },
+  {
+    "id": "Lada_Vesta_Sport",
+    "name": "لادا وستا اسپرت‌لاین",
+    "brand": "Lada",
+    "brandRaw": "Lada؛ مدل معرفی‌شده برای بازار ایران",
+    "body": "sedan",
+    "bodyRaw": "سدان اسپرت کامپکت",
+    "market": "imported",
+    "fuel": "petrol",
+    "statusRaw": "نسخهٔ Sportline در میان مدل‌های معرفی‌شدهٔ لادا برای بازار ایران قرار داشت؛ زمان عرضهٔ واقعی ممکن است تغییر کند.",
+    "description": "وستا اسپرت‌لاین نسخهٔ اسپرت‌تر سدان لادا وستاست که برای بازار ایران معرفی شد.",
+    "note": "این مدل را با Vesta SW Cross، که بدنهٔ استیشن کراس‌اوور دارد، اشتباه نگیرید.",
+    "sources": ["https://news.drom.ru/95683.html", "https://www.nika-group.ir/nika-motor"],
+    "image": "assets/images/cars_webp/Lada_Vesta_Sport.webp"
+  },
+  {
+    "id": "Lada_Vesta_SW_Cross",
+    "name": "لادا وستا SW کراس",
+    "brand": "Lada",
+    "brandRaw": "Lada؛ مدل معرفی‌شده برای بازار ایران",
+    "body": "crossover",
+    "bodyRaw": "استیشن کراس‌اوور",
+    "market": "imported",
+    "fuel": "petrol",
+    "statusRaw": "در گروه مدل‌های معرفی‌شدهٔ لادا برای بازار ایران قرار گرفت؛ عرضه و موجودی آن به برنامهٔ واردکننده وابسته است.",
+    "description": "وستا SW کراس نسخهٔ استیشن با ارتفاع و پوشش‌های بدنهٔ کراس‌اوور از خانوادهٔ وستاست.",
+    "note": "مدل معرفی‌شده برای ایران با تیپ‌های مختلف وستا در بازارهای دیگر یکسان فرض نشود.",
+    "sources": ["https://news.drom.ru/95683.html", "https://www.nika-group.ir/nika-motor"],
+    "image": "assets/images/cars_webp/Lada_Vesta_SW_Cross.webp"
+  },
+  {
+    "id": "Lada_Niva_Travel",
+    "name": "لادا نیوا تراول",
+    "brand": "Lada",
+    "brandRaw": "Lada؛ مدل معرفی‌شده برای بازار ایران",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند آفرودی",
+    "market": "imported",
+    "fuel": "petrol",
+    "statusRaw": "در میان مدل‌های معرفی‌شدهٔ لادا برای بازار ایران قرار گرفت؛ زمان و گسترهٔ عرضه ممکن است تغییر کند.",
+    "description": "نیوا تراول شاسی‌بلند کاربردی لادا است که به‌عنوان یکی از مدل‌های برنامه‌ریزی‌شده برای بازار ایران معرفی شد.",
+    "note": "با نیوا لجند و نسل کلاسیک نیوا تفاوت دارد؛ معرفی مدل تضمین‌کنندهٔ موجودی دائمی نیست.",
+    "sources": ["https://news.drom.ru/95683.html", "https://gadgetnews.net/805519/nika-motor-lada-niva-unveiled/"],
+    "image": "assets/images/cars_webp/Lada_Niva_Travel.webp"
+  },
+  {
+    "id": "Honda_Accord_e_PHEV",
+    "name": "هوندا آکورد e:PHEV",
+    "brand": "Honda",
+    "brandRaw": "Honda؛ وارداتی",
+    "body": "sedan",
+    "bodyRaw": "سدان پلاگین‌هیبرید",
+    "market": "imported",
+    "fuel": "hybrid",
+    "statusRaw": "نسخهٔ پلاگین‌هیبرید مدل ۲۰۲۵ برای فروش در طرح وارداتی ایران اعلام شده است.",
+    "description": "آکورد e:PHEV نسخهٔ پلاگین‌هیبرید سدان آکورد است که برای واردات و فروش در ایران معرفی شد.",
+    "note": "قابلیت پیمایش برقی و مشخصات تجهیزات به تیپ و محمولهٔ واردشده وابسته است.",
+    "sources": ["https://www.mashin3.com/fa/news-view/38771/%D8%B4%D8%B1%D8%A7%DB%8C%D8%B7-%D9%81%D8%B1%D9%88%D8%B4-%D9%87%D9%88%D9%86%D8%AF%D8%A7-%D8%A2%DA%A9%D9%88%D8%B1%D8%AF.html", "https://digiato.com/car/honda-accord-phev-added-to-list-of-imported-cars-february-2026"],
+    "image": "assets/images/cars_webp/Honda_Accord_e_PHEV.webp"
+  },
+  {
+    "id": "Toyota_Carina",
+    "name": "تویوتا کارینا",
+    "brand": "Toyota",
+    "brandRaw": "Toyota؛ وارداتی قدیمی",
+    "body": "sedan",
+    "bodyRaw": "سدان کامپکت کلاسیک",
+    "market": "imported",
+    "fuel": "petrol",
+    "statusRaw": "نسل نخست آن در دههٔ ۱۳۵۰ به ایران وارد شد و نمونه‌های کلاسیکش همچنان در بازار و میان علاقه‌مندان دیده می‌شوند.",
+    "description": "کارینا سدان ژاپنی تویوتا است که نسل نخست آن در ایران با لقب‌هایی مانند «شکاری» و «خرگوشی» شناخته می‌شد.",
+    "note": "این رکورد به کارینای کلاسیک نسل نخست اشاره دارد؛ نسل‌ها و تیپ‌های کارینا در بازارهای مختلف متفاوت‌اند.",
+    "sources": ["https://poollnews.ir/383292/", "https://armaneghtesadi.com/289437/1397/12/15/%D8%AA%D9%88%DB%8C%D9%88%D8%AA%D8%A7-%DA%A9%D8%A7%D8%B1%DB%8C%D9%86%D8%A7%D8%9B-%D8%AE%D8%A7%D8%B5%E2%80%8E%D8%AA%D8%B1%DB%8C%D9%86-%DA%A9%D9%84%D8%A7%D8%B3%DB%8C%DA%A9-%D9%82%D8%AF%DB%8C%D9%85%DB%8C/"],
+    "image": "assets/images/cars_webp/Toyota_Carina.webp"
+  },
+  {
+    "id": "Chevrolet_Blazer",
+    "name": "شورولت بلیزر (GMC جیمی)",
+    "brand": "Chevrolet",
+    "brandRaw": "Chevrolet؛ وارداتی کلاسیک",
+    "body": "suv",
+    "bodyRaw": "شاسی‌بلند بزرگ کلاسیک",
+    "market": "imported",
+    "fuel": "petrol",
+    "statusRaw": "نمونه‌های دههٔ ۱۳۵۰ آن به ایران وارد شدند؛ اکنون بیشتر در بازار خودروهای کلاسیک و کلکسیونی دیده می‌شوند.",
+    "description": "بلیزر K5 شاسی‌بلند بزرگ آمریکایی است که در ایران با نام شورولت بلیزر و گاهی GMC جیمی شناخته می‌شود.",
+    "note": "موتور، تجهیزات و جزئیات بدنه با سال ساخت و نسخه تفاوت دارد؛ تصویر بازسازی تصویری یک بلیزر کلاسیک است.",
+    "sources": ["https://www.sarpoosh.com/car-news/car-automobile/car-automobile980904241.html", "https://www.khodrobank.com/reviews/11349/%D9%86%DA%AF%D8%A7%D9%87%DB%8C-%D8%A8%D9%87-%D9%82%DB%8C%D9%85%D8%AA-%D9%88-%D8%B4%D8%B1%D8%A7%DB%8C%D8%B7-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%AF%D8%B3%D8%AA-%D8%AF%D9%88%D9%85-%D8%B4%D9%88%D8%B1%D9%88%D9%84%D8%AA-%D8%A8%D9%84%DB%8C%D8%B2%D8%B1%D8%9B-%D8%B9%D8%B8%DB%8C%D9%85-%D8%A7%D9%84%D8%AC%D8%AB%D9%87-%D9%87%D9%85%D9%88%D8%A7%D8%B1%D9%87-%D9%85%D8%AD%D8%A8%D9%88%D8%A8"],
+    "image": "assets/images/cars_webp/Chevrolet_Blazer.webp"
   }
 ]

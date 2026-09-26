@@ -2,10 +2,47 @@ import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:flutter/foundation.dart' show compute;
+
 import '../models/car.dart';
+import '../models/deals.dart';
 import '../models/price.dart';
 import 'price_source_registry.dart';
 import 'price_sources.dart';
+
+/// Outcome of a deals crawl: scored below-market quotes for one model.
+class DealsResult {
+  const DealsResult({
+    required this.deals,
+    required this.sourcesQueried,
+    required this.sourcesSucceeded,
+    required this.quotesConsidered,
+    required this.hasBand,
+    this.error,
+  });
+
+  /// Scored rows: deals first, then suspicious ones. Empty when nothing was
+  /// found — which is a valid, expected outcome, not an error.
+  final List<ScoredDeal> deals;
+
+  final int sourcesQueried;
+  final int sourcesSucceeded;
+
+  /// How many priced, non-installment quotes entered scoring at all.
+  final int quotesConsidered;
+
+  /// True when the collected quotes formed a trustworthy reference band
+  /// (enough rows). False means the verdict «فرصتی نبود» would be a lie —
+  /// the caller must show «قیمت مرجع کافی نیست» instead.
+  final bool hasBand;
+
+  final String? error;
+
+  bool get hasDeals => deals.any((d) => d.verdict == DealVerdict.deal);
+
+  List<ScoredDeal> get suspicious =>
+      deals.where((d) => d.verdict == DealVerdict.suspicious).toList();
+}
 
 /// Outcome of a runtime price crawl.
 class LivePriceResult {
@@ -68,7 +105,18 @@ class PriceCrawler {
   /// Freshness window for the memo cache.
   static const Duration cacheTtl = Duration(minutes: 10);
 
+  /// Separate, slightly longer window for the deals crawl: deals don't go
+  /// stale as fast as the headline price, and the deeper crawl is expensive,
+  /// so repeat presses stay polite to the classifieds sites.
+  static const Duration dealsCacheTtl = Duration(minutes: 20);
+
   static final Map<String, _CacheEntry> _cache = {};
+  static final Map<String, _CacheEntry> _dealsCache = {};
+
+  /// Sources whose quotes can mean "below typical": the negotiable
+  /// classifieds only. Factory/valuation tables set the market, they don't
+  /// undercut it.
+  static const Set<String> dealSourceIds = {'divar', 'bama', 'sheypoor'};
 
   /// Fetches live prices for [car], using the cache when it is warm.
   Future<LivePriceResult> fetch(Car car, {bool force = false}) async {
@@ -76,17 +124,95 @@ class PriceCrawler {
     final cached = _cache[key];
     if (!force &&
         cached != null &&
+        cached.result != null &&
         DateTime.now().difference(cached.at) < cacheTtl) {
-      return cached.result;
+      return cached.result!;
+    }
+    // Site responses can contain large HTML/JSON documents. Parse the cold
+    // crawl away from the UI isolate so the first detail open stays responsive.
+    final result = await compute<_PriceCrawlRequest, LivePriceResult>(
+      _runPriceCrawl,
+      _PriceCrawlRequest(
+        car: car,
+        timeout: timeout,
+        maxResults: maxResults,
+        maxPerSource: maxPerSource,
+      ),
+      debugLabel: 'car-price-crawl',
+    );
+    _cache[key] = _CacheEntry(at: DateTime.now(), result: result);
+    return result;
+  }
+
+  /// Runs the deals crawl for [car]: classifieds only, scored, cached.
+  ///
+  /// The regular price crawl asks every source; this one deliberately asks
+  /// Runs the deals crawl for [car]: classifieds only, scored, cached.
+  ///
+  /// The regular price crawl asks every source; this one deliberately asks
+  /// only the classifieds (divar, bama, sheypoor), because "below typical"
+  /// is a property of the negotiable second-hand market — factory price
+  /// tables have nothing to contribute and their rows would only pollute
+  /// the reference band.
+  Future<DealsResult> fetchDeals(
+    Car car, {
+    bool force = false,
+    List<PriceSource>? sources,
+  }) async {
+    final key = car.id;
+    final cached = _dealsCache[key];
+    if (!force &&
+        cached != null &&
+        cached.dealsResult != null &&
+        DateTime.now().difference(cached.at) < dealsCacheTtl) {
+      return cached.dealsResult!;
     }
 
-    final result = await _crawl(car);
-    _cache[key] = _CacheEntry(result, DateTime.now());
+    final classifieds = (sources ?? runtimePriceSources)
+        .where((s) => s.isEnabled && dealSourceIds.contains(s.id))
+        .toList();
+    final queries = _queriesFor(car);
+
+    final futures = <Future<_SourceOutcome>>[];
+    for (final source in classifieds) {
+      futures.add(_querySource(source, queries, car));
+    }
+    final outcomes = await Future.wait(futures);
+
+    final quotes = <PriceQuote>[];
+    var succeeded = 0;
+    for (final outcome in outcomes) {
+      if (outcome.ok) succeeded++;
+      quotes.addAll(outcome.quotes);
+    }
+
+    final scored = DealScorer.scoreQuotes(quotes);
+    final result = DealsResult(
+      deals: scored,
+      sourcesQueried: classifieds.length,
+      sourcesSucceeded: succeeded,
+      quotesConsidered: quotes
+          .where((q) => q.toman > 0 && q.kind != PriceKind.installment)
+          .length,
+      hasBand:
+          quotes.where((q) => q.toman > 0).length >=
+          DealThresholds.minGroupSize,
+      error: succeeded == 0 ? 'اتصال به سایت‌های آگهی برقرار نشد' : null,
+    );
+
+    _dealsCache[key] = _CacheEntry(at: DateTime.now(), dealsResult: result);
     return result;
   }
 
   Future<LivePriceResult> _crawl(Car car) async {
     final sources = runtimePriceSources.where((s) => s.isEnabled).toList();
+    return _crawlSources(sources, car);
+  }
+
+  Future<LivePriceResult> _crawlSources(
+    List<PriceSource> sources,
+    Car car,
+  ) async {
     final queries = _queriesFor(car);
 
     final futures = <Future<_SourceOutcome>>[];
@@ -493,8 +619,36 @@ class _Page {
 }
 
 class _CacheEntry {
-  const _CacheEntry(this.result, this.at);
+  const _CacheEntry({required this.at, this.result, this.dealsResult});
 
-  final LivePriceResult result;
+  /// Set for entries in the regular price cache.
+  final LivePriceResult? result;
+
+  /// Set for entries in the deals cache.
+  final DealsResult? dealsResult;
+
   final DateTime at;
+}
+
+class _PriceCrawlRequest {
+  const _PriceCrawlRequest({
+    required this.car,
+    required this.timeout,
+    required this.maxResults,
+    required this.maxPerSource,
+  });
+
+  final Car car;
+  final Duration timeout;
+  final int maxResults;
+  final int maxPerSource;
+}
+
+Future<LivePriceResult> _runPriceCrawl(_PriceCrawlRequest request) {
+  final crawler = PriceCrawler(
+    timeout: request.timeout,
+    maxResults: request.maxResults,
+    maxPerSource: request.maxPerSource,
+  );
+  return crawler._crawl(request.car);
 }

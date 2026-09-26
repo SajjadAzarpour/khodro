@@ -21,6 +21,7 @@ changing the source car cutouts or inventing model-specific details. If those
 plates are unavailable, the original procedural studio gradient is used.
 """
 
+import argparse
 import os
 import sys
 from pathlib import Path
@@ -104,24 +105,52 @@ def backdrop_index(slug: str, count: int) -> int:
 
 
 def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--only",
+        nargs="+",
+        metavar="MODEL_ID",
+        help="convert only these Cars/<MODEL_ID>/<MODEL_ID>.png sources",
+    )
+    args = parser.parse_args()
+    selected_ids = set(args.only or ())
+
     if not SRC_DIR.is_dir():
         print(f"missing Cars dir: {SRC_DIR}", file=sys.stderr)
         return 1
 
+    if selected_ids:
+        available_ids = {
+            folder.name for folder in SRC_DIR.iterdir() if folder.is_dir()
+        }
+        unknown_ids = sorted(selected_ids - available_ids)
+        if unknown_ids:
+            print(
+                f"unknown model ID(s): {', '.join(unknown_ids)}",
+                file=sys.stderr,
+            )
+            return 1
+
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     backdrops = load_backdrops()
 
-    # Remove stale PNGs from an earlier run so the bundle does not ship both.
-    for stale in OUT_DIR.glob("*.png"):
-        stale.unlink()
+    # A full rebuild cleans stale output PNGs. Targeted conversions must leave
+    # every unrelated image untouched.
+    if not selected_ids:
+        for stale in OUT_DIR.glob("*.png"):
+            stale.unlink()
 
     converted = 0
     total_bytes = 0
     missing: list[str] = []
+    found_ids: set[str] = set()
 
     for folder in sorted(SRC_DIR.iterdir()):
         if not folder.is_dir():
             continue
+        if selected_ids and folder.name not in selected_ids:
+            continue
+        found_ids.add(folder.name)
         src = folder / f"{folder.name}.png"
         if not src.is_file():
             missing.append(folder.name)
@@ -151,6 +180,8 @@ def main() -> int:
 
         total_bytes += dest.stat().st_size
         converted += 1
+
+    missing.extend(sorted(selected_ids - found_ids))
 
     print(f"converted {converted} image(s) -> {OUT_DIR.relative_to(ROOT)}")
     print(f"  total {total_bytes / 1e6:.1f} MB "

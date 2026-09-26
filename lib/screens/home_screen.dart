@@ -4,7 +4,9 @@ import 'package:flutter/services.dart';
 import '../models/car.dart';
 import '../models/origin.dart';
 import '../models/price_format.dart';
+import '../services/user_prefs.dart';
 import '../state/catalog_controller.dart';
+import '../state/entitlements.dart';
 import '../theme/app_theme.dart';
 import '../widgets/brand_picker_sheet.dart';
 import '../widgets/car_detail_sheet.dart';
@@ -34,6 +36,13 @@ class _HomeScreenState extends State<HomeScreen> {
   @override
   void initState() {
     super.initState();
+    // Load the persisted favorites/recency once the screen exists; the strip
+    // and the saved chip light up when this resolves.
+    UserPrefs.instance.load();
+    UserPrefs.instance.addListener(_onPrefsChanged);
+    // Same for the premium grant: cached value first, then a silent Bazaar
+    // reconcile that can unlock the gated section without a restart.
+    Entitlements.instance.load();
     // Keep the chip row in sync when the search field closes.
     _searchFocus.addListener(() {
       if (!_searchFocus.hasFocus &&
@@ -44,8 +53,13 @@ class _HomeScreenState extends State<HomeScreen> {
     });
   }
 
+  void _onPrefsChanged() {
+    if (mounted) setState(() {});
+  }
+
   @override
   void dispose() {
+    UserPrefs.instance.removeListener(_onPrefsChanged);
     _controller.dispose();
     _searchController.dispose();
     _searchFocus.dispose();
@@ -65,7 +79,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
   void _openDetail(Car car) {
     HapticFeedback.selectionClick();
-    CarDetailSheet.show(context, car);
+    CarDetailSheet.show(context, car, allCars: widget.repository.cars);
   }
 
   @override
@@ -117,6 +131,15 @@ class _HomeScreenState extends State<HomeScreen> {
                       focusNode: _searchFocus,
                       onToggleSearch: _toggleSearch,
                       onQueryChanged: _controller.search,
+                    ),
+                    // «بازدیدهای اخیر» — the user's own comparison trail.
+                    // Sits between the chips and the grid so it is always
+                    // one glance away, and collapses to nothing until the
+                    // user has actually opened a few cars.
+                    _RecentsStrip(
+                      prefs: UserPrefs.instance,
+                      repository: widget.repository,
+                      onTap: _openDetail,
                     ),
                     const SizedBox(height: 14),
                     Expanded(
@@ -420,6 +443,142 @@ class _HeaderButton extends StatelessWidget {
           child: Icon(icon, size: 18, color: AppColors.textMuted),
         ),
       ),
+    );
+  }
+}
+
+/// «بازدیدهای اخیر» — the last few models this user opened, in view order.
+///
+/// When someone is comparing four cars they cannot remember which was which;
+/// this strip quietly does half of what a compare feature would. Hidden
+/// entirely until there is something to show, so first-run stays clean.
+class _RecentsStrip extends StatelessWidget {
+  const _RecentsStrip({
+    required this.prefs,
+    required this.repository,
+    required this.onTap,
+  });
+
+  final UserPrefs prefs;
+  final CarRepository repository;
+  final ValueChanged<Car> onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    if (!prefs.loaded || prefs.recent.isEmpty) return const SizedBox.shrink();
+
+    final byId = {for (final c in repository.cars) c.id: c};
+    final cars = [
+      for (final id in prefs.recent)
+        if (byId[id] != null) byId[id]!,
+    ];
+    if (cars.isEmpty) return const SizedBox.shrink();
+
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        const SizedBox(height: 12),
+        Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 14),
+          child: Row(
+            children: [
+              const Icon(
+                Icons.history_rounded,
+                size: 13,
+                color: AppColors.textFaint,
+              ),
+              const SizedBox(width: 6),
+              Text(
+                'بازدیدهای اخیر',
+                style: AppText.label.copyWith(
+                  fontSize: 11,
+                  color: AppColors.textMuted,
+                ),
+              ),
+            ],
+          ),
+        ),
+        const SizedBox(height: 8),
+        SizedBox(
+          height: 58,
+          child: ListView.separated(
+            scrollDirection: Axis.horizontal,
+            padding: const EdgeInsets.symmetric(horizontal: 14),
+            itemCount: cars.length,
+            separatorBuilder: (_, _) => const SizedBox(width: 8),
+            itemBuilder: (context, index) {
+              final car = cars[index];
+              return PressableScale(
+                pressedScale: 0.94,
+                child: GestureDetector(
+                  onTap: () => onTap(car),
+                  behavior: HitTestBehavior.opaque,
+                  child: Container(
+                    width: 188,
+                    height: 58,
+                    padding: const EdgeInsets.fromLTRB(10, 7, 10, 7),
+                    decoration: BoxDecoration(
+                      color: AppColors.chip,
+                      borderRadius: BorderRadius.circular(13),
+                      border: Border.all(color: AppColors.divider),
+                    ),
+                    child: Row(
+                      children: [
+                        SizedBox(
+                          width: 54,
+                          child: car.image != null
+                              ? Image.asset(
+                                  car.image!,
+                                  fit: BoxFit.contain,
+                                  filterQuality: FilterQuality.low,
+                                  errorBuilder: (_, _, _) =>
+                                      const Icon(
+                                        Icons.directions_car_outlined,
+                                        size: 20,
+                                        color: AppColors.textFaint,
+                                      ),
+                                )
+                              : const Icon(
+                                  Icons.directions_car_outlined,
+                                  size: 20,
+                                  color: AppColors.textFaint,
+                                ),
+                        ),
+                        const SizedBox(width: 8),
+                        Expanded(
+                          child: Column(
+                            mainAxisAlignment: MainAxisAlignment.center,
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Text(
+                                car.name,
+                                maxLines: 1,
+                                overflow: TextOverflow.ellipsis,
+                                style: AppText.meta.copyWith(
+                                  fontSize: 12,
+                                  fontWeight: FontWeight.w700,
+                                  color: AppColors.text,
+                                ),
+                              ),
+                              const SizedBox(height: 2),
+                              Text(
+                                car.brandFaName,
+                                maxLines: 1,
+                                overflow: TextOverflow.ellipsis,
+                                style: AppText.label.copyWith(fontSize: 10),
+                              ),
+                            ],
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+              );
+            },
+          ),
+        ),
+      ],
     );
   }
 }

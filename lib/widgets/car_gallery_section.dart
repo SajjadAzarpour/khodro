@@ -76,56 +76,59 @@ class _CarGallerySectionState extends State<CarGallerySection> {
     return EntranceFadeSlide(
       duration: MotionDurations.standard,
       slide: 0.035,
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Row(
-            children: [
-              Container(
-                width: 3,
-                height: 14,
-                decoration: BoxDecoration(
-                  color: AppColors.accentBorder,
-                  borderRadius: BorderRadius.circular(2),
+      child: Padding(
+        padding: const EdgeInsets.only(top: 22),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Row(
+              children: [
+                Container(
+                  width: 3,
+                  height: 14,
+                  decoration: BoxDecoration(
+                    color: AppColors.accentBorder,
+                    borderRadius: BorderRadius.circular(2),
+                  ),
                 ),
-              ),
-              const SizedBox(width: 8),
-              Text('گالری تصاویر', style: AppText.h2.copyWith(fontSize: 15)),
-              const SizedBox(width: 7),
-              Text(
-                '${shots.length} تصویر',
-                style: AppText.label.copyWith(
-                  fontSize: 11,
-                  color: AppColors.textFaint,
+                const SizedBox(width: 8),
+                Text('گالری تصاویر', style: AppText.h2.copyWith(fontSize: 15)),
+                const SizedBox(width: 7),
+                Text(
+                  '${shots.length} تصویر',
+                  style: AppText.label.copyWith(
+                    fontSize: 11,
+                    color: AppColors.textFaint,
+                  ),
                 ),
-              ),
-            ],
-          ),
-          const SizedBox(height: 10),
-          SizedBox(
-            height: 96,
-            child: ListView.separated(
-              scrollDirection: Axis.horizontal,
-              physics: const BouncingScrollPhysics(),
-              itemCount: shots.length,
-              separatorBuilder: (_, __) => const SizedBox(width: 9),
-              itemBuilder: (context, i) => _Thumb(
-                carId: widget.car.id,
-                shot: shots[i],
-                index: i,
-                onTap: () {
-                  HapticFeedback.selectionClick();
-                  CarGalleryViewer.open(
-                    context,
-                    carId: widget.car.id,
-                    shots: shots,
-                    initialIndex: i,
-                  );
-                },
+              ],
+            ),
+            const SizedBox(height: 10),
+            SizedBox(
+              height: 96,
+              child: ListView.separated(
+                scrollDirection: Axis.horizontal,
+                physics: const BouncingScrollPhysics(),
+                itemCount: shots.length,
+                separatorBuilder: (_, __) => const SizedBox(width: 9),
+                itemBuilder: (context, i) => _Thumb(
+                  carId: widget.car.id,
+                  shot: shots[i],
+                  index: i,
+                  onTap: () {
+                    HapticFeedback.selectionClick();
+                    CarGalleryViewer.open(
+                      context,
+                      carId: widget.car.id,
+                      shots: shots,
+                      initialIndex: i,
+                    );
+                  },
+                ),
               ),
             ),
-          ),
-        ],
+          ],
+        ),
       ),
     );
   }

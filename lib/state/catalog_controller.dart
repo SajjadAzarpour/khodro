@@ -3,17 +3,26 @@ import 'package:flutter/foundation.dart';
 import '../models/brand_fa.dart';
 import '../models/car.dart';
 import '../models/origin.dart';
+import '../services/user_prefs.dart';
 
 /// The chip filters shown under the header, in display order.
 ///
-/// Order mirrors the reference design: the "newest" chip first, then the
-/// popular body shapes, then the fuel type.
+/// The saved shortcut leads — a user returning to their shortlist should not
+/// scroll for it — followed by body categories, fuel categories and the
+/// recency shortcut.
 enum CatalogFilter {
-  newest('جدیدترین‌ها'),
-  electric('برقی'),
-  suv('شاسی‌بلند'),
+  favorites('ذخیره‌شده‌ها'),
   sedan('سدان'),
-  crossover('کراس‌اوور');
+  crossover('کراس‌اوور'),
+  suv('شاسی‌بلند'),
+  hatchback('هاچ‌بک'),
+  pickup('پیکاپ'),
+  van('وانت و ون'),
+  other('سایر بدنه‌ها'),
+  electric('برقی'),
+  hybrid('هیبریدی'),
+  petrol('بنزینی'),
+  newest('جدیدترین‌ها');
 
   const CatalogFilter(this.label);
 
@@ -44,6 +53,7 @@ enum CatalogSort {
 /// cheap (197 records), so the extra dependency would not earn its keep.
 class CatalogController extends ChangeNotifier {
   CatalogController(this.repository) {
+    prefs.addListener(_onPrefsChanged);
     _apply();
   }
 
@@ -54,6 +64,18 @@ class CatalogController extends ChangeNotifier {
   String _query = '';
   String? _brand;
   CarOrigin? _origin;
+
+  /// Per-user state (favorites). The controller never writes to it; it only
+  /// reads so the saved chip and the saved view reflect the hearts.
+  UserPrefs get prefs => UserPrefs.instance;
+
+  void _onPrefsChanged() => _apply();
+
+  @override
+  void dispose() {
+    prefs.removeListener(_onPrefsChanged);
+    super.dispose();
+  }
 
   /// Visible cars after filter + search + sort.
   List<Car> get visible => _visible;
@@ -85,12 +107,16 @@ class CatalogController extends ChangeNotifier {
   /// Total models in the catalog, regardless of filtering.
   int get totalCount => repository.cars.length;
 
-  /// True when a filter, brand, origin or query is narrowing the list.
+  /// True when a filter, brand, origin, query or the saved-only view is
+  /// narrowing the list.
   bool get isFiltered =>
       _filter != null ||
       _brand != null ||
       _origin != null ||
       _query.trim().isNotEmpty;
+
+  /// True while the catalog is narrowed to the user's saved cars.
+  bool get showingFavorites => _filter == CatalogFilter.favorites;
 
   /// The headline shown above the grid — mirrors "همه خودروها" in the design,
   /// but reflects the active filter so the user always knows what they see.
@@ -163,8 +189,15 @@ class CatalogController extends ChangeNotifier {
         // the only recency signal the source data carries.
         CatalogFilter.newest =>
           result.where((c) => _isRecent(c)).toList(growable: false),
+        CatalogFilter.favorites => result
+            .where((c) => prefs.isFavoriteCar(c.id))
+            .toList(growable: false),
         CatalogFilter.electric =>
           result.where((c) => c.fuel == Fuel.electric).toList(growable: false),
+        CatalogFilter.hybrid =>
+          result.where((c) => c.fuel == Fuel.hybrid).toList(growable: false),
+        CatalogFilter.petrol =>
+          result.where((c) => c.fuel == Fuel.petrol).toList(growable: false),
         CatalogFilter.suv =>
           result.where((c) => c.body == BodyType.suv).toList(growable: false),
         CatalogFilter.sedan =>
@@ -173,6 +206,18 @@ class CatalogController extends ChangeNotifier {
           result
               .where((c) => c.body == BodyType.crossover)
               .toList(growable: false),
+        CatalogFilter.hatchback =>
+          result
+              .where((c) => c.body == BodyType.hatchback)
+              .toList(growable: false),
+        CatalogFilter.pickup =>
+          result
+              .where((c) => c.body == BodyType.pickup)
+              .toList(growable: false),
+        CatalogFilter.van =>
+          result.where((c) => c.body == BodyType.van).toList(growable: false),
+        CatalogFilter.other =>
+          result.where((c) => c.body == BodyType.other).toList(growable: false),
       };
     }
 
@@ -199,6 +244,10 @@ class CatalogController extends ChangeNotifier {
     _visible = List.unmodifiable(sorted);
     notifyListeners();
   }
+
+  /// Re-runs filtering after the favorites set changed underneath the
+  /// controller. Cheap when the saved view is not shown.
+  void refreshFavorites() => _apply();
 
   /// Heuristic: the source marks newly-listed models with phrases mentioning
   /// "جدید" (new) or "در حال عرضه" (currently being offered).

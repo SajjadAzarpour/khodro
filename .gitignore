@@ -52,11 +52,16 @@ app.*.map.json
 # android/offline-mirror.init.gradle; safe to re-download.
 /local-maven-repo/
 
+# Android Gradle build output (problems report etc.)
+/android/build/
+
 # Ad-hoc device screenshots and scratch files from on-device verification.
 /sc_*.png
 /khodro_now.png
+/khodro_check_home*.png
 /w.xml
 .workbuddy-ai/
+.freebuff/
 
 # Release signing credentials — keep out of git
 khodro-release-keystore.jks

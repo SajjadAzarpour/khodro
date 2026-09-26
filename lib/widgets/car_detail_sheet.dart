@@ -1,28 +1,47 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
 import '../models/car.dart';
 import '../models/origin.dart';
+import '../models/price.dart';
+import '../models/price_repository.dart';
 import '../services/article_crawler.dart';
 import '../services/price_crawler.dart';
 import '../services/price_feed_service.dart';
+import '../services/user_prefs.dart';
 import '../theme/app_theme.dart';
+import 'car_deals_section.dart';
 import 'car_gallery_section.dart';
 import 'car_grid.dart';
 import 'car_price_section.dart';
+import 'car_rivals_section.dart';
 import 'car_score_section.dart';
 import 'car_verdict_section.dart';
 import 'car_video_section.dart';
+import 'favorite_button.dart';
+import 'inspection_checklist_section.dart';
 import 'motion.dart';
+import 'premium_gate.dart';
 
 /// Detail view shown when a card is tapped.
 ///
 /// Presented as a draggable sheet over the grid so the browsing context is
 /// preserved — the user can flick it away and keep scrolling the same list.
 class CarDetailSheet extends StatelessWidget {
-  const CarDetailSheet({super.key, required this.car, this.crawler});
+  const CarDetailSheet({
+    super.key,
+    required this.car,
+    this.crawler,
+    this.allCars,
+  });
 
   final Car car;
+
+  /// The full catalog, for the rivals section. Resolved from the repository
+  /// singleton when null (the usual path).
+  final List<Car>? allCars;
 
   /// Price crawler used by the price section. Injectable for tests.
   final PriceCrawler? crawler;
@@ -31,7 +50,12 @@ class CarDetailSheet extends StatelessWidget {
     BuildContext context,
     Car car, {
     PriceCrawler? crawler,
+    List<Car>? allCars,
   }) {
+    // Every entry path goes through here, so this — not the callers — is
+    // where a view is recorded for the recents strip.
+    unawaited(UserPrefs.instance.recordView(car.id));
+
     final routeDuration = motionDuration(context, MotionDurations.standard);
     return showModalBottomSheet<void>(
       context: context,
@@ -42,14 +66,13 @@ class CarDetailSheet extends StatelessWidget {
         duration: routeDuration,
         reverseDuration: routeDuration,
       ),
-      builder: (_) => CarDetailSheet(car: car, crawler: crawler),
+      builder: (_) =>
+          CarDetailSheet(car: car, crawler: crawler, allCars: allCars),
     );
   }
 
   @override
   Widget build(BuildContext context) {
-    final media = MediaQuery.of(context);
-
     return DraggableScrollableSheet(
       initialChildSize: 0.82,
       minChildSize: 0.5,
@@ -68,14 +91,10 @@ class CarDetailSheet extends StatelessWidget {
             physics: const BouncingScrollPhysics(),
             slivers: [
               SliverToBoxAdapter(
-                child: _Hero(
-                  car: car,
-                  topInset: media.padding.top,
-                  scrollController: scrollController,
-                ),
+                child: _Hero(car: car, scrollController: scrollController),
               ),
               SliverPadding(
-                padding: const EdgeInsets.fromLTRB(20, 20, 20, 40),
+                padding: const EdgeInsets.fromLTRB(18, 15, 18, 40),
                 sliver: SliverList(
                   delegate: SliverChildListDelegate([
                     _MetaRow(car: car),
@@ -87,20 +106,31 @@ class CarDetailSheet extends StatelessWidget {
                     const SizedBox(height: 22),
                     CarPriceSection(car: car, crawler: crawler),
                     const SizedBox(height: 22),
+                    // Below-market deals: user-triggered crawl of the
+                    // classifieds, scored against the used market band.
+                    // Subscriber-only — the gate renders the section for
+                    // buyers and otherwise a teaser that opens the paywall.
+                    PremiumGate(
+                      title: 'فرصت‌های زیر بازار',
+                      description:
+                          'آگهی‌های کارکرده که به‌طور معنادار ارزان‌تر از '
+                          'بازارند — با بررسی اصالت هر مورد.',
+                      child: CarDealsSection(car: car, crawler: crawler),
+                    ),
+                    const SizedBox(height: 22),
                     CarScoreSection(car: car),
                     const SizedBox(height: 22),
                     const _SectionLabel('مشخصات'),
                     const SizedBox(height: 8),
                     _SpecTable(car: car),
-                    const SizedBox(height: 22),
-                    // Collapses to nothing when the search found no clips,
-                    // leaving the two fixed gaps as plain specs→price spacing.
                     CarVideoSection(car: car),
-                    const SizedBox(height: 22),
-                    // Hidden until Commons actually returns photos.
                     CarGallerySection(car: car),
                     const SizedBox(height: 22),
                     CarIntroSection(car: car),
+                    const SizedBox(height: 22),
+                    // Checklist + rivals both rank/trigger off the bundled
+                    // snapshot; one resolver, two sections.
+                    _SheetExtras(car: car, allCars: allCars),
                     const SizedBox(height: 22),
                     if (car.sources.isNotEmpty) ...[
                       const _SectionLabel('منابع'),
@@ -118,127 +148,153 @@ class CarDetailSheet extends StatelessWidget {
   }
 }
 
-/// Full-width image with the model name beneath it.
+/// Compact, editorial hero: the model identity sits directly over its photo.
 class _Hero extends StatelessWidget {
-  const _Hero({
-    required this.car,
-    required this.topInset,
-    required this.scrollController,
-  });
+  const _Hero({required this.car, required this.scrollController});
 
   final Car car;
-  final double topInset;
   final ScrollController scrollController;
 
   @override
   Widget build(BuildContext context) {
-    // In landscape the sheet is full-width; an unclamped 16:11 hero would
-    // be taller than the screen and push everything else out of view. The
-    // image is capped to a share of the viewport height in that case.
+    // Keep the photo cinematic without letting it dominate the first screen.
+    // The height cap also keeps landscape details compact.
     final media = MediaQuery.of(context);
     final heroHeight = [
-      media.size.width * 11 / 16,
+      media.size.width * 0.64,
       media.size.height *
-          (media.orientation == Orientation.landscape ? 0.45 : 1.0),
+          (media.orientation == Orientation.landscape ? 0.58 : 0.38),
     ].reduce((a, b) => a < b ? a : b);
 
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        Stack(
-          clipBehavior: Clip.hardEdge,
-          children: [
-            SizedBox(
-              height: heroHeight,
-              child: Hero(
-                // Flies in from the tapped card; see carHeroTag in car_grid.
-                // The same -0.1 bias as the card image, so the crop doesn't
-                // shift while the hero is in flight or on pop back.
-                tag: carHeroTag(car),
-                child: AnimatedBuilder(
-                  animation: scrollController,
-                  child: car.image != null
-                      ? Image.asset(
-                          car.image!,
-                          fit: BoxFit.cover,
-                          alignment: const Alignment(0, -0.1),
-                          filterQuality: FilterQuality.medium,
-                          errorBuilder: (_, __, ___) =>
-                              const ColoredBox(color: AppColors.card),
-                        )
-                      : const ColoredBox(color: AppColors.card),
-                  builder: (context, child) {
-                    final reduced = motionDisabled(context);
-                    final offset = scrollController.hasClients
-                        ? scrollController.offset
-                        : 0.0;
-                    final shift = reduced
-                        ? 0.0
-                        : (offset * 0.16).clamp(-12.0, 20.0).toDouble();
-                    final scale = reduced || heroHeight <= 0
-                        ? 1.0
-                        : 1.0 + (shift.abs() / heroHeight).clamp(0.0, 0.06);
+    return SizedBox(
+      height: heroHeight,
+      child: Stack(
+        clipBehavior: Clip.hardEdge,
+        children: [
+          Positioned.fill(
+            child: Hero(
+              // Flies in from the tapped card; see carHeroTag in car_grid.
+              // Keep the crop aligned throughout the transition.
+              tag: carHeroTag(car),
+              child: AnimatedBuilder(
+                animation: scrollController,
+                child: car.image != null
+                    ? Image.asset(
+                        car.image!,
+                        fit: BoxFit.contain,
+                        alignment: Alignment.center,
+                        filterQuality: FilterQuality.medium,
+                        errorBuilder: (_, __, ___) =>
+                            const ColoredBox(color: AppColors.card),
+                      )
+                    : const ColoredBox(color: AppColors.card),
+                builder: (context, child) {
+                  final reduced = motionDisabled(context);
+                  final offset = scrollController.hasClients
+                      ? scrollController.offset
+                      : 0.0;
+                  final shift = reduced
+                      ? 0.0
+                      : (offset * 0.16).clamp(-12.0, 20.0).toDouble();
+                  final scale = reduced || heroHeight <= 0
+                      ? 1.0
+                      : 1.0 + (shift.abs() / heroHeight).clamp(0.0, 0.06);
 
-                    // The stack clips the transformed image, while this
-                    // small dynamic scale prevents a gap at either edge.
-                    return Transform.scale(
-                      scale: scale,
-                      child: Transform.translate(
-                        offset: Offset(0, shift),
-                        child: child,
-                      ),
-                    );
-                  },
-                ),
+                  return Transform.scale(
+                    scale: scale,
+                    child: Transform.translate(
+                      offset: Offset(0, shift),
+                      child: child,
+                    ),
+                  );
+                },
               ),
             ),
-            // Fade the photo into the sheet background.
-            const Positioned.fill(
-              child: DecoratedBox(
-                decoration: BoxDecoration(
-                  gradient: LinearGradient(
-                    begin: Alignment.topCenter,
-                    end: Alignment.bottomCenter,
-                    stops: [0.45, 1.0],
-                    colors: [Colors.transparent, AppColors.background],
-                  ),
-                ),
-              ),
-            ),
-            // Drag handle.
-            Positioned(
-              top: 10,
-              left: 0,
-              right: 0,
-              child: Center(
-                child: Container(
-                  width: 38,
-                  height: 4,
-                  decoration: BoxDecoration(
-                    color: Colors.white.withValues(alpha: 0.30),
-                    borderRadius: BorderRadius.circular(2),
-                  ),
-                ),
-              ),
-            ),
-            Positioned(top: 12, left: 14, child: _CloseButton()),
-          ],
-        ),
-        Padding(
-          padding: const EdgeInsets.fromLTRB(20, 4, 20, 0),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Text(car.name, style: AppText.h1.copyWith(fontSize: 25)),
-              const SizedBox(height: 5),
-              Text(
-                car.brandRawFaName,
-                style: AppText.meta.copyWith(fontSize: 13),
-              ),
-            ],
           ),
-        ),
-      ],
+          const Positioned.fill(
+            child: DecoratedBox(
+              decoration: BoxDecoration(
+                gradient: LinearGradient(
+                  begin: Alignment.topCenter,
+                  end: Alignment.bottomCenter,
+                  stops: [0.12, 0.58, 1.0],
+                  colors: [
+                    Color(0x26000000),
+                    Color(0xA60B0B0D),
+                    AppColors.background,
+                  ],
+                ),
+              ),
+            ),
+          ),
+          Positioned(
+            top: 10,
+            left: 0,
+            right: 0,
+            child: Center(
+              child: Container(
+                width: 38,
+                height: 4,
+                decoration: BoxDecoration(
+                  color: Colors.white.withValues(alpha: 0.38),
+                  borderRadius: BorderRadius.circular(2),
+                ),
+              ),
+            ),
+          ),
+          Positioned(top: 12, right: 16, child: _CloseButton()),
+          // Heart sits mirrored from the close button, on the far side of
+          // the hero, so both controls are thumb-reachable in RTL.
+          Positioned(top: 12, left: 16, child: FavoriteButton(carId: car.id)),
+          Positioned(
+            left: 20,
+            right: 20,
+            bottom: 15,
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    const Icon(
+                      Icons.directions_car_filled_rounded,
+                      size: 13,
+                      color: AppColors.accentBorder,
+                    ),
+                    const SizedBox(width: 6),
+                    Flexible(
+                      child: Text(
+                        car.brandRawFaName,
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: AppText.meta.copyWith(
+                          color: const Color(0xFFE4C4C7),
+                          fontSize: 12,
+                          fontWeight: FontWeight.w600,
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+                const SizedBox(height: 3),
+                Text(
+                  car.name,
+                  maxLines: 2,
+                  overflow: TextOverflow.ellipsis,
+                  style: AppText.h1.copyWith(
+                    fontSize: 25,
+                    height: 1.18,
+                    shadows: const [
+                      Shadow(color: Color(0x66000000), blurRadius: 14),
+                    ],
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ],
+      ),
     );
   }
 }
@@ -250,14 +306,14 @@ class _CloseButton extends StatelessWidget {
       onTap: () => Navigator.of(context).maybePop(),
       behavior: HitTestBehavior.opaque,
       child: Container(
-        width: 34,
-        height: 34,
+        width: 38,
+        height: 38,
         decoration: BoxDecoration(
-          color: Colors.black.withValues(alpha: 0.45),
-          shape: BoxShape.circle,
-          border: Border.all(color: Colors.white.withValues(alpha: 0.16)),
+          color: const Color(0xA61A1A1E),
+          borderRadius: BorderRadius.circular(13),
+          border: Border.all(color: Colors.white.withValues(alpha: 0.18)),
         ),
-        child: const Icon(Icons.close_rounded, size: 18, color: Colors.white),
+        child: const Icon(Icons.close_rounded, size: 19, color: Colors.white),
       ),
     );
   }
@@ -353,6 +409,51 @@ class _SpecTable extends StatelessWidget {
       ),
     );
   }
+}/// Resolves the bundled price snapshot once for the two snapshot-driven
+/// tail sections, so both appear together after it loads and neither depends
+/// on the live price crawl.
+class _SheetExtras extends StatefulWidget {
+  const _SheetExtras({required this.car, this.allCars});
+
+  final Car car;
+  final List<Car>? allCars;
+
+  @override
+  State<_SheetExtras> createState() => _SheetExtrasState();
+}
+
+class _SheetExtrasState extends State<_SheetExtras> {
+  PriceReport? _report;
+
+  @override
+  void initState() {
+    super.initState();
+    _resolve();
+  }
+
+  Future<void> _resolve() async {
+    final prices =
+        PriceRepository.instanceOrNull ?? await PriceRepository.load();
+    if (!mounted) return;
+    setState(() => _report = prices.reportFor(widget.car));
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final report = _report;
+    final hasUsed = report != null && report.usedRange != null;
+
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        if (hasUsed) ...[
+          const InspectionChecklistSection(),
+          const SizedBox(height: 22),
+        ],
+        CarRivalsSection(car: widget.car, allCars: widget.allCars ?? const []),
+      ],
+    );
+  }
 }
 
 class _Fact extends StatelessWidget {
@@ -367,12 +468,13 @@ class _Fact extends StatelessWidget {
       padding: const EdgeInsets.symmetric(horizontal: 11, vertical: 7),
       decoration: BoxDecoration(
         color: AppColors.chip,
-        borderRadius: BorderRadius.circular(11),
+        borderRadius: BorderRadius.circular(12),
+        border: Border.all(color: AppColors.divider),
       ),
       child: Row(
         mainAxisSize: MainAxisSize.min,
         children: [
-          Icon(icon, size: 13.5, color: AppColors.textMuted),
+          Icon(icon, size: 13.5, color: AppColors.accentBorder),
           const SizedBox(width: 6),
           Text(
             text,
